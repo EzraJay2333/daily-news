@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-05",
+  "sections": {
+    "ai": {
+      "conclusion": "本周开放权重是主线——亚马逊、阿里接连放出大模型权重，DeepSeek 则首次给“最强模型不开放”划了红线；同时智能体产品和安全议题继续升温。",
+      "items": [
+        {
+          "link_text": "Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context",
+          "summary": "35B 总参、约 3B 激活的多模态 MoE，Apache 2.0 开放权重，1M 上下文，量化后可在单卡/本地跑，是本周最适合本地部署的新模型。",
+          "title": "阿里发布 Qwen4-35B-A3B（12月4日）",
+          "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/"
+        },
+        {
+          "link_text": "DeepSeek may restrict free downloads of advanced AI models over safety concerns",
+          "summary": "按 L1/L2/L3 三档决定是否开放权重，达到前沿水平且无足够安全边际的模型可能不公开下载，涉及网络攻击、生化、有害操纵和失控四类风险——开放权重路线开始有条件化。",
+          "title": "DeepSeek 公布系统性风险政策（12月3日）",
+          "url": "https://www.moneycontrol.com/technology/deepseek-may-restrict-free-downloads-of-advanced-ai-models-over-safety-concerns-what-we-know-article-14095782.html/amp"
+        },
+        {
+          "link_text": "Amazon releases Ergo open-weight AI model",
+          "summary": "1.1T 总参、55B 激活、1M 上下文，Bedrock 定价 $1/$3 每百万 token，主打编码与智能体任务，云厂商正式下场开放权重竞争。",
+          "title": "亚马逊发布首个开放权重模型 Ergo（12月1日）",
+          "url": "https://casrai.org/news/amazon-ergo-open-weight-ai-model-research-2026"
+        },
+        {
+          "link_text": "AI Model Releases — December 2026",
+          "summary": "前者是低延迟实时音频/同传模型，后者是面向医疗的开放多模态模型，显示大厂正把模型做细到场景。",
+          "title": "Google 发布 Gemini 4 Live 与 MedGemma 2（12月2—3日）",
+          "url": "https://af.net/realtime/ai-model-releases-december-2026/"
+        },
+        {
+          "link_text": "AI Model Releases — December 2026",
+          "summary": "2.74T 总参、66B 激活、1M 上下文，原生多模态且针对非英伟达硬件优化，API 先行、权重待安全评估后开放。",
+          "title": "MiniMax 发布 M4（12月3日）",
+          "url": "https://af.net/realtime/ai-model-releases-december-2026/"
+        },
+        {
+          "link_text": "10 AI stories from December 1 to 3, 2026",
+          "summary": "同日 AWS AI Factories 让 Claude 和 OpenAI 模型可跑在客户自有数据中心，八家科技公司还联合支持加速迁移到后量子加密。（12月2日）",
+          "title": "OpenAI 与 SpaceX 达成协议，GPT-6 系列继续留在 Grok Build（原 Cursor）里",
+          "url": "https://www.pondero.ai/news/2026-12-03-daily-brief/"
+        }
+      ]
+    },
+    "github": {
+      "conclusion": "本周（11月30日—12月6日周榜，数据截至12月4日）涨星最猛的仍是智能体工具和本地推理，榜首两个项目一周涨了 9.6k 和 7.0k star。",
+      "items": [
+        {
+          "link_text": "magnitudedev/magnitude",
+          "summary": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让大模型能在普通 Mac/PC 上跑，本周 +9.6k star 居首。",
+          "title": "magnitudedev/magnitude",
+          "url": "https://github.com/magnitudedev/magnitude"
+        },
+        {
+          "link_text": "stablyai/orca",
+          "summary": "用自己的订阅（Claude Code、Grok、Codex 等）跑一支机器人舰队，支持桌面、移动和远程，本周 +7.0k star。",
+          "title": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        },
+        {
+          "link_text": "BaaRai/ARTEX",
+          "summary": "AI 自主渗透测试系统，自托管、模型无关、结论带证据，本周 +4.3k star。",
+          "title": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX"
+        },
+        {
+          "link_text": "wrong-nebula/forma",
+          "summary": "1.2MB 纯 Rust 重写的无头 Blender，面向 AI 智能体的 3D 建模引擎，带 CLI 和 MCP 服务，本周 +4.3k star。",
+          "title": "wrong-nebula/forma",
+          "url": "https://github.com/wrong-nebula/forma"
+        },
+        {
+          "link_text": "elementalsouls/Claude-BugHunter",
+          "summary": "给 Claude Code 的 85 个进攻性安全技能包，含 16 条斜杠命令和红队矩阵，本周 +4.3k star。",
+          "title": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter"
+        }
+      ]
+    },
+    "lsposed": {
+      "conclusion": "本周模块仓库更新不少，格窗、WaEnhancer X、Re: TeleVIP 都在12月4日发了新版，多为适配新版应用和修复闪退。",
+      "items": [
+        {
+          "link_text": "格窗 Panes 4.1.6",
+          "summary": "（12月4日）：把屏幕变成工作台，大窗加一列真实运行的小窗互换；修复工作台误弹解锁提示和 ColorOS 17 顶部按钮显示不全。需 Android 14+、Root+Zygisk+LSPosed，装完重启。",
+          "title": "格窗 Panes 4.1.6",
+          "url": "https://modules.lsposed.org/module/io.github.yishisanren.panes/"
+        },
+        {
+          "link_text": "WaEnhancer X v2.0.2",
+          "summary": "（12月4日）：WhatsApp 增强模块，隐私控制、防撤回、界面定制；新版支持 WA/WB 2.26.48.xx，新增已读回执状态点和设置备份导出。",
+          "title": "WaEnhancer X v2.0.2",
+          "url": "https://modules.lsposed.org/module/com.waenhancer/"
+        },
+        {
+          "link_text": "Re: TeleVIP",
+          "summary": "（12月4日，发布页未标版本号）：Telegram 增强模块，修复 Telegram 13.4.1—13.4.4 启动闪退、翻译失败和已删除消息保留问题；需 Vector 2.2+，或用 LSPatch 免 Root 修补。",
+          "title": "Re: TeleVIP",
+          "url": "https://modules.lsposed.org/module/io.github.re_televip.televip/"
+        },
+        {
+          "link_text": "YouTube Hide Ads 1.4.3",
+          "summary": "（12月2日）：隐藏 YouTube 广告并恢复后台播放/下载；修复 LSPosed 下下载失效，外部下载新增 1DM 系列，已在 Android 17 + Vector 上验证。",
+          "title": "YouTube Hide Ads 1.4.3",
+          "url": "https://modules.lsposed.org/module/io.github.mrxsin.youtubehideads/"
+        },
+        {
+          "link_text": "FerryQR",
+          "summary": "（12月2日，发布页未标版本号）：二维码中转工具，扫码结果可分发到微信、美团、滴滴等应用；新版收藏可平铺成磁贴、支持多指滑动和历史撤销，模块会 hook 微信扫码结果。",
+          "title": "FerryQR",
+          "url": "https://modules.lsposed.org/module/io.github.lcebot.ferryqr/"
+        }
+      ]
+    }
+  },
+  "title": "每日汇总（2026-12-05）"
+}

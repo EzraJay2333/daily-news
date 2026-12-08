@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-03",
+  "sections": {
+    "ai": {
+      "conclusion": "本周模型发布密集，亚马逊首次拿出开源前沿模型，实时语音和算力管制是另外两条主线。",
+      "items": [
+        {
+          "link_text": "MarkTechPost",
+          "summary": "1.1 万亿参数 MoE、每 token 激活 550 亿、100 万 token 上下文，专为编程智能体打造；亚马逊同时承认 Nova 系列已非前沿。",
+          "title": "亚马逊发布 Ergo，首个开源权重前沿模型（12-01）",
+          "url": "https://www.marktechpost.com/category/editors-pick/agentic-ai/"
+        },
+        {
+          "link_text": "The AI Wire",
+          "summary": "首段音频 0.39 秒出声，70 多种语言互译不到 2 秒，实时语音助手进入“随说随翻”阶段。",
+          "title": "谷歌发布 Gemini 4 Live 与 Live Translate（12-02）",
+          "url": "https://www.netpractitioner.com/status-released.html"
+        },
+        {
+          "link_text": "Big Share AI News",
+          "summary": "号称“万亿参数以下最强智能”，主打编程与知识工作，是国产大模型冲击旗舰梯队的又一次尝试。",
+          "title": "StepFun 发布 Step 5（12-01）",
+          "url": "https://bige.si/en/news/"
+        },
+        {
+          "link_text": "Big Share AI News",
+          "summary": "边听边说边执行任务，语音前端直连工具调用，语音助手开始像真人对话一样打断与接话。",
+          "title": "阿里发布 Qwen-Audio-3.1-Live 全双工语音模型（11-30）",
+          "url": "https://bige.si/en/news/"
+        },
+        {
+          "link_text": "MarkTechPost",
+          "summary": "基于 Gemma 4 预测人体细胞对药物、细胞因子和 CRISPR 编辑的反应，Apache 2.0 协议，帮助研究者优先筛选实验。",
+          "title": "谷歌 DeepMind 发布 CellGemma 开源模型（12-01）",
+          "url": "https://www.marktechpost.com/category/editors-pick/agentic-ai/"
+        },
+        {
+          "link_text": "Big Share AI News",
+          "summary": "据 FT、路透证实，英伟达要求戴尔、超微停止向马来西亚、新加坡、印尼、泰国发货；受新规影响，智谱 GLM-5.5 延期，月之暗面 Kimi K4 或推迟到 2027 年中。",
+          "title": "英伟达叫停向东南亚四国交付 AI 服务器（11-26）",
+          "url": "https://bige.si/en/news/"
+        },
+        {
+          "link_text": "Big Share AI News",
+          "summary": "拍卖定于 12 月 1 日，涉及 210 万未成年人数据，AI 伴侣应用的数据资产归属问题首次走到司法对抗层面。",
+          "title": "42 位州总检察长要求阻止 Character.AI 拍卖 2100 万用户聊天记录（11-26）",
+          "url": "https://bige.si/en/news/"
+        },
+        {
+          "link_text": "The AI Wire",
+          "summary": "中小企业版 21 美元/月、企业版 30 美元/月可单独购买，Copilot 订阅门槛大幅降低。",
+          "title": "微软 Copilot 不再强制捆绑 Microsoft 365（12-01）",
+          "url": "https://www.netpractitioner.com/status-released.html"
+        }
+      ]
+    },
+    "github": {
+      "conclusion": "本周是“智能体工具周”，多智能体编排、Claude 技能包和 Rust 重写英伟达驱动霸榜。",
+      "items": [
+        {
+          "link_text": "stablyai/orca",
+          "summary": "桌面端用自己的订阅同时跑 Claude Code、Codex、Grok 等多个编程智能体，各自独立工作区、可并排对比结果。为什么热：一个人同时指挥一支智能体小队成了新玩法。（本周 +13k ⭐，总计约 149k）",
+          "title": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        },
+        {
+          "link_text": "elementalsouls/Claude-BugHunter",
+          "summary": "给 Claude Code 的 85 个漏洞挖掘技能包、16 条斜杠命令，基于真实 HackerOne 披露报告整理。为什么热：16 天涨了 2.5 万星，安全方向的 Agent Skills 正在爆发。（本周 +10k ⭐，总计约 32k）",
+          "title": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter"
+        },
+        {
+          "link_text": "QuixiAI/nvdriver",
+          "summary": "用 no_std Rust 重写的开源英伟达 GPU 内核驱动，目标是替代闭源驱动且 CUDA、PyTorch、nvidia-smi 无需改动。为什么热：内核级 Rust 重写加上“解锁 GPU 互联”的宣称，野心拉满但尚处早期。（12-01 单日 +2,241 ⭐）",
+          "title": "QuixiAI/nvdriver",
+          "url": "https://github.com/QuixiAI/nvdriver"
+        },
+        {
+          "link_text": "baidu/Unlimited-SVG",
+          "summary": "百度开源的多模态模型，把任意图片重绘为分层可编辑的 SVG，可直接进 Figma/Illustrator，约 5 亿激活参数、可本地运行、MIT 协议。为什么热：截图一键变矢量图，设计师和前端都用得上。（本周新上榜）",
+          "title": "baidu/Unlimited-SVG",
+          "url": "https://github.com/baidu/Unlimited-SVG"
+        },
+        {
+          "link_text": "BaaRai/ARTEX",
+          "summary": "自托管的 LLM 驱动自主渗透测试平台，全程留痕可审计。为什么热：和 Claude-BugHunter 同属“AI 搞安全”热潮，渗透测试正在被智能体接管。（12-01 单日 +1,620 ⭐）",
+          "title": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX"
+        }
+      ]
+    },
+    "lsposed": {
+      "conclusion": "本周有 3 个模块发布了新版本（来源：Xposed Module Repository，modules.lsposed.org）。",
+      "items": [
+        {
+          "link_text": "FerryQR",
+          "summary": "微信扫码增强：收藏可平铺展示、支持多指滑动与历史记录撤销，扫码器更稳，扫码结果交接给其他应用更安全。适用：微信扫码场景，需 LSPosed 框架。（12-02 更新）",
+          "title": "FerryQR",
+          "url": "https://modules.lsposed.org/module/io.github.lcebot.ferryqr/"
+        },
+        {
+          "link_text": "Pixel Suite",
+          "summary": "Pixel 专属增强：完整适配 11 月更新（Android 17 QPR2），长按菜单可自定义、新增 Pixel 拨号/PDF 快捷方式、应用抽屉菜单更顺滑。适用：Pixel 机型，Android 17 QPR2。（11-28 更新）",
+          "title": "Pixel Suite",
+          "url": "https://modules.lsposed.org/module/io.github.roviandev.pixelsuite/"
+        },
+        {
+          "link_text": "NoLockQS v2.10",
+          "summary": "锁屏快捷设置增强：全新玻璃拟态外观（浅色/深色可选）、历史记录按尝试类型显示不同图标（输错密码、指纹/人脸识别失败等）。适用：锁屏状态下的快捷设置管理。（11-27 更新）另外：Vector（LSPosed 后继者）最新稳定版仍为 8 月 4 日的 v2.2，本周无新稳定版发布。",
+          "title": "NoLockQS v2.10",
+          "url": "https://modules.lsposed.org/module/io.github.i2B4G10.NoLockQS/"
+        }
+      ]
+    }
+  },
+  "title": "每日汇总 · 2026-11-26 — 2026-12-03"
+}

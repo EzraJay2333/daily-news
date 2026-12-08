@@ -1,0 +1,117 @@
+{
+  "date": "2026-11-30",
+  "sections": {
+    "ai": {
+      "conclusion": "本周是模型与科学双丰收的一周：GPT-6.2、ERNIE 5.5、GigaChat 4 集中发布；Anthropic 与 OpenAI 同日抛出 AI 数学证明宣称；谷歌 DeepMind 用智能体团队把量子算法成本最高压低 290 倍；黄仁勋在白宫介入下复任英伟达 CEO。",
+      "items": [
+        {
+          "link_text": "MLQ 本周模型发布",
+          "summary": "新版图像理解得分从 47.4% 升至 71.7%，是本周唯一来自头部闭源实验室的旗舰更新。",
+          "title": "OpenAI 把 GPT-6.2 推上 ChatGPT 聊天页（11月23日）",
+          "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4/"
+        },
+        {
+          "link_text": "MLQ 本周模型发布",
+          "summary": "MIT 协议可商用，是本周最大规模的开源权重发布，终端编程基准 Terminal-Bench 2.1 自报 69.66 分。",
+          "title": "俄罗斯 Sber 开源 7080 亿参数 GigaChat 4（11月26日）",
+          "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4/"
+        },
+        {
+          "link_text": "MLQ 本周模型发布",
+          "summary": "Apache 2.0 协议，Terminal-Bench 4.0 自报 46.5 分；同日中国电信还发布了在 8192 块华为昇腾 910C 上训练的 Xing4.1-Preview，国产开源模型继续放量。",
+          "title": "百度开源 ERNIE 5.5 Flash Preview（11月23日）",
+          "url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4/"
+        },
+        {
+          "link_text": "DeAI 本周九件大事",
+          "summary": "特朗普与万斯亲自介入董事会，11 天前辞职的黄仁勋复职，英伟达股价单日涨 31.5%，市值增加近 1 万亿美元；白宫将其定位为美国开源权重模型的守护者。",
+          "title": "黄仁勋复任英伟达 CEO（11月23日）",
+          "url": "https://www.deai.org/news/weekly-roundup-2026-48"
+        },
+        {
+          "link_text": "CASRAI 报道",
+          "summary": "Anthropic 称内部 Claude 模型独立完成 70 页论文，证明 VP≠VNP（Valiant 猜想），附 7.3 万行 Lean 4 形式化证明；数小时后 OpenAI 也贴出 30 页同类手稿。两家都明确表示：尚无人类数学家核查，结论也未解决 P≠NP。",
+          "title": "Anthropic 与 OpenAI 同日发布 AI 数学证明宣称（11月23日）",
+          "url": "https://casrai.org/news/anthropic-claude-authored-vp-vnp-proof-unverified-lean-2026"
+        },
+        {
+          "link_text": "Google DeepMind 博客",
+          "summary": "Gemini 4 智能体团队把量子算法成本最高压低 290 倍（11月23日）：多组智能体在 Lean 形式化验证下协作改进量子电路，聚变模拟成本降 11.8 倍、arcsin 子程序快 290 倍，Lean 库与已验证解法已开源；但团队也提醒，完整科学模拟仍超出首批纠错量子计算机的能力。",
+          "title": "谷歌 DeepMind",
+          "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+        },
+        {
+          "link_text": "Big Share AI 新闻",
+          "summary": "GPT-6 能直接设计蛋白质（11月24日）：预印本称 GPT-6 仅凭推理与编程工具设计新型蛋白质，322 个设计中有 35 个在实验室成功结合，对接准确率 93%，远高于专用模型 DiffDock-L 的 50%；作者自称为概念验证。",
+          "title": "OpenAI",
+          "url": "https://bige.si/en/news/"
+        },
+        {
+          "link_text": "Big Share AI 新闻",
+          "summary": "拍卖定于 12 月 1 日，涉及超 2100 万美国账户（含 210 万未成年人）的聊天记录与 IP 地址，AI 伴侣应用的数据处置首次面临州级联合拦截。",
+          "title": "42 位总检察长要求阻止 Character.AI 拍卖 2100 万用户聊天记录（11月26日）",
+          "url": "https://bige.si/en/news/"
+        }
+      ]
+    },
+    "github": {
+      "conclusion": "2026 年第 48 周（11月23—29日）周榜前五全是新面孔，智能体工具占四席：用订阅跑机器人舰队、漏洞挖掘技能包、AI 自主渗透测试、逆向工程智能体，外加一个 Xbox 兼容层；本周 50 个上榜项目合计新增约 24.2 万 star。",
+      "items": [
+        {
+          "link_text": "stablyai/orca",
+          "summary": "用自己的订阅跑一队机器人（TypeScript）。把 Claude Code、Grok、Codex 等订阅汇成机器人舰队，可在桌面、手机与远程运行。本周新增约 1.08 万 star，总 star 约 14.5 万。",
+          "title": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        },
+        {
+          "link_text": "elementalsouls/Claude-BugHunter",
+          "summary": "Claude Code 漏洞挖掘技能包（Python）。85 个技能、16 条斜杠命令、681 个已公开漏洞报告模式，覆盖 24 类核心漏洞。本周新增约 9500 star，总 star 约 2.8 万。",
+          "title": "elementalsouls/Claude-BugHunter",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter"
+        },
+        {
+          "link_text": "xcl-dev/xcl",
+          "summary": "Xbox Series 兼容层（Rust）。让主机游戏代码在 Windows 上原生运行，重写主机系统库、把 RDNA2 着色器重编译为 DXIL。本周新增约 8500 star，总 star 约 8800。",
+          "title": "xcl-dev/xcl",
+          "url": "https://github.com/xcl-dev/xcl"
+        },
+        {
+          "link_text": "BaaRai/ARTEX",
+          "summary": "AI 自主渗透测试系统（Go）。自托管、模型无关、输出带证据的发现，是 ARTEX 项目的社区续作。本周新增约 8400 star，总 star 约 2.5 万。",
+          "title": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX"
+        },
+        {
+          "link_text": "morluto/rea",
+          "summary": "用智能体逆向工程任何软件（TypeScript）。从应用行为一路逆向到原生二进制。本周新增约 8100 star，总 star 约 48.3 万。",
+          "title": "morluto/rea",
+          "url": "https://github.com/morluto/rea"
+        }
+      ]
+    },
+    "lsposed": {
+      "conclusion": "本周在 LSPosed 官方模块仓库查到 3 个模块有明确的新发布：Pixel Suite 适配 11 月系统更新、FerryQR 在 11 月 23—24 日三连更、Let Me Downgrade 发布 v1.1.1；另有 Auto Expand 4.1.1 与 Antiburn v3.4.26 在 11 月 29 日更新。框架本体 Vector 本周无新版本（最新稳定版仍为 8 月的 2.2）。",
+      "items": [
+        {
+          "link_text": "Pixel Suite v3.1.2（11月28日）",
+          "summary": "Pixel 手机增强模块，适配 Android 17 QPR2 十一月更新，修复此前被系统更新破坏的深色模式与应用菜单；新增长按菜单自定义、Pixel 拨号与 Pixel PDF 快捷方式、主屏幕文件夹菜单。适用：Pixel 设备。",
+          "title": "Pixel Suite v3.1.2（11月28日）",
+          "url": "https://modules.lsposed.org/module/io.github.roviandev.pixelsuite/"
+        },
+        {
+          "link_text": "FerryQR（11月23—24日三连更）",
+          "summary": "扫码工具模块，新增点按取景器对焦，扫码结果可一键直达对应 App（微信、美团、滴滴、小米账号、米家等），历史记录滑动手势按 Android 16 通知样式重做。适用：需 LSPosed 的扫码直达功能。",
+          "title": "FerryQR（11月23—24日三连更）",
+          "url": "https://modules.lsposed.org/module/io.github.lcebot.ferryqr/"
+        },
+        {
+          "link_text": "Let Me Downgrade v1.1.1（11月23日）",
+          "summary": "绕过 Android 12—17 的降级安装限制，新增允许签名不一致的应用更新，适配 LSPosed API 102（需支持 API 102 的框架版本）。注意：作者提示不当使用可能导致无法开机，请谨慎使用。另：Auto Expand 4.1.1（通知行为优化，支持 HyperOS 3）与 Antiburn v3.4.26（防 OLED 烧屏）均在 11 月 29 日更新。",
+          "title": "Let Me Downgrade v1.1.1（11月23日）",
+          "url": "https://modules.lsposed.org/module/com.berdik.letmedowngrade/"
+        }
+      ]
+    }
+  },
+  "title": "每日汇总｜2026年11月23日—11月30日"
+}

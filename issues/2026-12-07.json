@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-07",
+  "sections": {
+    "ai": {
+      "conclusion": "本周两条主线——开放权重模型密集发布（阿里、MiniMax、亚马逊、中国电信），以及 OpenAI 与 Anthropic 联合承认未发布模型发现了现有加密的数学弱点，后量子迁移被整体提前。",
+      "items": [
+        {
+          "link_text": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+          "summary": "两家在测试未发布模型时分别发现保护互联网的加密存在数学层面的弱点，已报告美国政府并将自身后量子迁移提前到 2027 年上半年，方法不公开；这是 AI 能力直接冲击互联网安全基础的标志性事件。",
+          "title": "OpenAI 与 Anthropic 发表联合声明（12月5日）",
+          "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+        },
+        {
+          "link_text": "High-performance locally running AI 'Qwen4-35B-A3B' has been released",
+          "summary": "35B 总参、约 3B 激活的原生多模态 MoE，1M 上下文，Apache 2.0 开放权重，量化后可在本地/单卡运行，是本周最适合本地部署的新模型。",
+          "title": "阿里发布 Qwen4-35B-A3B（12月4日）",
+          "url": "https://gigazine.net/gsc_news/en/20261204-qwen4-35b-a3b"
+        },
+        {
+          "link_text": "MiniMax M4 launches by API, open weights promised later",
+          "summary": "2.74T 总参、66B 激活、1M 上下文，原生多模态，针对华为昇腾等非英伟达硬件优化；API 先行（输入 $0.80/百万 token），权重待安全评估后开放。",
+          "title": "MiniMax 发布 M4（12月3日）",
+          "url": "https://betanews.com/article/minimax-m4-model-api-launch/"
+        },
+        {
+          "link_text": "Amazon Ergo enters open-weight AI race with 1.1-trillion-parameter model",
+          "summary": "1.1T 总参、55B 激活，主打代码与企业智能体，Bedrock 定价 $1/$3 每百万 token，配合 Trainium3SR 最高 2200 token/秒，美国厂商正式加入开放权重竞争。",
+          "title": "亚马逊发布首个开放权重模型 Ergo（12月1日）",
+          "url": "https://www.business-standard.com/technology/tech-news/amazon-ergo-enters-open-weight-ai-race-with-1-1-trillion-parameter-model-126120200316_1.html"
+        },
+        {
+          "link_text": "从大模型到智能体，中国电信让AI走进万家灯火",
+          "summary": "285B 总参、17B 激活，基于国产芯片与国产框架完成全流程训练，1M 上下文，强化代码与长程智能体任务。",
+          "title": "中国电信发布星辰 Xing4.1-Preview（12月4日论坛发布）",
+          "url": "https://www.chinatelecom.com.cn/ct/news/jtxw/169810.html"
+        },
+        {
+          "link_text": "Cognition Achieves $78 Billion Valuation Following $3 Billion Funding Round",
+          "summary": "Devin 的年化收入从 9 月的近 9 亿美元涨到超 14 亿美元，编码智能体的商业化速度仍在加速。",
+          "title": "Cognition 融资超 30 亿美元、估值 780 亿美元（12月3日宣布）",
+          "url": "https://cio.economictimes.indiatimes.com/news/investments/ai-startup-cognition-valued-at-78-billion-in-3-billion-funding-round/136469365"
+        },
+        {
+          "link_text": "Mistral launches Vibe, a coding agent",
+          "summary": "聊天与编码合并为一个订阅，Pro 版 $14.99/月，主打大型代码库的长程任务。",
+          "title": "Mistral 把 Le Chat 更名为 Vibe 并主推编码智能体（12月5日登上 Hacker News 首页）",
+          "url": "https://grafy.ai/news/mistral-launches-vibe-a-coding-agent-for-large-codebases"
+        }
+      ]
+    },
+    "github": {
+      "conclusion": "本周周榜（截至12月6日）榜首换成了 Anthropic 的形式化数学仓库，智能体技能与设计类项目继续霸榜，orca 仍是涨星最猛的。",
+      "items": [
+        {
+          "link_text": "anthropics/formal-math",
+          "summary": "Anthropic 公开的 Lean 4 形式化证明仓库，把研究级数学定理变成机器可验证的代码，本周登上周榜第一（约 +864 star）。",
+          "title": "anthropics/formal-math",
+          "url": "https://github.com/anthropics/formal-math"
+        },
+        {
+          "link_text": "VoltAgent/awesome-design-md",
+          "summary": "知名品牌设计系统的 DESIGN.md 文件集，丢进项目就能让编码智能体生成风格一致的 UI，本周约 +4.6k star。",
+          "title": "VoltAgent/awesome-design-md",
+          "url": "https://github.com/VoltAgent/awesome-design-md"
+        },
+        {
+          "link_text": "p-e-w/heretic",
+          "summary": "免训练修改开源权重模型，去审查、抑制废话与谄媚，本周约 +2.2k star；据报道该仓库本周已归档。",
+          "title": "p-e-w/heretic",
+          "url": "https://github.com/p-e-w/heretic"
+        },
+        {
+          "link_text": "mvanhorn/last30days-skill",
+          "summary": "智能体社交搜索技能，跨 Reddit、X、YouTube 等 15+ 来源做调研，本周约 +4.4k star。",
+          "title": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        },
+        {
+          "link_text": "stablyai/orca",
+          "summary": "用自己的订阅（Claude Code、Grok、Codex 等）跑一支机器人舰队，支持桌面、移动与远程，近 7 天约 +14.1k star，仍是涨星最快的。",
+          "title": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        }
+      ]
+    },
+    "lsposed": {
+      "conclusion": "本周模块仓库更新活跃，FacePass 与 Re: TeleVIP 都在12月5日发了新版，多为适配新系统/新版应用与修复闪退。",
+      "items": [
+        {
+          "link_text": "FacePass 3.0",
+          "summary": "（12月5日）：让 ColorOS 人脸解锁可用于应用内认证；新版要求先用密码/指纹解锁屏幕后才能用人脸，新增流体云人脸样式。仅支持 ColorOS 17，需 LSPosed libxposed API 102，覆盖安装后重启。",
+          "title": "FacePass 3.0",
+          "url": "https://modules.lsposed.org/module/io.github.axiom_fn.facepass/"
+        },
+        {
+          "link_text": "Re: TeleVIP",
+          "summary": "（12月5日，发布页未标版本号）：Telegram 增强模块；修复 Forkgram Classic 13.3.1 侧边栏问题，模块后台功能失败不再导致 Telegram 闪退。需 Vector 2.2+，或用 LSPatch 免 Root 修补。",
+          "title": "Re: TeleVIP",
+          "url": "https://modules.lsposed.org/module/io.github.re_televip.televip/"
+        },
+        {
+          "link_text": "YouTube Hide Ads 1.4.3",
+          "summary": "（12月2日）：YouTube/YouTube Music 增强；修复 LSPosed 上下载失效，外部下载新增 1DM 系列，应用内可下载 1440p 以上画质。已在 Pixel 8 Pro、Android 17、YouTube 21.47 上验证。",
+          "title": "YouTube Hide Ads 1.4.3",
+          "url": "https://modules.lsposed.org/module/io.github.mrxsin.youtubehideads/"
+        },
+        {
+          "link_text": "SpotXero",
+          "summary": "（12月2日，发布页未标版本号）：Spotify 增强模块；新版提升应用内设置注入与内容过滤在新版 Spotify 上的可靠性，简化播放 hook。",
+          "title": "SpotXero",
+          "url": "https://modules.lsposed.org/module/io.github.s1ddhants1.spotxero/"
+        },
+        {
+          "link_text": "Flexible eSIM Transfer 0.5.5",
+          "summary": "（11月30日）：指定由哪张真实 eUICC 接收 Android 原生 eSIM 转移与 SIM Manager 下载；新版修复 KernelSU Manager 切后台影响独立录制的问题，提供 Vector 与独立 Zygisk 两种后端，二选一使用。",
+          "title": "Flexible eSIM Transfer 0.5.5",
+          "url": "https://modules.lsposed.org/module/com.lixingchi.flexibleesimtransfer/"
+        }
+      ]
+    }
+  },
+  "title": "每日汇总（2026-11-30—2026-12-07）"
+}

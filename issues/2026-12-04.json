@@ -1,0 +1,117 @@
+{
+  "date": "2026-12-04",
+  "sections": {
+    "ai": {
+      "conclusion": "本周模型发布密集，亚马逊首个开源权重模型、谷歌实时多模态、英伟达新一代开源模型接连登场；Anthropic 与 OpenAI 同日呼吁给前沿 AI 发展限速，是本周最值得关注的政策信号。",
+      "items": [
+        {
+          "link_text": "AI 模型发布追踪",
+          "summary": "1.1T 参数 MoE（激活 55B），1M 上下文，DeepSWE 74.2%，面向智能体编程与企业任务，标志着亚马逊正式加入开源权重阵营。",
+          "title": "亚马逊发布首个开源权重模型 Ergo（12月1日）",
+          "url": "https://af.net/realtime/ai-model-releases-december-2026/"
+        },
+        {
+          "link_text": "AI 模型发布追踪",
+          "summary": "实时多模态音频模型，可主动分析视频、亚秒级延迟，支持同声传译，提供 2000+ 预设合成音色，实时语音助手进入新阶段。",
+          "title": "谷歌发布 Gemini 4 Live（12月2日）",
+          "url": "https://af.net/realtime/ai-model-releases-december-2026/"
+        },
+        {
+          "link_text": "Nemotron 4 Super 发布解析",
+          "summary": "Super 版 2027 年初推出，号称编码、数学、多语言任务吞吐提升 5 倍；8B 的 Nemotron 3.5 Decision 12 月中旬发布，专做工具选择与路由；同期还有生物模型 CodonFM 5B 与机器人 GR00T 2。",
+          "title": "英伟达 GTC 发布 Nemotron 4 系列（12月1日）",
+          "url": "https://explainx.ai/blog/nvidia-nemotron-4-super-decision-model-gtc-washington-december-2026"
+        },
+        {
+          "link_text": "Business Standard",
+          "summary": "Anthropic 推迟下一代模型预训练至少 6 周，并试行新模型训练完成后 14 天内不得用于改进后代模型；OpenAI 提出对超级智能设定能力上限与逐级安全门槛。两家实验室罕见同日发声，安全治理成为行业焦点。",
+          "title": "Anthropic 与 OpenAI 同日呼吁限制前沿 AI 发展（11月30日）",
+          "url": "https://www.business-standard.com/technology/tech-news/is-ai-development-outpacing-human-control-anthropic-openai-raise-concerns-126120100715_1.html"
+        },
+        {
+          "link_text": "China AI Briefing 2026-12-03",
+          "summary": "11月23日先随包月编程套餐上线，现开放 API，性能提升、价格不变。",
+          "title": "智谱 GLM-5.4 开放 API 按量付费（12月2日）",
+          "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=23701"
+        },
+        {
+          "link_text": "最新 AI 模型发布",
+          "summary": "本周内发布的新模型之一，与 OpenBMB 的 MiniCPM5-15B-A2.5B 同日登场，MiniMax 的模型迭代节奏明显加快。",
+          "title": "MiniMax 发布 M4（12月3日）",
+          "url": "https://www.benchleader.com/zh/releases"
+        },
+        {
+          "link_text": "AI Understanding 模型新闻",
+          "summary": "面向健康 AI 开发者的开源基础模型，新增原生工具调用能力。",
+          "title": "谷歌发布开源医疗模型 MedGemma 2（12月3日）",
+          "url": "https://aiunderstanding.org/news/topics/models"
+        },
+        {
+          "link_text": "China AI Briefing 2026-12-03",
+          "summary": "发布通知启动立项，机器人伦理从行业倡议走向强制国标。",
+          "title": "工信部拟制定人形机器人伦理强制性国家标准（12月2日）",
+          "url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=23701"
+        }
+      ]
+    },
+    "github": {
+      "conclusion": "本周榜单几乎被 AI 智能体工具包占领，从智能体技能库、个人智能体到代码审查工具，Agent 生态仍在快速扩张。（GitHub Trending 周榜，12月3日抓取；star 变化未能核实，GitHub API 未返回数据）",
+      "items": [
+        {
+          "link_text": "n8n-io/nod",
+          "summary": "开源个人智能体，自带电脑，能在真实网站上追发票、准备电话、取消试用，运行在用户自己的机器上，可自选模型。出自自动化平台 n8n 团队。",
+          "title": "n8n-io/nod",
+          "url": "https://github.com/n8n-io/nod"
+        },
+        {
+          "link_text": "google-labs-code/stitch-skills",
+          "summary": "为 Stitch MCP 服务器设计的 Agent Skills 库，遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编程智能体。",
+          "title": "google-labs-code/stitch-skills",
+          "url": "https://github.com/google-labs-code/stitch-skills"
+        },
+        {
+          "link_text": "alibaba/open-code-review",
+          "summary": "阿里巴巴内部大规模验证的代码审查工具，确定性流水线加 LLM Agent 混合架构，行级精准评论，内置多语言规则（空指针、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。",
+          "title": "alibaba/open-code-review",
+          "url": "https://github.com/alibaba/open-code-review"
+        },
+        {
+          "link_text": "backnotprop/plannotator",
+          "summary": "让用户持续跟进智能体的工作空间：定方向、做决策、做规划、批注、审阅代码，团队反馈一键发送给智能体。",
+          "title": "backnotprop/plannotator",
+          "url": "https://github.com/backnotprop/plannotator"
+        },
+        {
+          "link_text": "GoogleChrome/modern-web-guidance-src",
+          "summary": "让编程智能体实时掌握最新 Web 最佳实践的资料源，解决智能体知识过时的问题。",
+          "title": "GoogleChrome/modern-web-guidance-src",
+          "url": "https://github.com/GoogleChrome/modern-web-guidance-src"
+        }
+      ]
+    },
+    "lsposed": {
+      "conclusion": "过去一周在 LSPosed 模块仓库（modules.lsposed.org）发现 3 个新发布或更新，集中在扫码、锁屏提醒与虚拟定位。",
+      "items": [
+        {
+          "link_text": "FerryQR（12月2日更新）",
+          "summary": "微信扫码增强模块：收藏可显示为磁贴并支持多指滑动与历史撤销，扫描更稳定；新版把扫码结果处理移出主线程。适用微信扫码场景，需在 LSPosed 中勾选作用域。",
+          "title": "FerryQR（12月2日更新）",
+          "url": "https://modules.lsposed.org/module/io.github.lcebot.ferryqr/"
+        },
+        {
+          "link_text": "NoLockQS v2.10（11月28日）",
+          "summary": "锁屏状态下有人尝试解锁、拉下快捷设置或按电源键时记录并提醒；v2.10 换上全新玻璃拟态界面，支持浅色、深色与跟随系统，并为每种尝试类型配了专属图标。",
+          "title": "NoLockQS v2.10（11月28日）",
+          "url": "https://modules.lsposed.org/module/io.github.i2B4G10.NoLockQS/"
+        },
+        {
+          "link_text": "XposedFakeLocation（12月2日更新）",
+          "summary": "虚拟定位模块：新版默认地图改用 MapLibre；此前 11 月 16 日的 v0.5.0 已加入与虚拟位置匹配的虚拟卫星数据。适用 Android 11+，需支持新版 LSPosed API 的框架。",
+          "title": "XposedFakeLocation（12月2日更新）",
+          "url": "https://modules.lsposed.org/module/com.noobexon.xposedfakelocation/"
+        }
+      ]
+    }
+  },
+  "title": "每日汇总 | 2026年11月27日—12月4日"
+}

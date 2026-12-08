@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-06",
+  "sections": {
+    "ai": {
+      "conclusion": "本周开放权重仍是主线，阿里、MiniMax、亚马逊接连放出大模型；同时加密安全警告和智能体产品扩张值得留意。",
+      "items": [
+        {
+          "link_text": "Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context",
+          "summary": "35B 总参、约 3B 激活的多模态 MoE，Apache 2.0 开放权重，1M 上下文，量化后可在单卡/本地跑，是本周最适合本地部署的新模型。",
+          "title": "阿里发布 Qwen4-35B-A3B（12月4日）",
+          "url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/"
+        },
+        {
+          "link_text": "星辰大模型Xing4.1-Preview正式发布",
+          "summary": "285B 总参、17B 激活的 MoE，基于国产芯片和国产框架训练，主打代码与长程智能体任务，国产算力全流程训练又进了一步。",
+          "title": "中国电信发布星辰大模型 Xing4.1-Preview（12月5日）",
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkcanzh4889841.shtml"
+        },
+        {
+          "link_text": "Open-Weight Wave, Agentic Pushes, and Encryption Warnings Shake AI",
+          "summary": "2.74T 总参、66B 激活、1M 上下文，原生多模态且针对非英伟达硬件优化，API 先行、权重待安全评估后开放。",
+          "title": "MiniMax 发布 M4（12月3日）",
+          "url": "https://thedailytoken.news/brief"
+        },
+        {
+          "link_text": "DeepSeek may restrict free downloads of advanced AI models over safety concerns",
+          "summary": "按风险等级决定是否开放权重，达到前沿水平且无足够安全边际的模型可能不公开下载，开放权重路线开始有条件化。",
+          "title": "DeepSeek 公布系统性风险政策（12月3日）",
+          "url": "https://www.moneycontrol.com/technology/deepseek-may-restrict-free-downloads-of-advanced-ai-models-over-safety-concerns-what-we-know-article-14095782.html/amp"
+        },
+        {
+          "link_text": "Open-Weight Wave, Agentic Pushes, and Encryption Warnings Shake AI",
+          "summary": "OpenAI、Anthropic 未公开研究促使 NSA 等机构呼吁加速迁移到后量子加密，事关互联网安全基础。",
+          "title": "美国机构与科技巨头警告 AI 威胁现有加密（12月5日）",
+          "url": "https://thedailytoken.news/brief"
+        },
+        {
+          "link_text": "Open-Weight Wave, Agentic Pushes, and Encryption Warnings Shake AI",
+          "summary": "并与 Salesforce 推出 ChatGPTforce 把 CRM 工作流带进 ChatGPT，智能体正从企业试点进入主流订阅。",
+          "title": "OpenAI 把 Dots 智能体扩到英国和欧洲的 ChatGPT Plus（12月5日报道）",
+          "url": "https://thedailytoken.news/brief"
+        },
+        {
+          "link_text": "Open-Weight Wave, Agentic Pushes, and Encryption Warnings Shake AI",
+          "summary": "1.5B 物理基础模型，用 4 万多次整车碰撞仿真训练，几秒预测正面碰撞形变，物理模型可能大幅压缩汽车工程周期。",
+          "title": "Mistral 发布 Crashtral（12月5日报道）",
+          "url": "https://thedailytoken.news/brief"
+        }
+      ]
+    },
+    "github": {
+      "conclusion": "本周涨星最猛的仍是智能体工具，周榜数据截至12月5日，榜首一周涨约 14.2k star。",
+      "items": [
+        {
+          "link_text": "stablyai/orca",
+          "summary": "用自己的订阅（Claude Code、Grok、Codex 等）跑一支机器人舰队，支持桌面、移动和远程，本周 +14.2k star。",
+          "title": "stablyai/orca",
+          "url": "https://github.com/stablyai/orca"
+        },
+        {
+          "link_text": "obra/superpowers",
+          "summary": "智能体技能框架与软件开发方法论，总 star 已超 33 万，本周仍 +6.2k。",
+          "title": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        },
+        {
+          "link_text": "cathrynlavery/diagram-design",
+          "summary": "给 Claude Code、Codex 等编码智能体的编辑级图表设计技能，54 种图型，本周 +4.9k star。",
+          "title": "cathrynlavery/diagram-design",
+          "url": "https://github.com/cathrynlavery/diagram-design"
+        },
+        {
+          "link_text": "zhouxiaoka/autoclip",
+          "summary": "开源 AI 视频剪辑工具，把播客、访谈等长视频自动剪成短视频并生成字幕封面，本地优先，本周 +4.7k star。",
+          "title": "zhouxiaoka/autoclip",
+          "url": "https://github.com/zhouxiaoka/autoclip"
+        },
+        {
+          "link_text": "mvanhorn/last30days-skill",
+          "summary": "智能体社交搜索技能，跨 Reddit、X、YouTube、B站等 15+ 来源做调研，本周 +4.6k star。",
+          "title": "mvanhorn/last30days-skill",
+          "url": "https://github.com/mvanhorn/last30days-skill"
+        }
+      ]
+    },
+    "lsposed": {
+      "conclusion": "本周模块仓库更新活跃，FacePass 和 Re: TeleVIP 都在12月5日发了新版，多为适配新系统/新版应用与修复闪退。",
+      "items": [
+        {
+          "link_text": "FacePass 3.0",
+          "summary": "（12月5日）：让 ColorOS 人脸解锁可用于应用内认证；新版要求先用密码/指纹解锁屏幕后才能用人脸，新增流体云人脸样式。仅支持 ColorOS 17，覆盖安装后重启。",
+          "title": "FacePass 3.0",
+          "url": "https://modules.lsposed.org/module/io.github.axiom_fn.facepass/"
+        },
+        {
+          "link_text": "Re: TeleVIP",
+          "summary": "（12月5日，发布页未标版本号）：Telegram 增强模块；修复 Forkgram Classic 13.3.1 侧边栏问题，模块后台功能失败不再导致 Telegram 闪退。需 Vector 2.2+，或用 LSPatch 免 Root 修补。",
+          "title": "Re: TeleVIP",
+          "url": "https://modules.lsposed.org/module/io.github.re_televip.televip/"
+        },
+        {
+          "link_text": "SpotXero",
+          "summary": "（12月2日，发布页未标版本号）：Spotify 增强模块；新版提升应用内设置注入与内容过滤在新版 Spotify 上的可靠性，简化播放 hook。",
+          "title": "SpotXero",
+          "url": "https://modules.lsposed.org/module/io.github.s1ddhants1.spotxero/"
+        },
+        {
+          "link_text": "Google Play Store Adblock 2.3.0",
+          "summary": "（12月1日）：去除 Play 商店广告、赞助应用和推广推荐；新版新增隐藏 Shorts 与短剧过滤，需 libxposed API 101+ 的框架如 LSPosed。",
+          "title": "Google Play Store Adblock 2.3.0",
+          "url": "https://modules.lsposed.org/module/eu.hxreborn.gplayadblock/"
+        },
+        {
+          "link_text": "Nothing Tweaks v4.1",
+          "summary": "（12月1日）：Nothing OS 定制增强模块，现支持 Nothing OS 5.0；新版修复非单色应用图标等问题。需 Root+LSPosed。",
+          "title": "Nothing Tweaks v4.1",
+          "url": "https://modules.lsposed.org/module/com.souleven.nothingos/"
+        }
+      ]
+    }
+  },
+  "title": "每日汇总（2026-11-29—2026-12-06）"
+}
