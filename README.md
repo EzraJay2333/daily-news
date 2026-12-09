@@ -61,3 +61,5 @@ GitHub raw（实时，无 CDN 缓存）：
 
 - 索引：https://raw.githubusercontent.com/EzraJay2333/daily-news/main/index.json
 - 单期：https://raw.githubusercontent.com/EzraJay2333/daily-news/main/issues/2026-12-08.json
+
+数据由奶蛙每天 8 点自动推送更新。
