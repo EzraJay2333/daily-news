@@ -1,0 +1,123 @@
+{
+  "date": "2026-12-09",
+  "title": "每日汇总（2026-12-02—2026-12-09）",
+  "sections": {
+    "ai": {
+      "conclusion": "本周视频与图像生成再提速：阿里 HappyWan 一次成片 45 秒、Google Nano Banana 3 转向分层编辑；同时加密弱点后续发酵，Anthropic 明文禁止用 Claude 研究攻击主流密码系统。",
+      "items": [
+        {
+          "title": "阿里发布 HappyWan：一次生成 45 秒有声视频（12月8日）",
+          "summary": "支持最多 70 组全模态参考与时间戳精准编辑，480P API 每秒 0.3 元起，约为字节 Seedance 2.5 的三到五成；长视频生成进入价格战。",
+          "url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmecm3057130.shtml",
+          "link_text": "阿里新一代视频模型HappyWan发布，虎鲸文娱鲸锐AI平台联合首发"
+        },
+        {
+          "title": "Google 发布 Nano Banana 3：图像变可编辑图层（12月8日）",
+          "summary": "可拆分图层、透明背景、单对象改色与换字，API 价格与上一代持平；图像模型竞争从生成质量转向可控编辑。",
+          "url": "https://thediaryofai.com/ai-news-20261208/",
+          "link_text": "AI News Dec 8, 2026: Nano Banana 3, Megaspeed Charges"
+        },
+        {
+          "title": "蚂蚁 Ling-3.2-flash 开放权重（12月8日报道）",
+          "summary": "原生多模态 MoE，560B 总参、25B 激活，1M 上下文，MIT 许可；大参数开放权重再添一员。",
+          "url": "https://felipeferreira.net/2026/12/08/daily-news-2026-12-08/",
+          "link_text": "Daily News – 8 December 2026: OpenAI’s GPT-6.1 Terra and Claude’s Auto router"
+        },
+        {
+          "title": "生数科技开源 Vidu S3：消费级 GPU 实时 1080P（12月7—8日）",
+          "summary": "三款权重与代码在 GitHub、Hugging Face、魔搭同步开源，含虚拟人、实时编辑等方向；实时视频从演示走向可自部署。",
+          "url": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=24602",
+          "link_text": "中国AI·机器人·半导体·通信深度简报 2026-12-09"
+        },
+        {
+          "title": "Cohere 开源 Transcribe 2，MiniMax 开源 MFlashKV（12月8日早报）",
+          "summary": "前者 2B 参数 ASR 英文词错误率 4.39%、Apache 2.0；后者称把 KV Cache 成本压到约 1/100，推理成本优化仍是本周暗线。",
+          "url": "https://lininn.cn/page/ai-daily-2026-12-08-daily",
+          "link_text": "HappyWan 发布：45 秒一次成片、支持 70 个参考〖AI 早报 2026-12-08〗"
+        },
+        {
+          "title": "加密弱点后续：Anthropic 禁止用 Claude 攻击主流密码系统（12月8日）",
+          "summary": "继两家实验室披露椭圆曲线相关弱点后，Anthropic 将禁令写入使用政策，NSA 敦促加速后量子迁移；AI 安全议题直接落到政策文本。",
+          "url": "https://agihunt.info/en/daily/2026-12-09",
+          "link_text": "AGI HUNT · AI News Daily 2026-12-09 — Today's AI Highlights"
+        },
+        {
+          "title": "Artificial Analysis 榜单：中国模型全部跌出前十（截至12月8日）",
+          "summary": "前十被 Anthropic、OpenAI、Google 闭源模型包揽，排名最高的 MiniMax-M4 为 47 分、列第 12；国产模型与头部差距被量化拉开。",
+          "url": "https://news.qq.com/rain/a/20261208A0DEHM00",
+          "link_text": "中国模型全部跌出前10，中美的AI差距又拉大了？"
+        }
+      ]
+    },
+    "github": {
+      "conclusion": "12月1—7日周榜仍是智能体工具天下：Orca 一周涨星约 1.5 万居首，形式化数学仓库 anthropics/formal-math 登顶周榜榜首位置。",
+      "items": [
+        {
+          "title": "stablyai/orca",
+          "summary": "用自己的 Claude Code、Codex 等订阅跑多智能体舰队，支持桌面、移动与远程；12月1—7日约 +15,240 star，总量约 160,262。",
+          "url": "https://github.com/stablyai/orca",
+          "link_text": "stablyai/orca"
+        },
+        {
+          "title": "elementalsouls/Claude-BugHunter",
+          "summary": "给 Claude Code 的安全审计/红队技能包；本周约 +7,983 star，总量约 35,917。",
+          "url": "https://github.com/elementalsouls/Claude-BugHunter",
+          "link_text": "elementalsouls/Claude-BugHunter"
+        },
+        {
+          "title": "VoltAgent/awesome-design-md",
+          "summary": "给 AI 编程工具看的网站设计说明文件合集；本周约 +5,939 star，总量约 135,807。",
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "link_text": "VoltAgent/awesome-design-md"
+        },
+        {
+          "title": "RinDig/icm-architect",
+          "summary": "把流程设计成文件夹式智能体工作区的技能；本周约 +4,453 star，12月8日总量约 9,616，仍在日榜。",
+          "url": "https://github.com/RinDig/icm-architect",
+          "link_text": "RinDig/icm-architect"
+        },
+        {
+          "title": "anthropics/formal-math",
+          "summary": "机器可验证的数学证明仓库，居周榜第一行；本周约 +949 star，总量约 2,132，热度来自形式化验证话题。",
+          "url": "https://github.com/anthropics/formal-math",
+          "link_text": "anthropics/formal-math"
+        }
+      ]
+    },
+    "lsposed": {
+      "conclusion": "本周模块更新不断：12月8日 WaRevamp 0.6 alpha 发布，12月7日 PrismLock、Let Me Downgrade 等跟进，多为功能扩充与兼容修复。",
+      "items": [
+        {
+          "title": "WaRevamp 0.6 alpha（12月8日）",
+          "summary": "WhatsApp 增强模块：可关 Meta AI、自定义表情、冻结最后在线、来电先确认等；alpha 版，尝鲜需谨慎。",
+          "url": "https://modules.lsposed.org/module/app.djzrevamp.wa/",
+          "link_text": "WaRevamp"
+        },
+        {
+          "title": "PrismLock 1.5.1（12月7日）",
+          "summary": "三星 One UI 指纹图标与触摸动画定制；新增图标颜色设置与 Wave 水波纹效果，需支持 libxposed API 102 的 LSPosed/兼容框架。",
+          "url": "https://modules.lsposed.org/module/io.github.aureliomo.prismlock/",
+          "link_text": "PrismLock – Customize your Samsung One UI fingerprint icons and touch animations"
+        },
+        {
+          "title": "Let Me Downgrade（12月7日更新，发布页未标版本号）",
+          "summary": "绕过 Android 降级安装限制，支持 Android 12—17、需 LSPosed；本版修复冷启动时状态卡片短暂显示错误的问题。",
+          "url": "https://modules.lsposed.org/module/com.berdik.letmedowngrade/",
+          "link_text": "Let Me Downgrade"
+        },
+        {
+          "title": "SpotXero（12月2日更新，发布页未标版本号）",
+          "summary": "Spotify 增强模块维护版：提升应用内设置注入与内容过滤在新版 Spotify 上的可靠性，简化播放 Hook。",
+          "url": "https://modules.lsposed.org/module/io.github.s1ddhants1.spotxero/",
+          "link_text": "SpotXero - Spotify enhancement module"
+        },
+        {
+          "title": "FerryQR（12月2日更新，发布页未标版本号）",
+          "summary": "扫码聚合模块：收藏可变磁贴、多指滑动与历史撤销，Hook 微信扫码结果并可跳转其他应用打开。",
+          "url": "https://modules.lsposed.org/module/io.github.lcebot.ferryqr/",
+          "link_text": "FerryQR"
+        }
+      ]
+    }
+  }
+}
