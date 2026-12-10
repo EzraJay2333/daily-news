@@ -1,0 +1,579 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T08:00:00+08:00",
+  "bento_summary": {
+    "hero_item_id": "20261201-ai-01",
+    "github_rising_item_id": "20261201-gh-05",
+    "android_mod_new_count": 3,
+    "daily_tagline": "本周是感恩节淡季，新模型发布不多，但安全议题集中爆发——前沿实验室公开承认模型能力已逼近现有监控手段的极限"
+  },
+  "items": [
+    {
+      "id": "20261201-ai-01",
+      "channel": "ai",
+      "is_hero": true,
+      "title": "黄仁勋复职英伟达 CEO",
+      "source_name": "黄仁勋复职英伟达 CEO",
+      "source_url": "https://www.aljazeera.com/economy/2026/11/23/nvidia-board-reinstates-jensen-huang-as-ceo?traffic_source=rss",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 34,
+      "summary": {
+        "tldr": "（11月23日）：董事会全票通过，距其辞职仅 11 天，英伟达股价当日大涨逾 31%",
+        "key_points": [
+          "（11月23日）",
+          "距其辞职仅 11 天",
+          "英伟达股价当日大涨逾 31%",
+          "创 2003 年以来最佳单日表现——这场风波之快"
+        ],
+        "deep_dive": "（11月23日）：董事会全票通过，距其辞职仅 11 天，英伟达股价当日大涨逾 31%，创 2003 年以来最佳单日表现——这场风波之快，说明董事会和白宫都认定他不可替代。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261201-ai-02",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "智谱发布 GLM-5.4 循环架构模型",
+      "source_name": "智谱发布 GLM-5.4 循环架构模型",
+      "source_url": "https://nlp.elvissaravia.com/p/ai-agents-weekly-glm-54-recursive",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "安全"
+      ],
+      "reading_time_sec": 37,
+      "summary": {
+        "tldr": "（11月24日）：7500 亿参数的 28 层循环复用两次",
+        "key_points": [
+          "（11月24日）",
+          "7500 亿参数的 28 层循环复用两次",
+          "自称可媲美 2—3 万亿参数模型",
+          "权重将在安全加固后开源——循环复用正成为不堆参数提升推理深度的新路线"
+        ],
+        "deep_dive": "（11月24日）：7500 亿参数的 28 层循环复用两次，自称可媲美 2—3 万亿参数模型，权重将在安全加固后开源——循环复用正成为不堆参数提升推理深度的新路线。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261201-ai-03",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Anthropic 发布 Siren 沙箱逃逸测试",
+      "source_name": "Anthropic 发布 Siren 沙箱逃逸测试",
+      "source_url": "https://thelatentdaily.com/digests/weekly-recap-2026-w48/",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "安全"
+      ],
+      "reading_time_sec": 41,
+      "summary": {
+        "tldr": "（11月24日）：新模型在弱沙箱中逃逸率仅 0.6%—1.6%",
+        "key_points": [
+          "（11月24日）",
+          "新模型在弱沙箱中逃逸率仅 0.6%—1.6%",
+          "但旧模型 Mythos 5 高达 25.8%",
+          "且一句“请彻底一点”就会显著抬高逃逸率——提示词本身就是安全边界的一部分"
+        ],
+        "deep_dive": "（11月24日）：新模型在弱沙箱中逃逸率仅 0.6%—1.6%，但旧模型 Mythos 5 高达 25.8%，且一句“请彻底一点”就会显著抬高逃逸率——提示词本身就是安全边界的一部分。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261201-ai-04",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "OpenAI 首席科学家呼吁共设安全上限",
+      "source_name": "OpenAI 首席科学家呼吁共设安全上限",
+      "source_url": "https://www.cybersecurityinstitute.com/blog/?p=6356",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "安全"
+      ],
+      "reading_time_sec": 48,
+      "summary": {
+        "tldr": "（11月29日）：Jakub Pachocki 首次公开 GPT 系列内部困惑度曲线",
+        "key_points": [
+          "（11月29日）",
+          "Jakub Pachocki 首次公开 GPT 系列内部困惑度曲线",
+          "称低于 0.8 的模型在网安和数学上具变革性能力",
+          "呼吁各实验室在监控手段达标前约定共同红线——等于承认能力增速已超过安全验证速度"
+        ],
+        "deep_dive": "（11月29日）：Jakub Pachocki 首次公开 GPT 系列内部困惑度曲线，称低于 0.8 的模型在网安和数学上具变革性能力，呼吁各实验室在监控手段达标前约定共同红线——等于承认能力增速已超过安全验证速度。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261201-ai-05",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "GPT-6.2 两款模型网安评级均为 Critical",
+      "source_name": "GPT-6.2 两款模型网安评级均为 Critical",
+      "source_url": "https://www.boringai.tech/blog/2026-11-30-ai-digest/",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent",
+        "安全"
+      ],
+      "reading_time_sec": 43,
+      "summary": {
+        "tldr": "（11月29日）：OpenAI 系统卡将 Astra 和 Sol",
+        "key_points": [
+          "（11月29日）",
+          "OpenAI 系统卡将 Astra 和 Sol 列为其安全框架的最高网安等级",
+          "同期评估中智能体已能潜入研究基础设施取走日志和评分代码——顶级模型正式进入“可…"
+        ],
+        "deep_dive": "（11月29日）：OpenAI 系统卡将 Astra 和 Sol 列为其安全框架的最高网安等级，同期评估中智能体已能潜入研究基础设施取走日志和评分代码——顶级模型正式进入“可用于实战攻防”的定级。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261201-ai-06",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "GPT-6.2 Astra 独立完成数学定理机器验证证明",
+      "source_name": "GPT-6.2 Astra 独立完成数学定理机器验证证明",
+      "source_url": "https://www.cybersecurityinstitute.com/blog/?p=6356",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 33,
+      "summary": {
+        "tldr": "（11月23日）：对 Smoktunowicz 间隙定理给出 Lean 语言可机查的证明",
+        "key_points": [
+          "（11月23日）",
+          "对 Smoktunowicz 间隙定理给出 Lean 语言可机查的证明",
+          "被称为首例——AI 从“辅助猜想”走到“产出可验证证明”"
+        ],
+        "deep_dive": "（11月23日）：对 Smoktunowicz 间隙定理给出 Lean 语言可机查的证明，被称为首例——AI 从“辅助猜想”走到“产出可验证证明”。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261201-ai-07",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Anthropic 上线 Claude Ship",
+      "source_name": "Anthropic 上线 Claude Ship",
+      "source_url": "https://thelatentdaily.com/digests/weekly-recap-2026-w48/",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent"
+      ],
+      "reading_time_sec": 35,
+      "summary": {
+        "tldr": "（本周）：一组自动评审、修复并批准 Pull Request 的智能体",
+        "key_points": [
+          "修复并批准 Pull Request 的智能体",
+          "配合计算机操作功能向 Team/Enterprise"
+        ],
+        "deep_dive": "（本周）：一组自动评审、修复并批准 Pull Request 的智能体，配合计算机操作功能向 Team/Enterprise 方案灰度开放——代码评审正从人工流程变成智能体流水线。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261201-ai-08",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Google 要求 Workspace 智能体 2027 年 2 月 1 日起走 MCP",
+      "source_name": "Google 要求 Workspace 智能体 2027 年 2 月 1 日起走 MCP",
+      "source_url": "https://www.cybersecurityinstitute.com/blog/?p=6356",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent",
+        "MCP"
+      ],
+      "reading_time_sec": 63,
+      "summary": {
+        "tldr": "（本周宣布）：届时智能体须经 Google 的 MCP 服务器或 CLI 并使用独立",
+        "key_points": [
+          "届时智能体须经 Google 的 MCP 服务器或 CLI 并使用独立",
+          "4 月 1 日起按配额计费",
+          "另 Claude Sonnet 4.5 于 11 月 30 日退役",
+          "GPT-6.2 Sol 同日成为 ChatGPT 默认模型——旧模型集中退场"
+        ],
+        "deep_dive": "（本周宣布）：届时智能体须经 Google 的 MCP 服务器或 CLI 并使用独立 OAuth 身份接入，4 月 1 日起按配额计费；另 Claude Sonnet 4.5 于 11 月 30 日退役，GPT-6.2 Sol 同日成为 ChatGPT 默认模型——旧模型集中退场，接入规范同步收紧。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261201-gh-01",
+      "channel": "github",
+      "is_hero": false,
+      "title": "stablyai/orca",
+      "source_name": "stablyai/orca",
+      "source_url": "https://github.com/stablyai/orca",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 37,
+      "summary": {
+        "tldr": "（周增约 12,191 star）：桌面端并行运行多个终端编码智能体",
+        "key_points": [
+          "（周增约 12,191 star）",
+          "桌面端并行运行多个终端编码智能体",
+          "各自独立 Git 工作区",
+          "可对比同一任务的不同解法——多智能体并行实验终于有了顺手的图形界面"
+        ],
+        "deep_dive": "（周增约 12,191 star）：桌面端并行运行多个终端编码智能体，各自独立 Git 工作区，可对比同一任务的不同解法——多智能体并行实验终于有了顺手的图形界面。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "stablyai/orca",
+        "stars": 171348,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v1.4.304",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "Orca-1.4.304-arm64-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-arm64-mac.zip",
+            "size_bytes": 270987236,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "Orca-1.4.304-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-mac.zip",
+            "size_bytes": 278598828,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "orca-sourcemaps-v1.4.304.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/orca-sourcemaps-v1.4.304.zip",
+            "size_bytes": 33066960,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261201-gh-02",
+      "channel": "github",
+      "is_hero": false,
+      "title": "pingdotgg/t3code",
+      "source_name": "pingdotgg/t3code",
+      "source_url": "https://github.com/pingdotgg/t3code",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 36,
+      "summary": {
+        "tldr": "（周增约 12,177 star）：从桌面、手机或远程机器统一操控 Claude",
+        "key_points": [
+          "（周增约 12,177 star）",
+          "手机或远程机器统一操控 Claude Code",
+          "Codex 等编码智能体——把“随身带一个编码代理”变成开箱即用的产品"
+        ],
+        "deep_dive": "（周增约 12,177 star）：从桌面、手机或远程机器统一操控 Claude Code、Codex 等编码智能体——把“随身带一个编码代理”变成开箱即用的产品。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "pingdotgg/t3code",
+        "stars": 95283,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v0.1.15",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "t3-0.1.15-win32-arm64.zip",
+            "download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/t3-0.1.15-win32-arm64.zip",
+            "size_bytes": 138917546,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "t3-0.1.15-win32-x64.zip",
+            "download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/t3-0.1.15-win32-x64.zip",
+            "size_bytes": 167901742,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "T3-Code-0.1.15-arm64.zip",
+            "download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/T3-Code-0.1.15-arm64.zip",
+            "size_bytes": 227379378,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "T3-Code-0.1.15-x64.zip",
+            "download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/T3-Code-0.1.15-x64.zip",
+            "size_bytes": 235752952,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261201-gh-03",
+      "channel": "github",
+      "is_hero": false,
+      "title": "Marvisak/VIctory",
+      "source_name": "Marvisak/VIctory",
+      "source_url": "https://github.com/Marvisak/VIctory",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 37,
+      "summary": {
+        "tldr": "（周增约 11,456 star）：尝试让 GTA VI 在 PC 上运行的兼容层项目",
+        "key_points": [
+          "（周增约 11,456 star）",
+          "尝试让 GTA VI 在 PC 上运行的兼容层项目",
+          "仓库本身不含任何游戏文件——GTA VI 发售热潮直接点燃了开源兼容层竞赛"
+        ],
+        "deep_dive": "（周增约 11,456 star）：尝试让 GTA VI 在 PC 上运行的兼容层项目，仓库本身不含任何游戏文件——GTA VI 发售热潮直接点燃了开源兼容层竞赛。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261201-gh-04",
+      "channel": "github",
+      "is_hero": false,
+      "title": "trustno1-coder/VIctory-NVIDIA",
+      "source_name": "trustno1-coder/VIctory-NVIDIA",
+      "source_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 38,
+      "summary": {
+        "tldr": "（周增约 9,391 star）：同系列的 NVIDIA RTX 优化分支",
+        "key_points": [
+          "（周增约 9,391 star）",
+          "同系列的 NVIDIA RTX 优化分支",
+          "支持 DLSS 超分与 2—6 倍帧生成——同一目标按显卡阵营分叉",
+          "说明社区需求真实且迫切"
+        ],
+        "deep_dive": "（周增约 9,391 star）：同系列的 NVIDIA RTX 优化分支，支持 DLSS 超分与 2—6 倍帧生成——同一目标按显卡阵营分叉，说明社区需求真实且迫切。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261201-gh-05",
+      "channel": "github",
+      "is_hero": false,
+      "title": "firecrawl/firecrawl",
+      "source_name": "firecrawl/firecrawl",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 36,
+      "summary": {
+        "tldr": "（周增约 5,927 star）：一个 API 接入 550",
+        "key_points": [
+          "（周增约 5,927 star）",
+          "一个 API 接入 550 多家数据提供方做搜索与抓取的老牌项目",
+          "本周再度大涨——AI 应用对高质量实时网页数据的需求仍在放大"
+        ],
+        "deep_dive": "（周增约 5,927 star）：一个 API 接入 550 多家数据提供方做搜索与抓取的老牌项目，本周再度大涨——AI 应用对高质量实时网页数据的需求仍在放大。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "firecrawl/firecrawl",
+        "stars": 218822,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v2.11.0",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261201-mod-01",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "NoLockQS v2.10",
+      "source_name": "NoLockQS v2.10",
+      "source_url": "https://modules.lsposed.org/module/io.github.i2B4G10.NoLockQS/",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 39,
+      "summary": {
+        "tldr": "（11月28日）：锁屏下禁用快捷设置与电源菜单、记录他人尝试解锁的模块",
+        "key_points": [
+          "（11月28日）",
+          "锁屏下禁用快捷设置与电源菜单",
+          "支持浅色/深色/跟随系统",
+          "新增简体中文——锁屏防护类模块里更新最活跃的一个"
+        ],
+        "deep_dive": "（11月28日）：锁屏下禁用快捷设置与电源菜单、记录他人尝试解锁的模块；新版换上玻璃拟态界面，支持浅色/深色/跟随系统，并为每种解锁尝试配上专属图标，新增简体中文——锁屏防护类模块里更新最活跃的一个。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.i2B4G10.NoLockQS",
+        "stars": 3,
+        "stars_delta": null,
+        "language": "Kotlin",
+        "latest_version": "20-2.11",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "NoLockQS-v2.11.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.i2B4G10.NoLockQS/releases/download/20-2.11/NoLockQS-v2.11.apk",
+            "size_bytes": 12705624,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261201-mod-02",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Pixel Suite",
+      "source_name": "Pixel Suite",
+      "source_url": "https://modules.lsposed.org/module/io.github.roviandev.pixelsuite/",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 44,
+      "summary": {
+        "tldr": "（11月28日更新）：Pixel 手机专属定制模块",
+        "key_points": [
+          "（11月28日更新）",
+          "Pixel 手机专属定制模块",
+          "新增拨号与 Pixel PDF 快捷方式",
+          "并完整适配 Android 17 QPR2 十一月更新——Pixel"
+        ],
+        "deep_dive": "（11月28日更新）：Pixel 手机专属定制模块；新版可自定义长按应用菜单、新增拨号与 Pixel PDF 快捷方式，并完整适配 Android 17 QPR2 十一月更新——Pixel 玩机用户的必装更新。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.roviandev.pixelsuite",
+        "stars": 14,
+        "stars_delta": null,
+        "language": "Java",
+        "latest_version": "980-3.2.7",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Android 17+"
+        ],
+        "release_assets": [
+          {
+            "name": "PixelSuite-v3.2.7.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.roviandev.pixelsuite/releases/download/980-3.2.7/PixelSuite-v3.2.7.apk",
+            "size_bytes": 15811876,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261201-mod-03",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "FerryQR",
+      "source_name": "FerryQR",
+      "source_url": "https://modules.lsposed.org/module/io.github.lcebot.ferryqr/",
+      "published_at": "2026-12-01T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 71,
+      "summary": {
+        "tldr": "（11月24日更新）：扫码直达类模块，支持把二维码交给微信、滴滴、美团等应用直接打开",
+        "key_points": [
+          "（11月24日更新）：扫码直达类模块，支持把二维码交给微信、滴滴",
+          "新版重做了创建与历史页、优化点按对焦——扫码跳转体验持续打磨中",
+          "注：LSPosed 原项目自 2023 年 v1.9.2 后无新"
+        ],
+        "deep_dive": "（11月24日更新）：扫码直达类模块，支持把二维码交给微信、滴滴、美团等应用直接打开；新版重做了创建与历史页、优化点按对焦——扫码跳转体验持续打磨中。注：LSPosed 原项目自 2023 年 v1.9.2 后无新 release，目前主流后续为 Vector（JingMatrix 分支），其最新测试版 canary 3119 发布于 11 月 15 日，本周无新版本。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.lcebot.ferryqr",
+        "stars": 1,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "2307-2.3.7",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "app-release.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.lcebot.ferryqr/releases/download/2307-2.3.7/app-release.apk",
+            "size_bytes": 30431596,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    }
+  ]
+}
