@@ -1,0 +1,631 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T08:00:00+08:00",
+  "bento_summary": {
+    "hero_item_id": "20261208-ai-01",
+    "github_rising_item_id": "20261208-gh-02",
+    "android_mod_new_count": 5,
+    "daily_tagline": "本周国产算力与开放权重是主线，DeepSeek、MiniMax、阿里接连拿出硬核工程成果"
+  },
+  "items": [
+    {
+      "id": "20261208-ai-01",
+      "channel": "ai",
+      "is_hero": true,
+      "title": "OpenAI 与 Anthropic 联合声明（12月5日）",
+      "source_name": "AI daily, 7-Dec-26",
+      "source_url": "https://observatory.mgorsky.net/archive/596/",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "安全"
+      ],
+      "reading_time_sec": 35,
+      "summary": {
+        "tldr": "两家在测试未发布模型时发现保护互联网的加密存在数学弱点",
+        "key_points": [
+          "两家在测试未发布模型时发现保护互联网的加密存在数学弱点",
+          "已报告美国政府并将后量子迁移提前到 2027 年上半年",
+          "AI 能力直接冲击互联网安全基础"
+        ],
+        "deep_dive": "两家在测试未发布模型时发现保护互联网的加密存在数学弱点，已报告美国政府并将后量子迁移提前到 2027 年上半年，方法不公开；AI 能力直接冲击互联网安全基础。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261208-ai-02",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "DeepSeek 开源 DeepInfer 昇腾生产级推理代码（12月1日）",
+      "source_name": "DeepSeek Just Open-Sourced Its Production Inference Code for Huawei Ascend Chips",
+      "source_url": "https://dev.to/paullovelace/deepseek-just-open-sourced-its-production-inference-code-for-huawei-ascend-chips-138-tokenssec-4ice",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 38,
+      "summary": {
+        "tldr": "Apache 2.0，支持华为昇腾 950DT 与英伟达 SM100",
+        "key_points": [
+          "Apache 2.0",
+          "支持华为昇腾 950DT 与英伟达 SM100",
+          "线上单集群日处理 155 万亿 token",
+          "单流约 138 token/秒"
+        ],
+        "deep_dive": "Apache 2.0，支持华为昇腾 950DT 与英伟达 SM100，线上单集群日处理 155 万亿 token、单流约 138 token/秒；证明国产卡能承接大规模生产流量。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261208-ai-03",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "阿里发布 Qwen4-35B-A3B（12月4日）",
+      "source_name": "AI Model Releases in December 2026",
+      "source_url": "https://af.net/ja/realtime/ai-model-releases-december-2026/",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型"
+      ],
+      "reading_time_sec": 24,
+      "summary": {
+        "tldr": "原生多模态 MoE，1M 上下文，Apache 2.0 开放权重，可本地/单卡运行",
+        "key_points": [
+          "原生多模态 MoE",
+          "Apache 2.0 开放权重",
+          "可本地/单卡运行",
+          "是本周最适合本地部署的新模型"
+        ],
+        "deep_dive": "原生多模态 MoE，1M 上下文，Apache 2.0 开放权重，可本地/单卡运行，是本周最适合本地部署的新模型。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261208-ai-04",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "MiniMax 发布 M4（12月3日）",
+      "source_name": "国产大模型，出了一口恶气",
+      "source_url": "https://www.163.com/dy/article/LDJ2PVMM05119FMA.html",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 25,
+      "summary": {
+        "tldr": "原生多模态，针对华为昇腾等非英伟达硬件优化，API 先行、权重待开放",
+        "key_points": [
+          "原生多模态，针对华为昇腾等非英伟达硬件优化，API 先行、权重待开放",
+          "用 SSD 卸载缓存等工程手段硬刚算力墙"
+        ],
+        "deep_dive": "原生多模态，针对华为昇腾等非英伟达硬件优化，API 先行、权重待开放；用 SSD 卸载缓存等工程手段硬刚算力墙。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261208-ai-05",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Google 发布 Gemini 4 Live 与 MedGemma 2（12月2—3日）",
+      "source_name": "AI Releases Tracker (Dec 2026)",
+      "source_url": "https://ai.vi.ki/releases",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型"
+      ],
+      "reading_time_sec": 30,
+      "summary": {
+        "tldr": "前者首字音频延迟降 3 倍以上、Live Translate 覆盖 70+ 语言",
+        "key_points": [
+          "前者首字音频延迟降 3 倍以上",
+          "Live Translate 覆盖 70+ 语言",
+          "后者是开放权重医疗模型",
+          "语音与垂直开放模型同时推进"
+        ],
+        "deep_dive": "前者首字音频延迟降 3 倍以上、Live Translate 覆盖 70+ 语言，后者是开放权重医疗模型；语音与垂直开放模型同时推进。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261208-ai-06",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "中国电信发布星辰 Xing4.1-Preview（12月4日）",
+      "source_name": "星辰大模型Xing4.1-Preview正式发布",
+      "source_url": "https://news.zol.com.cn/1281/12812684.html",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent"
+      ],
+      "reading_time_sec": 17,
+      "summary": {
+        "tldr": "285B 总参、17B 激活，基于国产芯片与国产框架全流程训练，面向代码与长程智能体。",
+        "key_points": [
+          "基于国产芯片与国产框架全流程训练",
+          "面向代码与长程智能体"
+        ],
+        "deep_dive": "285B 总参、17B 激活，基于国产芯片与国产框架全流程训练，面向代码与长程智能体。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261208-ai-07",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Anthropic 放慢前沿训练、OpenAI 提出超智能上限（11月30日—12月4日周报）",
+      "source_name": "The Week in AI: The Frontier Gets a Speed Limit",
+      "source_url": "https://www.kyleetter.com/blog/the-week-in-ai-december-4-2026",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 31,
+      "summary": {
+        "tldr": "Anthropic 下一代预训练推迟到 2027 年1月最早",
+        "key_points": [
+          "Anthropic 下一代预训练推迟到 2027 年1月最早",
+          "并自愿等待 14 天再用新模型辅助开发后继模型",
+          "发布日期从此都要留备选方案"
+        ],
+        "deep_dive": "Anthropic 下一代预训练推迟到 2027 年1月最早，并自愿等待 14 天再用新模型辅助开发后继模型；发布日期从此都要留备选方案。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261208-gh-01",
+      "channel": "github",
+      "is_hero": false,
+      "title": "bilibili/GPT-SoVITS",
+      "source_name": "bilibili/GPT-SoVITS",
+      "source_url": "https://github.com/bilibili/GPT-SoVITS",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 20,
+      "summary": {
+        "tldr": "1 分钟语音数据即可训练 TTS、少样本声音克隆，本周约 +64,349 star",
+        "key_points": [
+          "1 分钟语音数据即可训练 TTS",
+          "本周约 +64,349 star"
+        ],
+        "deep_dive": "1 分钟语音数据即可训练 TTS、少样本声音克隆，本周约 +64,349 star，居周榜第一。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "bilibili/GPT-SoVITS",
+        "stars": 64497,
+        "stars_delta": null,
+        "language": "Python",
+        "latest_version": "20250606v2pro",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261208-gh-02",
+      "channel": "github",
+      "is_hero": false,
+      "title": "stablyai/orca",
+      "source_name": "stablyai/orca",
+      "source_url": "https://github.com/stablyai/orca",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 26,
+      "summary": {
+        "tldr": "用自己的订阅（Claude Code、Codex 等）跑机器人舰队，支持桌面、移动与远程",
+        "key_points": [
+          "用自己的订阅（Claude Code",
+          "Codex 等）跑机器人舰队",
+          "本周约 +13,030 star"
+        ],
+        "deep_dive": "用自己的订阅（Claude Code、Codex 等）跑机器人舰队，支持桌面、移动与远程，本周约 +13,030 star。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "stablyai/orca",
+        "stars": 171348,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v1.4.304",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "Orca-1.4.304-arm64-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-arm64-mac.zip",
+            "size_bytes": 270987236,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "Orca-1.4.304-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-mac.zip",
+            "size_bytes": 278598828,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "orca-sourcemaps-v1.4.304.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/orca-sourcemaps-v1.4.304.zip",
+            "size_bytes": 33066960,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261208-gh-03",
+      "channel": "github",
+      "is_hero": false,
+      "title": "magnitudedev/magnitude",
+      "source_name": "magnitudedev/magnitude",
+      "source_url": "https://github.com/magnitudedev/magnitude",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 26,
+      "summary": {
+        "tldr": "Rust 推理引擎，把模型摊到 GPU、内存与 SSD 上，在普通 Mac/PC 上运行",
+        "key_points": [
+          "Rust 推理引擎",
+          "把模型摊到 GPU",
+          "内存与 SSD 上",
+          "本周约 +10,659 star"
+        ],
+        "deep_dive": "Rust 推理引擎，把模型摊到 GPU、内存与 SSD 上，在普通 Mac/PC 上运行，本周约 +10,659 star。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "magnitudedev/magnitude",
+        "stars": 15672,
+        "stars_delta": null,
+        "language": "Rust",
+        "latest_version": "@magnitudedev/cli@0.3.25",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "magnitude-desktop-darwin-arm64.zip",
+            "download_url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.25/magnitude-desktop-darwin-arm64.zip",
+            "size_bytes": 197811766,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "magnitude-desktop-darwin-x64.zip",
+            "download_url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.25/magnitude-desktop-darwin-x64.zip",
+            "size_bytes": 209526918,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261208-gh-04",
+      "channel": "github",
+      "is_hero": false,
+      "title": "wrong-nebula/forma",
+      "source_name": "wrong-nebula/forma",
+      "source_url": "https://github.com/wrong-nebula/forma",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent",
+        "MCP"
+      ],
+      "reading_time_sec": 38,
+      "summary": {
+        "tldr": "1.2 MB 纯 Rust 重写的无头 Blender",
+        "key_points": [
+          "1.2 MB 纯 Rust 重写的无头 Blender",
+          "面向 AI 智能体的 3D 建模引擎 + CLI + MCP 服务器",
+          "本周约 +10,311 star"
+        ],
+        "deep_dive": "1.2 MB 纯 Rust 重写的无头 Blender，面向 AI 智能体的 3D 建模引擎 + CLI + MCP 服务器，12月新建、本周约 +10,311 star。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261208-gh-05",
+      "channel": "github",
+      "is_hero": false,
+      "title": "RinDig/icm-architect",
+      "source_name": "RinDig/icm-architect",
+      "source_url": "https://github.com/RinDig/icm-architect",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 23,
+      "summary": {
+        "tldr": "把流程变成文件夹式智能体工作区的技能，12月7日日榜单日约 +2,723 star",
+        "key_points": [
+          "把流程变成文件夹式智能体工作区的技能",
+          "12月7日日榜单日约 +2,723 star",
+          "是当日涨星最快的"
+        ],
+        "deep_dive": "把流程变成文件夹式智能体工作区的技能，12月7日日榜单日约 +2,723 star，是当日涨星最快的。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "RinDig/icm-architect",
+        "stars": 10759,
+        "stars_delta": null,
+        "language": "Python",
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261208-mod-01",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Re: TeleVIP",
+      "source_name": "Re: TeleVIP",
+      "source_url": "https://modules.lsposed.org/module/io.github.re_televip.televip/",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 47,
+      "summary": {
+        "tldr": "（12月7日，发布页未标版本号）：Telegram 增强",
+        "key_points": [
+          "（12月7日，发布页未标版本号）：Telegram 增强",
+          "新增 Nicegram、iMe、Turrit、XPlus 支持",
+          "需 Vector 2.2+"
+        ],
+        "deep_dive": "（12月7日，发布页未标版本号）：Telegram 增强；新增 Nicegram、iMe、Turrit、XPlus 支持，Premium 可导出全部聊天，修复 Momogram/iMe/Plus 新版功能失效。需 Vector 2.2+。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.re_televip.televip",
+        "stars": 57,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "399-1.9",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "TeleVip-1.9-release.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.re_televip.televip/releases/download/399-1.9/TeleVip-1.9-release.apk",
+            "size_bytes": 1080182,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261208-mod-02",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "NoLockQS v2.11",
+      "source_name": "NoLockQS v2.11",
+      "source_url": "https://modules.lsposed.org/module/io.github.i2B4G10.NoLockQS/",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 21,
+      "summary": {
+        "tldr": "（12月7日）：锁屏快捷设置相关模块的维护版，升级 Kotlin 工具链与库",
+        "key_points": [
+          "锁屏快捷设置相关模块的维护版",
+          "升级 Kotlin 工具链与库",
+          "保持与最新环境兼容"
+        ],
+        "deep_dive": "（12月7日）：锁屏快捷设置相关模块的维护版，升级 Kotlin 工具链与库，保持与最新环境兼容。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.i2B4G10.NoLockQS",
+        "stars": 3,
+        "stars_delta": null,
+        "language": "Kotlin",
+        "latest_version": "20-2.11",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "NoLockQS-v2.11.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.i2B4G10.NoLockQS/releases/download/20-2.11/NoLockQS-v2.11.apk",
+            "size_bytes": 12705624,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261208-mod-03",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "YouTube Hide Ads 1.4.4",
+      "source_name": "YouTube Hide Ads 1.4.4",
+      "source_url": "https://modules.lsposed.org/module/io.github.mrxsin.youtubehideads/",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 51,
+      "summary": {
+        "tldr": "（12月7日）：YouTube/YouTube Music 增强",
+        "key_points": [
+          "（12月7日）：YouTube/YouTube Music 增强",
+          "设置页重做、新增本地统计与下载画质选择，外部下载改传 HLS 链接",
+          "已在 Pixel 8 Pro、Android 17"
+        ],
+        "deep_dive": "（12月7日）：YouTube/YouTube Music 增强；设置页重做、新增本地统计与下载画质选择，外部下载改传 HLS 链接。已在 Pixel 8 Pro、Android 17、YouTube 21.47 上验证，arm64 only。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.mrxsin.youtubehideads",
+        "stars": 10,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "169-1.4.4",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Android 17+"
+        ],
+        "release_assets": [
+          {
+            "name": "YouTubeHideAds-v1.4.4.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.mrxsin.youtubehideads/releases/download/169-1.4.4/YouTubeHideAds-v1.4.4.apk",
+            "size_bytes": 4690415,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261208-mod-04",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Pixel Suite",
+      "source_name": "Pixel Suite",
+      "source_url": "https://modules.lsposed.org/module/io.github.roviandev.pixelsuite/",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 26,
+      "summary": {
+        "tldr": "（12月6日，发布页未标版本号）：Pixel 功能增强套件",
+        "key_points": [
+          "发布页未标版本号）",
+          "Pixel 功能增强套件",
+          "双击电源开 Wallet 等"
+        ],
+        "deep_dive": "（12月6日，发布页未标版本号）：Pixel 功能增强套件；新增健康自检、长按菜单自定义、双击电源开 Wallet 等，覆盖安装后重启。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.roviandev.pixelsuite",
+        "stars": 14,
+        "stars_delta": null,
+        "language": "Java",
+        "latest_version": "980-3.2.7",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "PixelSuite-v3.2.7.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.roviandev.pixelsuite/releases/download/980-3.2.7/PixelSuite-v3.2.7.apk",
+            "size_bytes": 15811876,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261208-mod-05",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "FacePass 3.0",
+      "source_name": "FacePass 3.0",
+      "source_url": "https://modules.lsposed.org/module/io.github.axiom_fn.facepass/",
+      "published_at": "2026-12-08T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 36,
+      "summary": {
+        "tldr": "（12月5日）：让 ColorOS 人脸解锁可用于应用内认证",
+        "key_points": [
+          "（12月5日）：让 ColorOS 人脸解锁可用于应用内认证",
+          "新版要求先用密码/指纹解锁屏幕，新增流体云人脸样式",
+          "仅支持 ColorOS 17，覆盖安装后重启"
+        ],
+        "deep_dive": "（12月5日）：让 ColorOS 人脸解锁可用于应用内认证；新版要求先用密码/指纹解锁屏幕，新增流体云人脸样式。仅支持 ColorOS 17，覆盖安装后重启。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.axiom_fn.facepass",
+        "stars": 2,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "5-3.0",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "FacePass-v3.0.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.axiom_fn.facepass/releases/download/5-3.0/FacePass-v3.0.apk",
+            "size_bytes": 2323039,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    }
+  ]
+}
