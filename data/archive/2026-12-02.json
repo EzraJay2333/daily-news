@@ -1,0 +1,523 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T08:00:00+08:00",
+  "bento_summary": {
+    "hero_item_id": "20261202-ai-01",
+    "github_rising_item_id": "20261202-gh-01",
+    "android_mod_new_count": 2,
+    "daily_tagline": "本周没有新的前沿大模型发布，主角是安全与监管：Anthropic 主动踩刹车并呼吁立法，欧盟 AI 法案新禁令今天生效"
+  },
+  "items": [
+    {
+      "id": "20261202-ai-01",
+      "channel": "ai",
+      "is_hero": true,
+      "title": "Anthropic 暂缓前沿模型发布并呼吁立法（11月30日）",
+      "source_name": "Computerworld",
+      "source_url": "https://www.computerworld.com/article/4255101/anthropic-pauses-frontier-model-releases-seeks-ai-regulation.html",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 35,
+      "summary": {
+        "tldr": "CEO Amodei 发文称下一代模型预训练从 11 月推迟到明年 1 月，至少推迟六周",
+        "key_points": [
+          "CEO Amodei 发文称下一代模型预训练从 11 月推迟到明年 1 月",
+          "并提议政府强制检测",
+          "有权叫停高风险发布",
+          "这是本周最重磅的行业转向信号"
+        ],
+        "deep_dive": "CEO Amodei 发文称下一代模型预训练从 11 月推迟到明年 1 月，至少推迟六周，并提议政府强制检测、有权叫停高风险发布；这是本周最重磅的行业转向信号。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261202-ai-02",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Cursor 更名为 Grok Build（11月30日）",
+      "source_name": "Atlasnote",
+      "source_url": "https://www.atlasnote.ai/en/brief/2026-12-01-daily",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent"
+      ],
+      "reading_time_sec": 32,
+      "summary": {
+        "tldr": "SpaceXSI 将 Cursor 重命名为 Grok Build",
+        "key_points": [
+          "SpaceXSI 将 Cursor 重命名为 Grok Build",
+          "重写 Agents 窗口并统一终端界面",
+          "最常用的编程工具之一换了东家和名字"
+        ],
+        "deep_dive": "SpaceXSI 将 Cursor 重命名为 Grok Build，重写 Agents 窗口并统一终端界面；最常用的编程工具之一换了东家和名字。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261202-ai-03",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "字节 Seed 发布 Seed Audio 1.5（11月30日）",
+      "source_name": "Atlasnote",
+      "source_url": "https://www.atlasnote.ai/en/brief/2026-12-01-daily",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 18,
+      "summary": {
+        "tldr": "支持视频参考、灵活音轨分离，最长可生成 6 分钟音频，面向影视、广告和播客制作。",
+        "key_points": [
+          "支持视频参考、灵活音轨分离，最长可生成 6 分钟音频，面向影视、广告和播客制作"
+        ],
+        "deep_dive": "支持视频参考、灵活音轨分离，最长可生成 6 分钟音频，面向影视、广告和播客制作。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261202-ai-04",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Mistral 开源多模态嵌入模型 Clipstral（11月30日）",
+      "source_name": "Atlasnote",
+      "source_url": "https://www.atlasnote.ai/en/brief/2026-12-01-daily",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型"
+      ],
+      "reading_time_sec": 15,
+      "summary": {
+        "tldr": "12.4 亿参数，Apache 2.0 协议开放权重与推理代码。",
+        "key_points": [
+          "12.4 亿参数",
+          "Apache 2.0 协议开放权重与推理代码"
+        ],
+        "deep_dive": "12.4 亿参数，Apache 2.0 协议开放权重与推理代码。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261202-ai-05",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "欧盟《AI 法案》新禁令与标识要求今天生效（12月2日）",
+      "source_name": "周刊 AI 动向",
+      "source_url": "https://wfhradio.tokyo/blog/ai-weekly-report-2026-11-29/",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 23,
+      "summary": {
+        "tldr": "未经同意的性图像等生成式 AI 新禁令开始适用，现有生成式 AI",
+        "key_points": [
+          "未经同意的性图像等生成式 AI 新禁令开始适用",
+          "现有生成式 AI 系统的机器可读输出标识宽限期结束"
+        ],
+        "deep_dive": "未经同意的性图像等生成式 AI 新禁令开始适用，现有生成式 AI 系统的机器可读输出标识宽限期结束。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261202-ai-06",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "FCC 批准 SpaceX 轨道 AI 数据中心 Starmind（11月25日）",
+      "source_name": "周刊 AI 动向",
+      "source_url": "https://wfhradio.tokyo/blog/ai-weekly-report-2026-11-29/",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 21,
+      "summary": {
+        "tldr": "最多 100 万颗非静止轨道卫星，卫星本身在轨充当数据中心",
+        "key_points": [
+          "最多 100 万颗非静止轨道卫星",
+          "卫星本身在轨充当数据中心",
+          "2033 年前至少部署 1 颗"
+        ],
+        "deep_dive": "最多 100 万颗非静止轨道卫星，卫星本身在轨充当数据中心，2033 年前至少部署 1 颗。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261202-ai-07",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "GitHub Copilot 代码评审重构并推出 Max 档（11月30日）",
+      "source_name": "Atlasnote",
+      "source_url": "https://www.atlasnote.ai/en/brief/2026-12-01-daily",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent"
+      ],
+      "reading_time_sec": 15,
+      "summary": {
+        "tldr": "围绕多智能体集成重建代码评审，新增 Max 档位。",
+        "key_points": [
+          "围绕多智能体集成重建代码评审",
+          "新增 Max 档位"
+        ],
+        "deep_dive": "围绕多智能体集成重建代码评审，新增 Max 档位。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261202-ai-08",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "软银集团股价单日暴跌 14.8%（11月25日）",
+      "source_name": "周刊 AI 动向",
+      "source_url": "https://wfhradio.tokyo/blog/ai-weekly-report-2026-11-29/",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 24,
+      "summary": {
+        "tldr": "收于 2696.5 日元，四天内第二次跌约 15%，较 6 月高点跌约 69%",
+        "key_points": [
+          "收于 2696.5 日元",
+          "四天内第二次跌约 15%",
+          "较 6 月高点跌约 69%",
+          "AI 投资叙事遇冷的缩影"
+        ],
+        "deep_dive": "收于 2696.5 日元，四天内第二次跌约 15%，较 6 月高点跌约 69%，AI 投资叙事遇冷的缩影。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261202-gh-01",
+      "channel": "github",
+      "is_hero": false,
+      "title": "stablyai/orca",
+      "source_name": "stablyai/orca",
+      "source_url": "https://github.com/stablyai/orca",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 35,
+      "summary": {
+        "tldr": "用自己的订阅（Claude Code、Codex、Grok 等）跑一支机器人舰队的桌面端",
+        "key_points": [
+          "用自己的订阅（Claude Code",
+          "Grok 等）跑一支机器人舰队的桌面端",
+          "可在多个工作区并行比较不同编码智能体",
+          "本周 +11k 星"
+        ],
+        "deep_dive": "用自己的订阅（Claude Code、Codex、Grok 等）跑一支机器人舰队的桌面端，可在多个工作区并行比较不同编码智能体；本周 +11k 星，总计 147k。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "stablyai/orca",
+        "stars": 171348,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v1.4.304",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "Orca-1.4.304-arm64-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-arm64-mac.zip",
+            "size_bytes": 270987236,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "Orca-1.4.304-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-mac.zip",
+            "size_bytes": 278598828,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "orca-sourcemaps-v1.4.304.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/orca-sourcemaps-v1.4.304.zip",
+            "size_bytes": 33066960,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261202-gh-02",
+      "channel": "github",
+      "is_hero": false,
+      "title": "trustno1-coder/VIctory-NVIDIA",
+      "source_name": "trustno1-coder/VIctory-NVIDIA",
+      "source_url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 33,
+      "summary": {
+        "tldr": "为 NVIDIA RTX 显卡调校的 Xbox Series 兼容层",
+        "key_points": [
+          "为 NVIDIA RTX 显卡调校的 Xbox Series 兼容层",
+          "6 天前新建的仓库",
+          "一周 +11.4k 星",
+          "总计 11.4k"
+        ],
+        "deep_dive": "为 NVIDIA RTX 显卡调校的 Xbox Series 兼容层，DLSS 帧生成加持；6 天前新建的仓库，一周 +11.4k 星，总计 11.4k。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261202-gh-03",
+      "channel": "github",
+      "is_hero": false,
+      "title": "elementalsouls/Claude-BugHunter",
+      "source_name": "elementalsouls/Claude-BugHunter",
+      "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 22,
+      "summary": {
+        "tldr": "83 个技能把 Claude Code 变成捉虫搭档",
+        "key_points": [
+          "83 个技能把 Claude Code 变成捉虫搭档",
+          "单日 +1,590 星",
+          "总计 31.4k"
+        ],
+        "deep_dive": "83 个技能把 Claude Code 变成捉虫搭档；单日 +1,590 星，总计 31.4k。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "elementalsouls/Claude-BugHunter",
+        "stars": 37197,
+        "stars_delta": null,
+        "language": "Python",
+        "latest_version": "v2.1",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261202-gh-04",
+      "channel": "github",
+      "is_hero": false,
+      "title": "n8n-io/nod",
+      "source_name": "n8n-io/nod",
+      "source_url": "https://github.com/n8n-io/nod",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 25,
+      "summary": {
+        "tldr": "n8n 出品的开源个人智能体，在自己电脑上跑，追发票、准备电话、取消试用",
+        "key_points": [
+          "n8n 出品的开源个人智能体",
+          "行动前先征得同意",
+          "本周 +2.3k 星"
+        ],
+        "deep_dive": "n8n 出品的开源个人智能体，在自己电脑上跑，追发票、准备电话、取消试用，行动前先征得同意；本周 +2.3k 星，总计 5.9k。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "n8n-io/nod",
+        "stars": 7324,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "nod-v0.10.11",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "nod-arm64.zip",
+            "download_url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.11/nod-arm64.zip",
+            "size_bytes": 374346493,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "nod-x64.zip",
+            "download_url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.11/nod-x64.zip",
+            "size_bytes": 350151478,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261202-gh-05",
+      "channel": "github",
+      "is_hero": false,
+      "title": "google-labs-code/stitch-skills",
+      "source_name": "google-labs-code/stitch-skills",
+      "source_url": "https://github.com/google-labs-code/stitch-skills",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent",
+        "MCP"
+      ],
+      "reading_time_sec": 40,
+      "summary": {
+        "tldr": "为 Stitch MCP 服务器设计的 Agent Skills 库",
+        "key_points": [
+          "为 Stitch MCP 服务器设计的 Agent Skills 库",
+          "兼容 Antigravity",
+          "本周 +2.6k 星",
+          "总计 15.2k"
+        ],
+        "deep_dive": "为 Stitch MCP 服务器设计的 Agent Skills 库，兼容 Antigravity、Gemini CLI、Claude Code、Cursor；本周 +2.6k 星，总计 15.2k。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "google-labs-code/stitch-skills",
+        "stars": 17659,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v1.0",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261202-mod-01",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "NoLockQS v2.10（11月28日）",
+      "source_name": "NoLockQS v2.10（11月28日）",
+      "source_url": "https://modules.lsposed.org/module/io.github.i2B4G10.NoLockQS/",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 48,
+      "summary": {
+        "tldr": "锁屏时禁用快捷设置与电源菜单的模块；新版换上玻璃拟态设计，可选浅色/深色/跟随系统",
+        "key_points": [
+          "锁屏时禁用快捷设置与电源菜单的模块",
+          "新版换上玻璃拟态设计，可选浅色/深色/跟随系统，历史记录按尝试类型显示不同图标",
+          "v2.9（11月27日）还加入了被阻尝试提醒和中阿双语",
+          "适用：LSPosed/Vector 框架"
+        ],
+        "deep_dive": "锁屏时禁用快捷设置与电源菜单的模块；新版换上玻璃拟态设计，可选浅色/深色/跟随系统，历史记录按尝试类型显示不同图标；v2.9（11月27日）还加入了被阻尝试提醒和中阿双语。适用：LSPosed/Vector 框架。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.i2B4G10.NoLockQS",
+        "stars": 3,
+        "stars_delta": null,
+        "language": "Kotlin",
+        "latest_version": "20-2.11",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "NoLockQS-v2.11.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.i2B4G10.NoLockQS/releases/download/20-2.11/NoLockQS-v2.11.apk",
+            "size_bytes": 12705624,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261202-mod-02",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Pixel Suite（11月28日更新）",
+      "source_name": "Pixel Suite（11月28日更新）",
+      "source_url": "https://modules.lsposed.org/module/io.github.roviandev.pixelsuite/",
+      "published_at": "2026-12-02T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 64,
+      "summary": {
+        "tldr": "Pixel 手机美化增强模块；新版可自定义长按菜单",
+        "key_points": [
+          "Pixel 手机美化增强模块",
+          "新版可自定义长按菜单、支持 11 月 Android 17 QPR2 更新",
+          "适用：Pixel 机型 + LSPosed/Vector",
+          "注：FerryQR 11 月 24 日也有更新"
+        ],
+        "deep_dive": "Pixel 手机美化增强模块；新版可自定义长按菜单、支持 11 月 Android 17 QPR2 更新，新增 Pixel 拨号/PDF 快捷方式和手机自检功能。适用：Pixel 机型 + LSPosed/Vector。注：FerryQR 11 月 24 日也有更新，因超出本周窗口（11月25日—12月2日）一天，未计入。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.roviandev.pixelsuite",
+        "stars": 14,
+        "stars_delta": null,
+        "language": "Java",
+        "latest_version": "980-3.2.7",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Android 17+"
+        ],
+        "release_assets": [
+          {
+            "name": "PixelSuite-v3.2.7.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.roviandev.pixelsuite/releases/download/980-3.2.7/PixelSuite-v3.2.7.apk",
+            "size_bytes": 15811876,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    }
+  ]
+}
