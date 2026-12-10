@@ -1,0 +1,648 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T08:00:00+08:00",
+  "bento_summary": {
+    "hero_item_id": "20261206-ai-01",
+    "github_rising_item_id": "20261206-gh-02",
+    "android_mod_new_count": 5,
+    "daily_tagline": "本周开放权重仍是主线，阿里、MiniMax、亚马逊接连放出大模型；本周涨星最猛的仍是智能体工具，周榜数据截至12月5日"
+  },
+  "items": [
+    {
+      "id": "20261206-ai-01",
+      "channel": "ai",
+      "is_hero": true,
+      "title": "阿里发布 Qwen4-35B-A3B（12月4日）",
+      "source_name": "Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context",
+      "source_url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型"
+      ],
+      "reading_time_sec": 31,
+      "summary": {
+        "tldr": "35B 总参、约 3B 激活的多模态 MoE，Apache 2.0 开放权重",
+        "key_points": [
+          "约 3B 激活的多模态 MoE",
+          "Apache 2.0 开放权重",
+          "量化后可在单卡/本地跑",
+          "是本周最适合本地部署的新模型"
+        ],
+        "deep_dive": "35B 总参、约 3B 激活的多模态 MoE，Apache 2.0 开放权重，1M 上下文，量化后可在单卡/本地跑，是本周最适合本地部署的新模型。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261206-ai-02",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "中国电信发布星辰大模型 Xing4.1-Preview（12月5日）",
+      "source_name": "星辰大模型Xing4.1-Preview正式发布",
+      "source_url": "https://finance.sina.com.cn/tech/roll/2026-12-05/doc-inkcanzh4889841.shtml",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent"
+      ],
+      "reading_time_sec": 27,
+      "summary": {
+        "tldr": "285B 总参、17B 激活的 MoE，基于国产芯片和国产框架训练",
+        "key_points": [
+          "17B 激活的 MoE",
+          "基于国产芯片和国产框架训练",
+          "主打代码与长程智能体任务",
+          "国产算力全流程训练又进了一步"
+        ],
+        "deep_dive": "285B 总参、17B 激活的 MoE，基于国产芯片和国产框架训练，主打代码与长程智能体任务，国产算力全流程训练又进了一步。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261206-ai-03",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "MiniMax 发布 M4（12月3日）",
+      "source_name": "Open-Weight Wave, Agentic Pushes, and Encryption Warnings Shake AI",
+      "source_url": "https://thedailytoken.news/brief",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "安全"
+      ],
+      "reading_time_sec": 23,
+      "summary": {
+        "tldr": "2.74T 总参、66B 激活、1M 上下文，原生多模态且针对非英伟达硬件优化",
+        "key_points": [
+          "2.74T 总参",
+          "原生多模态且针对非英伟达硬件优化",
+          "权重待安全评估后开放"
+        ],
+        "deep_dive": "2.74T 总参、66B 激活、1M 上下文，原生多模态且针对非英伟达硬件优化，API 先行、权重待安全评估后开放。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261206-ai-04",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "DeepSeek 公布系统性风险政策（12月3日）",
+      "source_name": "DeepSeek may restrict free downloads of advanced AI models over safety concerns",
+      "source_url": "https://www.moneycontrol.com/technology/deepseek-may-restrict-free-downloads-of-advanced-ai-models-over-safety-concerns-what-we-know-article-14095782.html/amp",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型",
+        "安全"
+      ],
+      "reading_time_sec": 23,
+      "summary": {
+        "tldr": "按风险等级决定是否开放权重，达到前沿水平且无足够安全边际的模型可能不公开下载",
+        "key_points": [
+          "按风险等级决定是否开放权重",
+          "达到前沿水平且无足够安全边际的模型可能不公开下载",
+          "开放权重路线开始有条件化"
+        ],
+        "deep_dive": "按风险等级决定是否开放权重，达到前沿水平且无足够安全边际的模型可能不公开下载，开放权重路线开始有条件化。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261206-ai-05",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "美国机构与科技巨头警告 AI 威胁现有加密（12月5日）",
+      "source_name": "Open-Weight Wave, Agentic Pushes, and Encryption Warnings Shake AI",
+      "source_url": "https://thedailytoken.news/brief",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "安全"
+      ],
+      "reading_time_sec": 24,
+      "summary": {
+        "tldr": "OpenAI、Anthropic 未公开研究促使 NSA 等机构呼吁加速迁移到后量子加密",
+        "key_points": [
+          "Anthropic 未公开研究促使 NSA 等机构呼吁加速迁移到后量子加密",
+          "事关互联网安全基础"
+        ],
+        "deep_dive": "OpenAI、Anthropic 未公开研究促使 NSA 等机构呼吁加速迁移到后量子加密，事关互联网安全基础。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261206-ai-06",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "OpenAI 把 Dots 智能体扩到英国和欧洲的 ChatGPT Plus（12月5日报道）",
+      "source_name": "Open-Weight Wave, Agentic Pushes, and Encryption Warnings Shake AI",
+      "source_url": "https://thedailytoken.news/brief",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent"
+      ],
+      "reading_time_sec": 28,
+      "summary": {
+        "tldr": "并与 Salesforce 推出 ChatGPTforce 把 CRM 工作流带进",
+        "key_points": [
+          "并与 Salesforce 推出 ChatGPTforce 把 CRM",
+          "智能体正从企业试点进入主流订阅"
+        ],
+        "deep_dive": "并与 Salesforce 推出 ChatGPTforce 把 CRM 工作流带进 ChatGPT，智能体正从企业试点进入主流订阅。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261206-ai-07",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Mistral 发布 Crashtral（12月5日报道）",
+      "source_name": "Open-Weight Wave, Agentic Pushes, and Encryption Warnings Shake AI",
+      "source_url": "https://thedailytoken.news/brief",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 25,
+      "summary": {
+        "tldr": "1.5B 物理基础模型，用 4 万多次整车碰撞仿真训练，几秒预测正面碰撞形变",
+        "key_points": [
+          "1.5B 物理基础模型",
+          "用 4 万多次整车碰撞仿真训练",
+          "几秒预测正面碰撞形变",
+          "物理模型可能大幅压缩汽车工程周期"
+        ],
+        "deep_dive": "1.5B 物理基础模型，用 4 万多次整车碰撞仿真训练，几秒预测正面碰撞形变，物理模型可能大幅压缩汽车工程周期。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261206-gh-01",
+      "channel": "github",
+      "is_hero": false,
+      "title": "stablyai/orca",
+      "source_name": "stablyai/orca",
+      "source_url": "https://github.com/stablyai/orca",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 28,
+      "summary": {
+        "tldr": "用自己的订阅（Claude Code、Grok、Codex 等）跑一支机器人舰队",
+        "key_points": [
+          "用自己的订阅（Claude Code",
+          "Codex 等）跑一支机器人舰队",
+          "本周 +14.2k star"
+        ],
+        "deep_dive": "用自己的订阅（Claude Code、Grok、Codex 等）跑一支机器人舰队，支持桌面、移动和远程，本周 +14.2k star。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "stablyai/orca",
+        "stars": 171348,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v1.4.304",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "Orca-1.4.304-arm64-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-arm64-mac.zip",
+            "size_bytes": 270987236,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "Orca-1.4.304-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-mac.zip",
+            "size_bytes": 278598828,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "orca-sourcemaps-v1.4.304.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/orca-sourcemaps-v1.4.304.zip",
+            "size_bytes": 33066960,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261206-gh-02",
+      "channel": "github",
+      "is_hero": false,
+      "title": "obra/superpowers",
+      "source_name": "obra/superpowers",
+      "source_url": "https://github.com/obra/superpowers",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 18,
+      "summary": {
+        "tldr": "智能体技能框架与软件开发方法论，总 star 已超 33 万，本周仍 +6.2k。",
+        "key_points": [
+          "智能体技能框架与软件开发方法论",
+          "总 star 已超 33 万",
+          "本周仍 +6.2k"
+        ],
+        "deep_dive": "智能体技能框架与软件开发方法论，总 star 已超 33 万，本周仍 +6.2k。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "obra/superpowers",
+        "stars": 335762,
+        "stars_delta": null,
+        "language": "Shell",
+        "latest_version": "v7.0.2",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261206-gh-03",
+      "channel": "github",
+      "is_hero": false,
+      "title": "cathrynlavery/diagram-design",
+      "source_name": "cathrynlavery/diagram-design",
+      "source_url": "https://github.com/cathrynlavery/diagram-design",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 25,
+      "summary": {
+        "tldr": "给 Claude Code、Codex 等编码智能体的编辑级图表设计技能，54 种图型",
+        "key_points": [
+          "给 Claude Code",
+          "Codex 等编码智能体的编辑级图表设计技能",
+          "本周 +4.9k star"
+        ],
+        "deep_dive": "给 Claude Code、Codex 等编码智能体的编辑级图表设计技能，54 种图型，本周 +4.9k star。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "cathrynlavery/diagram-design",
+        "stars": 81231,
+        "stars_delta": null,
+        "language": "HTML",
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261206-gh-04",
+      "channel": "github",
+      "is_hero": false,
+      "title": "zhouxiaoka/autoclip",
+      "source_name": "zhouxiaoka/autoclip",
+      "source_url": "https://github.com/zhouxiaoka/autoclip",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 24,
+      "summary": {
+        "tldr": "开源 AI 视频剪辑工具，把播客、访谈等长视频自动剪成短视频并生成字幕封面，本地优先",
+        "key_points": [
+          "开源 AI 视频剪辑工具",
+          "访谈等长视频自动剪成短视频并生成字幕封面",
+          "本周 +4.7k star"
+        ],
+        "deep_dive": "开源 AI 视频剪辑工具，把播客、访谈等长视频自动剪成短视频并生成字幕封面，本地优先，本周 +4.7k star。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "zhouxiaoka/autoclip",
+        "stars": 23675,
+        "stars_delta": null,
+        "language": "Python",
+        "latest_version": "v1.7.2",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "autoclip-1.7.2-cli-mcp.zip",
+            "download_url": "https://github.com/zhouxiaoka/autoclip/releases/download/v1.7.2/autoclip-1.7.2-cli-mcp.zip",
+            "size_bytes": 27825575,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261206-gh-05",
+      "channel": "github",
+      "is_hero": false,
+      "title": "mvanhorn/last30days-skill",
+      "source_name": "mvanhorn/last30days-skill",
+      "source_url": "https://github.com/mvanhorn/last30days-skill",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 24,
+      "summary": {
+        "tldr": "智能体社交搜索技能，跨 Reddit、X、YouTube、B站等 15+ 来源做调研",
+        "key_points": [
+          "智能体社交搜索技能",
+          "跨 Reddit",
+          "B站等 15+ 来源做调研",
+          "本周 +4.6k star"
+        ],
+        "deep_dive": "智能体社交搜索技能，跨 Reddit、X、YouTube、B站等 15+ 来源做调研，本周 +4.6k star。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "mvanhorn/last30days-skill",
+        "stars": 83030,
+        "stars_delta": null,
+        "language": "Python",
+        "latest_version": "v4.10.0",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261206-mod-01",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "FacePass 3.0",
+      "source_name": "FacePass 3.0",
+      "source_url": "https://modules.lsposed.org/module/io.github.axiom_fn.facepass/",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 39,
+      "summary": {
+        "tldr": "（12月5日）：让 ColorOS 人脸解锁可用于应用内认证",
+        "key_points": [
+          "（12月5日）：让 ColorOS 人脸解锁可用于应用内认证",
+          "新版要求先用密码/指纹解锁屏幕后才能用人脸，新增流体云人脸样式",
+          "仅支持 ColorOS 17，覆盖安装后重启"
+        ],
+        "deep_dive": "（12月5日）：让 ColorOS 人脸解锁可用于应用内认证；新版要求先用密码/指纹解锁屏幕后才能用人脸，新增流体云人脸样式。仅支持 ColorOS 17，覆盖安装后重启。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.axiom_fn.facepass",
+        "stars": 2,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "5-3.0",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "FacePass-v3.0.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.axiom_fn.facepass/releases/download/5-3.0/FacePass-v3.0.apk",
+            "size_bytes": 2323039,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261206-mod-02",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Re: TeleVIP",
+      "source_name": "Re: TeleVIP",
+      "source_url": "https://modules.lsposed.org/module/io.github.re_televip.televip/",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "Root"
+      ],
+      "reading_time_sec": 52,
+      "summary": {
+        "tldr": "（12月5日，发布页未标版本号）：Telegram 增强模块",
+        "key_points": [
+          "（12月5日，发布页未标版本号）：Telegram 增强模块",
+          "修复 Forkgram Classic 13.3.1 侧边栏问题",
+          "需 Vector 2.2+，或用 LSPatch 免 Root 修补"
+        ],
+        "deep_dive": "（12月5日，发布页未标版本号）：Telegram 增强模块；修复 Forkgram Classic 13.3.1 侧边栏问题，模块后台功能失败不再导致 Telegram 闪退。需 Vector 2.2+，或用 LSPatch 免 Root 修补。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.re_televip.televip",
+        "stars": 57,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "399-1.9",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "No-Root"
+        ],
+        "release_assets": [
+          {
+            "name": "TeleVip-1.9-release.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.re_televip.televip/releases/download/399-1.9/TeleVip-1.9-release.apk",
+            "size_bytes": 1080182,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261206-mod-03",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "SpotXero",
+      "source_name": "SpotXero",
+      "source_url": "https://modules.lsposed.org/module/io.github.s1ddhants1.spotxero/",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 32,
+      "summary": {
+        "tldr": "（12月2日，发布页未标版本号）：Spotify 增强模块",
+        "key_points": [
+          "发布页未标版本号）",
+          "Spotify 增强模块",
+          "新版提升应用内设置注入与内容过滤在新版 Spotify 上的可靠性",
+          "简化播放 hook"
+        ],
+        "deep_dive": "（12月2日，发布页未标版本号）：Spotify 增强模块；新版提升应用内设置注入与内容过滤在新版 Spotify 上的可靠性，简化播放 hook。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.s1ddhants1.spotxero",
+        "stars": 6,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "221-2.2.1",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "SpotXero-2.2.1.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.s1ddhants1.spotxero/releases/download/221-2.2.1/SpotXero-2.2.1.apk",
+            "size_bytes": 3420693,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261206-mod-04",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Google Play Store Adblock 2.3.0",
+      "source_name": "Google Play Store Adblock 2.3.0",
+      "source_url": "https://modules.lsposed.org/module/eu.hxreborn.gplayadblock/",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 37,
+      "summary": {
+        "tldr": "（12月1日）：去除 Play 商店广告、赞助应用和推广推荐",
+        "key_points": [
+          "去除 Play 商店广告",
+          "赞助应用和推广推荐",
+          "新版新增隐藏 Shorts 与短剧过滤",
+          "需 libxposed API 101+ 的框架如 LSPosed"
+        ],
+        "deep_dive": "（12月1日）：去除 Play 商店广告、赞助应用和推广推荐；新版新增隐藏 Shorts 与短剧过滤，需 libxposed API 101+ 的框架如 LSPosed。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/eu.hxreborn.gplayadblock",
+        "stars": 25,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "20300-2.3.0",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "playstore-adblock-v2.3.0-core-arm64-v8a.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/eu.hxreborn.gplayadblock/releases/download/20300-2.3.0/playstore-adblock-v2.3.0-core-arm64-v8a.apk",
+            "size_bytes": 662988,
+            "asset_type": "apk"
+          },
+          {
+            "name": "playstore-adblock-v2.3.0-full-arm64-v8a.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/eu.hxreborn.gplayadblock/releases/download/20300-2.3.0/playstore-adblock-v2.3.0-full-arm64-v8a.apk",
+            "size_bytes": 3599732,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261206-mod-05",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Nothing Tweaks v4.1",
+      "source_name": "Nothing Tweaks v4.1",
+      "source_url": "https://modules.lsposed.org/module/com.souleven.nothingos/",
+      "published_at": "2026-12-06T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "Root"
+      ],
+      "reading_time_sec": 31,
+      "summary": {
+        "tldr": "（12月1日）：Nothing OS 定制增强模块，现支持 Nothing OS 5.0",
+        "key_points": [
+          "（12月1日）：Nothing OS 定制增强模块",
+          "新版修复非单色应用图标等问题",
+          "需 Root+LSPosed"
+        ],
+        "deep_dive": "（12月1日）：Nothing OS 定制增强模块，现支持 Nothing OS 5.0；新版修复非单色应用图标等问题。需 Root+LSPosed。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/com.souleven.nothingos",
+        "stars": 3,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "41-4.1",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "NothingTweaks-v4.1-release.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/com.souleven.nothingos/releases/download/41-4.1/NothingTweaks-v4.1-release.apk",
+            "size_bytes": 3525923,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    }
+  ]
+}
