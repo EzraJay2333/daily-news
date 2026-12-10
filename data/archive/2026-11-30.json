@@ -1,0 +1,590 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T08:00:00+08:00",
+  "bento_summary": {
+    "hero_item_id": "20261130-gh-01",
+    "github_rising_item_id": "20261130-gh-05",
+    "android_mod_new_count": 3,
+    "daily_tagline": "本周是模型与科学双丰收的一周：GPT-6.2、ERNIE 5.5、GigaChat 4 集中发布"
+  },
+  "items": [
+    {
+      "id": "20261130-ai-01",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "OpenAI 把 GPT-6.2 推上 ChatGPT 聊天页（11月23日）",
+      "source_name": "MLQ 本周模型发布",
+      "source_url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4/",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 20,
+      "summary": {
+        "tldr": "新版图像理解得分从 47.4% 升至 71.7%，是本周唯一来自头部闭源实验室的旗舰更新。",
+        "key_points": [
+          "新版图像理解得分从 47.4% 升至 71.7%",
+          "是本周唯一来自头部闭源实验室的旗舰更新"
+        ],
+        "deep_dive": "新版图像理解得分从 47.4% 升至 71.7%，是本周唯一来自头部闭源实验室的旗舰更新。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261130-ai-02",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "俄罗斯 Sber 开源 7080 亿参数 GigaChat 4（11月26日）",
+      "source_name": "MLQ 本周模型发布",
+      "source_url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4/",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 28,
+      "summary": {
+        "tldr": "MIT 协议可商用，是本周最大规模的开源权重发布，终端编程基准",
+        "key_points": [
+          "MIT 协议可商用",
+          "是本周最大规模的开源权重发布",
+          "终端编程基准 Terminal-Bench 2.1 自报 69.66 分"
+        ],
+        "deep_dive": "MIT 协议可商用，是本周最大规模的开源权重发布，终端编程基准 Terminal-Bench 2.1 自报 69.66 分。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261130-ai-03",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "百度开源 ERNIE 5.5 Flash Preview（11月23日）",
+      "source_name": "MLQ 本周模型发布",
+      "source_url": "https://mlq.ai/news/ai-models-shipped-this-week-gpt-62-glm-54-ernie-55-and-gigachat-4/",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型"
+      ],
+      "reading_time_sec": 44,
+      "summary": {
+        "tldr": "Apache 2.0 协议，Terminal-Bench 4.0 自报 46.5 分",
+        "key_points": [
+          "Apache 2.0 协议",
+          "Terminal-Bench 4.0 自报 46.5 分",
+          "同日中国电信还发布了在 8192 块华为昇腾 910C 上训练的",
+          "国产开源模型继续放量"
+        ],
+        "deep_dive": "Apache 2.0 协议，Terminal-Bench 4.0 自报 46.5 分；同日中国电信还发布了在 8192 块华为昇腾 910C 上训练的 Xing4.1-Preview，国产开源模型继续放量。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261130-ai-04",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "黄仁勋复任英伟达 CEO（11月23日）",
+      "source_name": "DeAI 本周九件大事",
+      "source_url": "https://www.deai.org/news/weekly-roundup-2026-48",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型"
+      ],
+      "reading_time_sec": 32,
+      "summary": {
+        "tldr": "特朗普与万斯亲自介入董事会，11 天前辞职的黄仁勋复职，英伟达股价单日涨 31.5%",
+        "key_points": [
+          "11 天前辞职的黄仁勋复职",
+          "英伟达股价单日涨 31.5%",
+          "市值增加近 1 万亿美元",
+          "白宫将其定位为美国开源权重模型的守护者"
+        ],
+        "deep_dive": "特朗普与万斯亲自介入董事会，11 天前辞职的黄仁勋复职，英伟达股价单日涨 31.5%，市值增加近 1 万亿美元；白宫将其定位为美国开源权重模型的守护者。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261130-ai-05",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Anthropic 与 OpenAI 同日发布 AI 数学证明宣称（11月23日）",
+      "source_name": "CASRAI 报道",
+      "source_url": "https://casrai.org/news/anthropic-claude-authored-vp-vnp-proof-unverified-lean-2026",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 54,
+      "summary": {
+        "tldr": "Anthropic 称内部 Claude 模型独立完成 70 页论文",
+        "key_points": [
+          "Anthropic 称内部 Claude 模型独立完成 70 页论文",
+          "数小时后 OpenAI 也贴出 30 页同类手稿",
+          "两家都明确表示：尚无人类数学家核查，结论也未解决 P≠NP"
+        ],
+        "deep_dive": "Anthropic 称内部 Claude 模型独立完成 70 页论文，证明 VP≠VNP（Valiant 猜想），附 7.3 万行 Lean 4 形式化证明；数小时后 OpenAI 也贴出 30 页同类手稿。两家都明确表示：尚无人类数学家核查，结论也未解决 P≠NP。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261130-ai-06",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "谷歌 DeepMind",
+      "source_name": "Google DeepMind 博客",
+      "source_url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent"
+      ],
+      "reading_time_sec": 57,
+      "summary": {
+        "tldr": "Gemini 4 智能体团队把量子算法成本最高压低 290",
+        "key_points": [
+          "Gemini 4 智能体团队把量子算法成本最高压低 290 倍（11月23日）",
+          "聚变模拟成本降 11.8 倍",
+          "arcsin 子程序快 290 倍",
+          "Lean 库与已验证解法已开源"
+        ],
+        "deep_dive": "Gemini 4 智能体团队把量子算法成本最高压低 290 倍（11月23日）：多组智能体在 Lean 形式化验证下协作改进量子电路，聚变模拟成本降 11.8 倍、arcsin 子程序快 290 倍，Lean 库与已验证解法已开源；但团队也提醒，完整科学模拟仍超出首批纠错量子计算机的能力。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261130-ai-07",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "OpenAI",
+      "source_name": "Big Share AI 新闻",
+      "source_url": "https://bige.si/en/news/",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 48,
+      "summary": {
+        "tldr": "GPT-6 能直接设计蛋白质（11月24日）：预印本称 GPT-6",
+        "key_points": [
+          "GPT-6 能直接设计蛋白质（11月24日）",
+          "预印本称 GPT-6 仅凭推理与编程工具设计新型蛋白质",
+          "322 个设计中有 35 个在实验室成功结合",
+          "对接准确率 93%"
+        ],
+        "deep_dive": "GPT-6 能直接设计蛋白质（11月24日）：预印本称 GPT-6 仅凭推理与编程工具设计新型蛋白质，322 个设计中有 35 个在实验室成功结合，对接准确率 93%，远高于专用模型 DiffDock-L 的 50%；作者自称为概念验证。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261130-ai-08",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "42 位总检察长要求阻止 Character.AI 拍卖 2100 万用户聊天记录（11月26日）",
+      "source_name": "Big Share AI 新闻",
+      "source_url": "https://bige.si/en/news/",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 35,
+      "summary": {
+        "tldr": "拍卖定于 12 月 1 日，涉及超 2100 万美国账户（含 210",
+        "key_points": [
+          "拍卖定于 12 月 1 日",
+          "涉及超 2100 万美国账户（含 210 万未成年人）的聊天记录与 IP 地址",
+          "AI 伴侣应用的数据处置首次面临州级联合拦截"
+        ],
+        "deep_dive": "拍卖定于 12 月 1 日，涉及超 2100 万美国账户（含 210 万未成年人）的聊天记录与 IP 地址，AI 伴侣应用的数据处置首次面临州级联合拦截。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261130-gh-01",
+      "channel": "github",
+      "is_hero": true,
+      "title": "stablyai/orca",
+      "source_name": "stablyai/orca",
+      "source_url": "https://github.com/stablyai/orca",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 47,
+      "summary": {
+        "tldr": "用自己的订阅跑一队机器人（TypeScript）。把 Claude Code、Grok",
+        "key_points": [
+          "用自己的订阅跑一队机器人（TypeScript）",
+          "把 Claude Code、Grok、Codex 等订阅汇成机器人舰队",
+          "本周新增约 1.08 万 star，总 star 约 14.5 万"
+        ],
+        "deep_dive": "用自己的订阅跑一队机器人（TypeScript）。把 Claude Code、Grok、Codex 等订阅汇成机器人舰队，可在桌面、手机与远程运行。本周新增约 1.08 万 star，总 star 约 14.5 万。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "stablyai/orca",
+        "stars": 171348,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v1.4.304",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "Orca-1.4.304-arm64-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-arm64-mac.zip",
+            "size_bytes": 270987236,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "Orca-1.4.304-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-mac.zip",
+            "size_bytes": 278598828,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "orca-sourcemaps-v1.4.304.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/orca-sourcemaps-v1.4.304.zip",
+            "size_bytes": 33066960,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261130-gh-02",
+      "channel": "github",
+      "is_hero": false,
+      "title": "elementalsouls/Claude-BugHunter",
+      "source_name": "elementalsouls/Claude-BugHunter",
+      "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "安全"
+      ],
+      "reading_time_sec": 44,
+      "summary": {
+        "tldr": "Claude Code 漏洞挖掘技能包（Python）。",
+        "key_points": [
+          "Claude Code 漏洞挖掘技能包（Python）",
+          "85 个技能、16 条斜杠命令、681 个已公开漏洞报告模式",
+          "本周新增约 9500 star，总 star 约 2.8 万"
+        ],
+        "deep_dive": "Claude Code 漏洞挖掘技能包（Python）。85 个技能、16 条斜杠命令、681 个已公开漏洞报告模式，覆盖 24 类核心漏洞。本周新增约 9500 star，总 star 约 2.8 万。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "elementalsouls/Claude-BugHunter",
+        "stars": 37197,
+        "stars_delta": null,
+        "language": "Python",
+        "latest_version": "v2.1",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261130-gh-03",
+      "channel": "github",
+      "is_hero": false,
+      "title": "xcl-dev/xcl",
+      "source_name": "xcl-dev/xcl",
+      "source_url": "https://github.com/xcl-dev/xcl",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 42,
+      "summary": {
+        "tldr": "Xbox Series 兼容层（Rust）。让主机游戏代码在 Windows 上原生运行",
+        "key_points": [
+          "Xbox Series 兼容层（Rust）",
+          "让主机游戏代码在 Windows 上原生运行",
+          "本周新增约 8500 star，总 star 约 8800"
+        ],
+        "deep_dive": "Xbox Series 兼容层（Rust）。让主机游戏代码在 Windows 上原生运行，重写主机系统库、把 RDNA2 着色器重编译为 DXIL。本周新增约 8500 star，总 star 约 8800。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261130-gh-04",
+      "channel": "github",
+      "is_hero": false,
+      "title": "BaaRai/ARTEX",
+      "source_name": "BaaRai/ARTEX",
+      "source_url": "https://github.com/BaaRai/ARTEX",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 36,
+      "summary": {
+        "tldr": "AI 自主渗透测试系统（Go）。自托管、模型无关、输出带证据的发现",
+        "key_points": [
+          "AI 自主渗透测试系统（Go）",
+          "自托管、模型无关、输出带证据的发现，是 ARTEX 项目的社区续作",
+          "本周新增约 8400 star，总 star 约 2.5 万"
+        ],
+        "deep_dive": "AI 自主渗透测试系统（Go）。自托管、模型无关、输出带证据的发现，是 ARTEX 项目的社区续作。本周新增约 8400 star，总 star 约 2.5 万。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "BaaRai/ARTEX",
+        "stars": 36032,
+        "stars_delta": null,
+        "language": "Go",
+        "latest_version": "v0.7.1",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "artex-0.7.1-darwin-amd64.zip",
+            "download_url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.1/artex-0.7.1-darwin-amd64.zip",
+            "size_bytes": 18342543,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "artex-0.7.1-darwin-arm64.zip",
+            "download_url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.1/artex-0.7.1-darwin-arm64.zip",
+            "size_bytes": 17323558,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "artex-0.7.1-linux-amd64.zip",
+            "download_url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.1/artex-0.7.1-linux-amd64.zip",
+            "size_bytes": 18061721,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "artex-0.7.1-linux-arm64.zip",
+            "download_url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.1/artex-0.7.1-linux-arm64.zip",
+            "size_bytes": 16649616,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "artex-0.7.1-windows-amd64.zip",
+            "download_url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.1/artex-0.7.1-windows-amd64.zip",
+            "size_bytes": 18286481,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261130-gh-05",
+      "channel": "github",
+      "is_hero": false,
+      "title": "morluto/rea",
+      "source_name": "morluto/rea",
+      "source_url": "https://github.com/morluto/rea",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 33,
+      "summary": {
+        "tldr": "用智能体逆向工程任何软件（TypeScript）。从应用行为一路逆向到原生二进制。",
+        "key_points": [
+          "用智能体逆向工程任何软件（TypeScript）",
+          "从应用行为一路逆向到原生二进制",
+          "本周新增约 8100 star，总 star 约 48.3 万"
+        ],
+        "deep_dive": "用智能体逆向工程任何软件（TypeScript）。从应用行为一路逆向到原生二进制。本周新增约 8100 star，总 star 约 48.3 万。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "morluto/rea",
+        "stars": 495256,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "rea-agents-7.1.0",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261130-mod-01",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Pixel Suite v3.1.2（11月28日）",
+      "source_name": "Pixel Suite v3.1.2（11月28日）",
+      "source_url": "https://modules.lsposed.org/module/io.github.roviandev.pixelsuite/",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 48,
+      "summary": {
+        "tldr": "Pixel 手机增强模块，适配 Android 17 QPR2 十一月更新",
+        "key_points": [
+          "Pixel 手机增强模块，适配 Android 17 QPR2 十一月更新",
+          "新增长按菜单自定义、Pixel 拨号与 Pixel PDF 快捷方式",
+          "适用：Pixel 设备"
+        ],
+        "deep_dive": "Pixel 手机增强模块，适配 Android 17 QPR2 十一月更新，修复此前被系统更新破坏的深色模式与应用菜单；新增长按菜单自定义、Pixel 拨号与 Pixel PDF 快捷方式、主屏幕文件夹菜单。适用：Pixel 设备。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.roviandev.pixelsuite",
+        "stars": 14,
+        "stars_delta": null,
+        "language": "Java",
+        "latest_version": "980-3.2.7",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Android 17+"
+        ],
+        "release_assets": [
+          {
+            "name": "PixelSuite-v3.2.7.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.roviandev.pixelsuite/releases/download/980-3.2.7/PixelSuite-v3.2.7.apk",
+            "size_bytes": 15811876,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261130-mod-02",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "FerryQR（11月23—24日三连更）",
+      "source_name": "FerryQR（11月23—24日三连更）",
+      "source_url": "https://modules.lsposed.org/module/io.github.lcebot.ferryqr/",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "HyperOS"
+      ],
+      "reading_time_sec": 41,
+      "summary": {
+        "tldr": "扫码工具模块，新增点按取景器对焦，扫码结果可一键直达对应 App（微信、美团、滴滴",
+        "key_points": [
+          "新增点按取景器对焦",
+          "扫码结果可一键直达对应 App（微信",
+          "历史记录滑动手势按 Android 16 通知样式重做",
+          "需 LSPosed 的扫码直达功能"
+        ],
+        "deep_dive": "扫码工具模块，新增点按取景器对焦，扫码结果可一键直达对应 App（微信、美团、滴滴、小米账号、米家等），历史记录滑动手势按 Android 16 通知样式重做。适用：需 LSPosed 的扫码直达功能。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.lcebot.ferryqr",
+        "stars": 1,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "2307-2.3.7",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Android 16+"
+        ],
+        "release_assets": [
+          {
+            "name": "app-release.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.lcebot.ferryqr/releases/download/2307-2.3.7/app-release.apk",
+            "size_bytes": 30431596,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261130-mod-03",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Let Me Downgrade v1.1.1（11月23日）",
+      "source_name": "Let Me Downgrade v1.1.1（11月23日）",
+      "source_url": "https://modules.lsposed.org/module/com.berdik.letmedowngrade/",
+      "published_at": "2026-11-30T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "HyperOS"
+      ],
+      "reading_time_sec": 70,
+      "summary": {
+        "tldr": "绕过 Android 12—17 的降级安装限制，新增允许签名不一致的应用更新",
+        "key_points": [
+          "绕过 Android 12—17 的降级安装限制，新增允许签名不一致的应用更新",
+          "注意：作者提示不当使用可能导致无法开机，请谨慎使用",
+          "另：Auto Expand 4.1.1（通知行为优化"
+        ],
+        "deep_dive": "绕过 Android 12—17 的降级安装限制，新增允许签名不一致的应用更新，适配 LSPosed API 102（需支持 API 102 的框架版本）。注意：作者提示不当使用可能导致无法开机，请谨慎使用。另：Auto Expand 4.1.1（通知行为优化，支持 HyperOS 3）与 Antiburn v3.4.26（防 OLED 烧屏）均在 11 月 29 日更新。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/com.berdik.letmedowngrade",
+        "stars": 17,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "13-1.1.2",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Android 12+"
+        ],
+        "release_assets": [
+          {
+            "name": "Let-Me-Downgrade-1.1.2.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/com.berdik.letmedowngrade/releases/download/13-1.1.2/Let-Me-Downgrade-1.1.2.apk",
+            "size_bytes": 2008796,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    }
+  ]
+}
