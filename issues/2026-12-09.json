@@ -130,7 +130,7 @@
           "link_text": "WaRevamp",
           "image": "https://raw.githubusercontent.com/Xposed-Modules-Repo/app.djzrevamp.wa/main/assets/icon.png",
           "detail": "WaRevamp 是给 WhatsApp 与 WhatsApp Business 用的 LSPosed 增强模块，主打隐私与界面定制：隐藏已送达/已读蓝勾、输入与录音状态，保留被撤回消息和阅后即焚内容，保存状态，拒接来电等。0.6 alpha 新增关闭 Meta AI（聊天页、搜索、语音按钮、提及与 AI 改写等入口一并移除）、冻结最后在线且不显示在线、换用 Apple/Google/Twitter 等表情包、拨号前先确认、解除转发上限、去掉状态间公司广告。要求 Android 9+、已 root、支持新版 Xposed API 102 的 LSPosed，适配 WhatsApp 2.26.35.75–2.26.49.4 与 Business 2.26.39.72–2.26.49.2，超出范围的功能可能失效。模块仓库只放 README 与图标，未见源码和许可证，开源情况未核实。",
-          "comment": "功能确实强，尤其关 Meta AI 和冻结在线很实用，但 alpha 版加闭源未明、WhatsApp 又对第三方修改敏感，有封号与随版本失效的风险。Smith 若只是偶尔用 WhatsApp，不值得为它担这个风险；重度用户也建议先小号试。"
+          "comment": "功能确实强，尤其关 Meta AI 和冻结在线很实用，但 alpha 版加闭源未明、WhatsApp 又对第三方修改敏感，有封号与随版本失效的风险。Ezra 若只是偶尔用 WhatsApp，不值得为它担这个风险；重度用户也建议先小号试。"
         },
         {
           "title": "PrismLock 1.5.1（12月7日）",
@@ -139,7 +139,7 @@
           "link_text": "PrismLock – Customize your Samsung One UI fingerprint icons and touch animations",
           "image": "https://raw.githubusercontent.com/AurelioMo/prismlock/main/docs/screenshots/fingerprints.png",
           "detail": "PrismLock 是三星 One UI 专属的指纹图标与触摸动画定制模块，通过 Hook 三星指纹资源加载器替换视觉素材，不改系统 APK，也不影响指纹认证本身。内置 37 个指纹图标家族和 26 个触摸特效家族，可分别选择、自动保存，还能导入自己的 PNG 或 Lottie 图案，支持深色/AOD 变体与 120fps 动画。1.5.1 新增图标颜色设置（原色、白、黑、蓝、红，连辉光一起换色，方便浅色壁纸）和 Wave 水波纹特效，并优化了设置变更时的资源准备。要求三星屏下指纹机型、Android 8.0+、支持 libxposed API 102 的 LSPosed 或兼容框架，作用域只勾三星生物识别设置进程。源码在 GitHub 公开，但仓库未见许可证文件。",
-          "comment": "对 Smith 直接无用：小米 15 Pro 是 HyperOS，模块只认三星 One UI 的指纹资源，装了也生效不了。看看热闹即可，不用下载。"
+          "comment": "对 Ezra 直接无用：小米 15 Pro 是 HyperOS，模块只认三星 One UI 的指纹资源，装了也生效不了。看看热闹即可，不用下载。"
         },
         {
           "title": "Let Me Downgrade（12月7日更新，发布页未标版本号）",
@@ -148,7 +148,7 @@
           "link_text": "Let Me Downgrade",
           "image": "https://raw.githubusercontent.com/DavidBerdik/Let-Me-Downgrade/master/play-store-images/screenshots/1.png",
           "detail": "Let Me Downgrade 绕过 Android 不允许降级安装应用的限制：装了新版后想退回旧版 APK 时，不必先卸载丢数据。应用内有状态开关随时允许或禁止降级，也可添加快捷设置磁贴；上一版 1.1.1 还增加了允许签名不一致的覆盖安装，同样有独立开关和磁贴。本次更新为 1.1.2，只修复冷启动时状态卡片可能短暂显示错误开关状态的问题。支持 Android 12–17，要求已用 Magisk 或 KernelSU root、LSPosed API 101 或 102（API 102 更新模块可免重启热重载，首次激活仍需重启），其他 Xposed 变体不行。项目以 AGPL-3.0 开源，作者明确警告不保证所有设备可用，最坏可能导致开机卡死（bootloop）。",
-          "comment": "这条对 Smith 实用：HyperOS 上想退回某个应用旧版、又不想清数据时正好用得上。建议装好后平时保持开关关闭、需要降级时再打开，并提前确认能进恢复模式救砖，毕竟作者把 bootloop 风险写在了明面上。"
+          "comment": "这条对 Ezra 实用：HyperOS 上想退回某个应用旧版、又不想清数据时正好用得上。建议装好后平时保持开关关闭、需要降级时再打开，并提前确认能进恢复模式救砖，毕竟作者把 bootloop 风险写在了明面上。"
         },
         {
           "title": "SpotXero（12月2日更新，发布页未标版本号）",
@@ -157,7 +157,7 @@
           "link_text": "SpotXero - Spotify enhancement module",
           "image": "https://raw.githubusercontent.com/s1ddhants1/spotxero/main/art/spotxero_logo_dark.svg",
           "detail": "SpotXero 是 Spotify 增强模块，功能包括网络与界面层去广告、解锁点播与随机播放、隐藏 Premium 页签和播客/有声书推荐、解除歌词查看限制并接入多个第三方歌词源、AI 歌词翻译、AMOLED 与 Monet 动态主题、双击封面快进快退等，设置入口直接注入 Spotify 自己的设置页。12 月 2 日的 2.2.1 是维护版：提升设置注入和首页/浏览页内容过滤在新版 Spotify 上的可靠性，简化播放 Hook，AI 翻译改为批量处理。支持 Android 8.0 至 16+，root 方案需 LSPosed v2.0.0+、Vector 或 LibXposed API 101/102，未 root 可用 LSPatch，但那样只能用邮箱验证码登录。项目以 MIT 协议开源。",
-          "comment": "Smith 的小米已 root，安装门槛没问题；如果是 Spotify 免费用户，去广告加解锁点播很值。但这类绕过付费限制的模块违反 Spotify 条款，存在账号被警告或封禁的可能，介意账号安全就别碰，已是 Premium 的话收益也有限。"
+          "comment": "Ezra 的小米已 root，安装门槛没问题；如果是 Spotify 免费用户，去广告加解锁点播很值。但这类绕过付费限制的模块违反 Spotify 条款，存在账号被警告或封禁的可能，介意账号安全就别碰，已是 Premium 的话收益也有限。"
         },
         {
           "title": "FerryQR（12月2日更新，发布页未标版本号）",
@@ -166,7 +166,7 @@
           "link_text": "FerryQR",
           "image": "",
           "detail": "FerryQR 是隐私优先的扫码聚合应用：不止读出二维码文本，而是把码「摆渡」给能处理它的应用——链接进对应 App，Wi-Fi、联系人、日程、通行密钥、eSIM 等交给系统功能；小程序码、微信红包码等需在微信内打开的码，配合 LSPosed 模块（作用域勾微信、美团、滴滴）可直接跳转打开，支付宝、米家、小米账号则无需模块。它无网络权限，扫描、历史与收藏都只存本地，支持自动变焦、多码同框、相册与截图识码、生码和快捷设置磁贴。12 月 2 日的 2.3.7 新增收藏磁贴布局（长按拖动排序）、多指同时滑动删除历史、删除可一键撤销、收藏命名等。要求 Android 11+、64 位 ARM，MIT 协议开源。",
-          "comment": "五条里最贴合 Smith 日常的一条：一个扫码入口搞定微信小程序、美团、滴滴等各种码，还无网络权限、历史只存本地。唯一顾虑是模块要 Hook 微信，介意的话可以只当普通扫码 App 用，不启用模块也能覆盖大部分场景。"
+          "comment": "五条里最贴合 Ezra 日常的一条：一个扫码入口搞定微信小程序、美团、滴滴等各种码，还无网络权限、历史只存本地。唯一顾虑是模块要 Hook 微信，介意的话可以只当普通扫码 App 用，不启用模块也能覆盖大部分场景。"
         }
       ]
     }
