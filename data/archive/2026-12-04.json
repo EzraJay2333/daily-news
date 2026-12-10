@@ -1,0 +1,560 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T08:00:00+08:00",
+  "bento_summary": {
+    "hero_item_id": "20261204-ai-01",
+    "github_rising_item_id": "20261204-gh-03",
+    "android_mod_new_count": 3,
+    "daily_tagline": "本周模型发布密集，亚马逊首个开源权重模型、谷歌实时多模态、英伟达新一代开源模型接连登场"
+  },
+  "items": [
+    {
+      "id": "20261204-ai-01",
+      "channel": "ai",
+      "is_hero": true,
+      "title": "亚马逊发布首个开源权重模型 Ergo（12月1日）",
+      "source_name": "AI 模型发布追踪",
+      "source_url": "https://af.net/realtime/ai-model-releases-december-2026/",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent",
+        "开源模型"
+      ],
+      "reading_time_sec": 31,
+      "summary": {
+        "tldr": "1.1T 参数 MoE（激活 55B），1M 上下文，DeepSWE 74.2%",
+        "key_points": [
+          "1.1T 参数 MoE（激活 55B）",
+          "DeepSWE 74.2%",
+          "面向智能体编程与企业任务",
+          "标志着亚马逊正式加入开源权重阵营"
+        ],
+        "deep_dive": "1.1T 参数 MoE（激活 55B），1M 上下文，DeepSWE 74.2%，面向智能体编程与企业任务，标志着亚马逊正式加入开源权重阵营。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261204-ai-02",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "谷歌发布 Gemini 4 Live（12月2日）",
+      "source_name": "AI 模型发布追踪",
+      "source_url": "https://af.net/realtime/ai-model-releases-december-2026/",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 23,
+      "summary": {
+        "tldr": "实时多模态音频模型，可主动分析视频、亚秒级延迟，支持同声传译",
+        "key_points": [
+          "实时多模态音频模型",
+          "提供 2000+ 预设合成音色",
+          "实时语音助手进入新阶段"
+        ],
+        "deep_dive": "实时多模态音频模型，可主动分析视频、亚秒级延迟，支持同声传译，提供 2000+ 预设合成音色，实时语音助手进入新阶段。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261204-ai-03",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "英伟达 GTC 发布 Nemotron 4 系列（12月1日）",
+      "source_name": "Nemotron 4 Super 发布解析",
+      "source_url": "https://explainx.ai/blog/nvidia-nemotron-4-super-decision-model-gtc-washington-december-2026",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 52,
+      "summary": {
+        "tldr": "Super 版 2027 年初推出，号称编码、数学、多语言任务吞吐提升 5 倍",
+        "key_points": [
+          "Super 版 2027 年初推出，号称编码、数学、多语言任务吞吐提升 5 倍",
+          "8B 的 Nemotron 3.5 Decision 12 月中旬发布",
+          "同期还有生物模型 CodonFM 5B 与机器人 GR00T 2"
+        ],
+        "deep_dive": "Super 版 2027 年初推出，号称编码、数学、多语言任务吞吐提升 5 倍；8B 的 Nemotron 3.5 Decision 12 月中旬发布，专做工具选择与路由；同期还有生物模型 CodonFM 5B 与机器人 GR00T 2。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261204-ai-04",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Anthropic 与 OpenAI 同日呼吁限制前沿 AI 发展（11月30日）",
+      "source_name": "Business Standard",
+      "source_url": "https://www.business-standard.com/technology/tech-news/is-ai-development-outpacing-human-control-anthropic-openai-raise-concerns-126120100715_1.html",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "安全"
+      ],
+      "reading_time_sec": 44,
+      "summary": {
+        "tldr": "Anthropic 推迟下一代模型预训练至少 6 周",
+        "key_points": [
+          "Anthropic 推迟下一代模型预训练至少 6 周",
+          "OpenAI 提出对超级智能设定能力上限与逐级安全门槛",
+          "两家实验室罕见同日发声，安全治理成为行业焦点"
+        ],
+        "deep_dive": "Anthropic 推迟下一代模型预训练至少 6 周，并试行新模型训练完成后 14 天内不得用于改进后代模型；OpenAI 提出对超级智能设定能力上限与逐级安全门槛。两家实验室罕见同日发声，安全治理成为行业焦点。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261204-ai-05",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "智谱 GLM-5.4 开放 API 按量付费（12月2日）",
+      "source_name": "China AI Briefing 2026-12-03",
+      "source_url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=23701",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 16,
+      "summary": {
+        "tldr": "11月23日先随包月编程套餐上线，现开放 API，性能提升、价格不变。",
+        "key_points": [
+          "11月23日先随包月编程套餐上线，现开放 API，性能提升、价格不变"
+        ],
+        "deep_dive": "11月23日先随包月编程套餐上线，现开放 API，性能提升、价格不变。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261204-ai-06",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "MiniMax 发布 M4（12月3日）",
+      "source_name": "最新 AI 模型发布",
+      "source_url": "https://www.benchleader.com/zh/releases",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 31,
+      "summary": {
+        "tldr": "本周内发布的新模型之一，与 OpenBMB 的 MiniCPM5-15B-A2.5B",
+        "key_points": [
+          "本周内发布的新模型之一",
+          "与 OpenBMB 的 MiniCPM5-15B-A2.5B 同日登场",
+          "MiniMax 的模型迭代节奏明显加快"
+        ],
+        "deep_dive": "本周内发布的新模型之一，与 OpenBMB 的 MiniCPM5-15B-A2.5B 同日登场，MiniMax 的模型迭代节奏明显加快。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261204-ai-07",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "谷歌发布开源医疗模型 MedGemma 2（12月3日）",
+      "source_name": "AI Understanding 模型新闻",
+      "source_url": "https://aiunderstanding.org/news/topics/models",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型"
+      ],
+      "reading_time_sec": 15,
+      "summary": {
+        "tldr": "面向健康 AI 开发者的开源基础模型，新增原生工具调用能力。",
+        "key_points": [
+          "面向健康 AI 开发者的开源基础模型",
+          "新增原生工具调用能力"
+        ],
+        "deep_dive": "面向健康 AI 开发者的开源基础模型，新增原生工具调用能力。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261204-ai-08",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "工信部拟制定人形机器人伦理强制性国家标准（12月2日）",
+      "source_name": "China AI Briefing 2026-12-03",
+      "source_url": "https://kimkj.com/en/ai-board-en/?mod=document&uid=23701",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 15,
+      "summary": {
+        "tldr": "发布通知启动立项，机器人伦理从行业倡议走向强制国标。",
+        "key_points": [
+          "发布通知启动立项",
+          "机器人伦理从行业倡议走向强制国标"
+        ],
+        "deep_dive": "发布通知启动立项，机器人伦理从行业倡议走向强制国标。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261204-gh-01",
+      "channel": "github",
+      "is_hero": false,
+      "title": "n8n-io/nod",
+      "source_name": "n8n-io/nod",
+      "source_url": "https://github.com/n8n-io/nod",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent",
+        "开源模型"
+      ],
+      "reading_time_sec": 26,
+      "summary": {
+        "tldr": "开源个人智能体，自带电脑，能在真实网站上追发票、准备电话、取消试用",
+        "key_points": [
+          "能在真实网站上追发票",
+          "运行在用户自己的机器上",
+          "出自自动化平台 n8n 团队"
+        ],
+        "deep_dive": "开源个人智能体，自带电脑，能在真实网站上追发票、准备电话、取消试用，运行在用户自己的机器上，可自选模型。出自自动化平台 n8n 团队。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "n8n-io/nod",
+        "stars": 7324,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "nod-v0.10.11",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "nod-arm64.zip",
+            "download_url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.11/nod-arm64.zip",
+            "size_bytes": 374346493,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "nod-x64.zip",
+            "download_url": "https://github.com/n8n-io/nod/releases/download/nod-v0.10.11/nod-x64.zip",
+            "size_bytes": 350151478,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261204-gh-02",
+      "channel": "github",
+      "is_hero": false,
+      "title": "google-labs-code/stitch-skills",
+      "source_name": "google-labs-code/stitch-skills",
+      "source_url": "https://github.com/google-labs-code/stitch-skills",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent",
+        "MCP"
+      ],
+      "reading_time_sec": 45,
+      "summary": {
+        "tldr": "为 Stitch MCP 服务器设计的 Agent Skills 库",
+        "key_points": [
+          "为 Stitch MCP 服务器设计的 Agent Skills 库",
+          "遵循 Agent Skills 开放标准",
+          "兼容 Antigravity",
+          "Gemini CLI"
+        ],
+        "deep_dive": "为 Stitch MCP 服务器设计的 Agent Skills 库，遵循 Agent Skills 开放标准，兼容 Antigravity、Gemini CLI、Claude Code、Cursor 等编程智能体。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "google-labs-code/stitch-skills",
+        "stars": 17659,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v1.0",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261204-gh-03",
+      "channel": "github",
+      "is_hero": false,
+      "title": "alibaba/open-code-review",
+      "source_name": "alibaba/open-code-review",
+      "source_url": "https://github.com/alibaba/open-code-review",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent",
+        "安全"
+      ],
+      "reading_time_sec": 41,
+      "summary": {
+        "tldr": "阿里巴巴内部大规模验证的代码审查工具，确定性流水线加 LLM Agent 混合架构",
+        "key_points": [
+          "阿里巴巴内部大规模验证的代码审查工具",
+          "确定性流水线加 LLM Agent 混合架构",
+          "内置多语言规则（空指针",
+          "兼容 OpenAI 与 Anthropic"
+        ],
+        "deep_dive": "阿里巴巴内部大规模验证的代码审查工具，确定性流水线加 LLM Agent 混合架构，行级精准评论，内置多语言规则（空指针、线程安全、XSS、SQL 注入），兼容 OpenAI 与 Anthropic。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "alibaba/open-code-review",
+        "stars": 59151,
+        "stars_delta": null,
+        "language": "Go",
+        "latest_version": "v1.14.10",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261204-gh-04",
+      "channel": "github",
+      "is_hero": false,
+      "title": "backnotprop/plannotator",
+      "source_name": "backnotprop/plannotator",
+      "source_url": "https://github.com/backnotprop/plannotator",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 19,
+      "summary": {
+        "tldr": "让用户持续跟进智能体的工作空间：定方向、做决策、做规划、批注、审阅代码",
+        "key_points": [
+          "让用户持续跟进智能体的工作空间",
+          "团队反馈一键发送给智能体"
+        ],
+        "deep_dive": "让用户持续跟进智能体的工作空间：定方向、做决策、做规划、批注、审阅代码，团队反馈一键发送给智能体。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "backnotprop/plannotator",
+        "stars": 17113,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v0.29.27",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261204-gh-05",
+      "channel": "github",
+      "is_hero": false,
+      "title": "GoogleChrome/modern-web-guidance-src",
+      "source_name": "GoogleChrome/modern-web-guidance-src",
+      "source_url": "https://github.com/GoogleChrome/modern-web-guidance-src",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 18,
+      "summary": {
+        "tldr": "让编程智能体实时掌握最新 Web 最佳实践的资料源，解决智能体知识过时的问题。",
+        "key_points": [
+          "让编程智能体实时掌握最新 Web 最佳实践的资料源",
+          "解决智能体知识过时的问题"
+        ],
+        "deep_dive": "让编程智能体实时掌握最新 Web 最佳实践的资料源，解决智能体知识过时的问题。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "GoogleChrome/modern-web-guidance-src",
+        "stars": 12829,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261204-mod-01",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "FerryQR（12月2日更新）",
+      "source_name": "FerryQR（12月2日更新）",
+      "source_url": "https://modules.lsposed.org/module/io.github.lcebot.ferryqr/",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 35,
+      "summary": {
+        "tldr": "微信扫码增强模块：收藏可显示为磁贴并支持多指滑动与历史撤销，扫描更稳定",
+        "key_points": [
+          "微信扫码增强模块：收藏可显示为磁贴并支持多指滑动与历史撤销，扫描更稳定",
+          "新版把扫码结果处理移出主线程",
+          "适用微信扫码场景，需在 LSPosed 中勾选作用域"
+        ],
+        "deep_dive": "微信扫码增强模块：收藏可显示为磁贴并支持多指滑动与历史撤销，扫描更稳定；新版把扫码结果处理移出主线程。适用微信扫码场景，需在 LSPosed 中勾选作用域。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.lcebot.ferryqr",
+        "stars": 1,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "2307-2.3.7",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "app-release.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.lcebot.ferryqr/releases/download/2307-2.3.7/app-release.apk",
+            "size_bytes": 30431596,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261204-mod-02",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "NoLockQS v2.10（11月28日）",
+      "source_name": "NoLockQS v2.10（11月28日）",
+      "source_url": "https://modules.lsposed.org/module/io.github.i2B4G10.NoLockQS/",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 32,
+      "summary": {
+        "tldr": "锁屏状态下有人尝试解锁、拉下快捷设置或按电源键时记录并提醒",
+        "key_points": [
+          "锁屏状态下有人尝试解锁",
+          "拉下快捷设置或按电源键时记录并提醒",
+          "v2.10 换上全新玻璃拟态界面",
+          "并为每种尝试类型配了专属图标"
+        ],
+        "deep_dive": "锁屏状态下有人尝试解锁、拉下快捷设置或按电源键时记录并提醒；v2.10 换上全新玻璃拟态界面，支持浅色、深色与跟随系统，并为每种尝试类型配了专属图标。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.i2B4G10.NoLockQS",
+        "stars": 3,
+        "stars_delta": null,
+        "language": "Kotlin",
+        "latest_version": "20-2.11",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "NoLockQS-v2.11.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.i2B4G10.NoLockQS/releases/download/20-2.11/NoLockQS-v2.11.apk",
+            "size_bytes": 12705624,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261204-mod-03",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "XposedFakeLocation（12月2日更新）",
+      "source_name": "XposedFakeLocation（12月2日更新）",
+      "source_url": "https://modules.lsposed.org/module/com.noobexon.xposedfakelocation/",
+      "published_at": "2026-12-04T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 45,
+      "summary": {
+        "tldr": "虚拟定位模块：新版默认地图改用 MapLibre；此前 11 月 16 日的",
+        "key_points": [
+          "虚拟定位模块：新版默认地图改用 MapLibre",
+          "此前 11 月 16 日的 v0.5.0 已加入与虚拟位置匹配的虚拟卫星数据",
+          "适用 Android 11+，需支持新版 LSPosed API 的框架"
+        ],
+        "deep_dive": "虚拟定位模块：新版默认地图改用 MapLibre；此前 11 月 16 日的 v0.5.0 已加入与虚拟位置匹配的虚拟卫星数据。适用 Android 11+，需支持新版 LSPosed API 的框架。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/com.noobexon.xposedfakelocation",
+        "stars": 31,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "600-0.6.0",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Android 11+"
+        ],
+        "release_assets": [
+          {
+            "name": "XposedFakeLocation.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/com.noobexon.xposedfakelocation/releases/download/600-0.6.0/XposedFakeLocation.apk",
+            "size_bytes": 12643919,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    }
+  ]
+}
