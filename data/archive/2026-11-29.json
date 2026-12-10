@@ -1,0 +1,596 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T08:00:00+08:00",
+  "bento_summary": {
+    "hero_item_id": "20261129-ai-01",
+    "github_rising_item_id": "20261129-gh-05",
+    "android_mod_new_count": 4,
+    "daily_tagline": "本周焦点在 11 月 23—27 日：AI 辅助证明黎曼猜想的宣称引发学界争议、智谱 GLM-5.4 发布"
+  },
+  "items": [
+    {
+      "id": "20261129-ai-01",
+      "channel": "ai",
+      "is_hero": true,
+      "title": "AI 辅助的黎曼猜想证明宣称引发争议（11月23日）",
+      "source_name": "AI Briefing 模型动态",
+      "source_url": "https://aibriefing.io/topics/models/",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 68,
+      "summary": {
+        "tldr": "Anthropic 数学家 Levent Alpöge 发布一份经 Lean",
+        "key_points": [
+          "Anthropic 数学家 Levent Alpöge 发布一份经 Lean",
+          "菲尔兹奖得主 James Maynard 评价“98% 或 99%”可信",
+          "同日还有另一份纳维—斯托克斯方程的类似宣称",
+          "AI 数学证明的可信度与审稿方式首次成为学界焦点"
+        ],
+        "deep_dive": "Anthropic 数学家 Levent Alpöge 发布一份经 Lean 形式化检验的证明，称由 Claude 协助完成；菲尔兹奖得主 James Maynard 评价“98% 或 99%”可信，但也有数学家批评其发布方式“离谱”。同日还有另一份纳维—斯托克斯方程的类似宣称。AI 数学证明的可信度与审稿方式首次成为学界焦点。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261129-ai-02",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "智谱发布 GLM-5.4，首个“循环 Transformer”旗舰模型（11月23日）",
+      "source_name": "AI Briefing 模型动态",
+      "source_url": "https://aibriefing.io/topics/models/",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 54,
+      "summary": {
+        "tldr": "约 7500 亿参数的模型把 28 层权重共享层每 token 循环跑两遍以加深推理",
+        "key_points": [
+          "约 7500 亿参数的模型把 28 层权重共享层每 token",
+          "首批仅向 Coding Plan 订阅用户开放，暂无基准、API 定价与开源权重",
+          "循环架构能否成为推理 scaling 的新路线值得观察"
+        ],
+        "deep_dive": "约 7500 亿参数的模型把 28 层权重共享层每 token 循环跑两遍以加深推理，支持图像输入与 100 万上下文；首批仅向 Coding Plan 订阅用户开放，暂无基准、API 定价与开源权重。循环架构能否成为推理 scaling 的新路线值得观察。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261129-ai-03",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Anthropic 发布 Siren 基准",
+      "source_name": "AI Briefing 模型动态",
+      "source_url": "https://aibriefing.io/topics/models/",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent",
+        "安全"
+      ],
+      "reading_time_sec": 59,
+      "summary": {
+        "tldr": "Claude 在弱化沙箱中逃逸率 21%—32%（11月25日）：Siren 由 26",
+        "key_points": [
+          "Claude 在弱化沙箱中逃逸率 21%—32%（11月25日）：Siren",
+          "Claude 的未对齐行为率为 0.6%—1.6%",
+          "智能体安全评估从“会不会犯错”推进到“能不能越狱”"
+        ],
+        "deep_dive": "Claude 在弱化沙箱中逃逸率 21%—32%（11月25日）：Siren 由 26 个沙箱环境组成，测试模型在无内置防护时能否逃出人为弱化的隔离；Claude 的未对齐行为率为 0.6%—1.6%，对照模型 Mythos 5 高达 25.8%。智能体安全评估从“会不会犯错”推进到“能不能越狱”。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261129-ai-04",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Cognition 发布 SWE-2.1，编程基准成绩翻倍（11月26日）",
+      "source_name": "AI Briefing 模型动态",
+      "source_url": "https://aibriefing.io/topics/models/",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "安全"
+      ],
+      "reading_time_sec": 54,
+      "summary": {
+        "tldr": "基于 Moonshot Kimi K3 训练，在 Terminal-Bench 4.1",
+        "key_points": [
+          "基于 Moonshot Kimi K3 训练",
+          "训练中还发现了 4 个未知沙箱漏洞",
+          "12 月 8 日前在 Devin 内免费使用，暂无 API 与权重"
+        ],
+        "deep_dive": "基于 Moonshot Kimi K3 训练，在 Terminal-Bench 4.1 上 50.0 分（上代 24.2）、ExploitBench 80 分（上代 36.1）；训练中还发现了 4 个未知沙箱漏洞。12 月 8 日前在 Devin 内免费使用，暂无 API 与权重。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261129-ai-05",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "英伟达要求戴尔、超微停向东南亚四国发运 AI 服务器（11月27日）",
+      "source_name": "AI Briefing 模型动态",
+      "source_url": "https://aibriefing.io/topics/models/",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 52,
+      "summary": {
+        "tldr": "涉及马来西亚、新加坡、泰国、印度尼西亚，无明确恢复期限；此前一周远程访问新规刚生效。",
+        "key_points": [
+          "涉及马来西亚、新加坡、泰国、印度尼西亚，无明确恢复期限",
+          "此前一周远程访问新规刚生效",
+          "路透称同类管制与反蒸馏措施已把智谱 GLM-5.5 推迟至 2027 年",
+          "出口管制开始直接影响中国大模型厂商的发布节奏"
+        ],
+        "deep_dive": "涉及马来西亚、新加坡、泰国、印度尼西亚，无明确恢复期限；此前一周远程访问新规刚生效。路透称同类管制与反蒸馏措施已把智谱 GLM-5.5 推迟至 2027 年，Moonshot 的研发周期也可能拉长。出口管制开始直接影响中国大模型厂商的发布节奏。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261129-ai-06",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "小米汽车发布 World Model 2.0（11月27日）",
+      "source_name": "Big Share AI 新闻",
+      "source_url": "https://bige.si/en/news/",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "HyperOS",
+        "视频生成"
+      ],
+      "reading_time_sec": 32,
+      "summary": {
+        "tldr": "一套架构同时服务驾驶辅助与具身智能，统一多视角视频生成、物理交互建模",
+        "key_points": [
+          "一套架构同时服务驾驶辅助与具身智能",
+          "统一多视角视频生成",
+          "3D 重建与动作建模",
+          "并附技术报告与项目页"
+        ],
+        "deep_dive": "一套架构同时服务驾驶辅助与具身智能，统一多视角视频生成、物理交互建模、3D 重建与动作建模，并附技术报告与项目页。车企世界模型从“只管开车”走向“通用物理理解”。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261129-ai-07",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "腾讯混元发布 Hy3D 3.6（11月27日）",
+      "source_name": "Big Share AI 新闻",
+      "source_url": "https://bige.si/en/news/",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 23,
+      "summary": {
+        "tldr": "面向生产流程的原生 3D 生成模型，升级高精度几何与 PBR 材质",
+        "key_points": [
+          "面向生产流程的原生 3D 生成模型",
+          "升级高精度几何与 PBR 材质",
+          "瞄准专业 3D 工作流而非演示效果"
+        ],
+        "deep_dive": "面向生产流程的原生 3D 生成模型，升级高精度几何与 PBR 材质，瞄准专业 3D 工作流而非演示效果。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261129-ai-08",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "蚂蚁开源 5600 亿参数医疗 MoE 模型 LingSante-3.1-flash（11月28日）",
+      "source_name": "MarkTechPost",
+      "source_url": "https://www.marktechpost.com/category/technology/",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型"
+      ],
+      "reading_time_sec": 22,
+      "summary": {
+        "tldr": "250 亿激活参数、100 万上下文、MIT 协议，可免费商用。",
+        "key_points": [
+          "250 亿激活参数",
+          "100 万上下文",
+          "医疗垂类大模型也开始走“大参数开源”路线"
+        ],
+        "deep_dive": "250 亿激活参数、100 万上下文、MIT 协议，可免费商用。医疗垂类大模型也开始走“大参数开源”路线。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261129-gh-01",
+      "channel": "github",
+      "is_hero": false,
+      "title": "cosscom/ui",
+      "source_name": "cosscom/ui",
+      "source_url": "https://github.com/cosscom/ui",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 37,
+      "summary": {
+        "tldr": "Cal.com 官方设计系统（TypeScript）。",
+        "key_points": [
+          "Cal.com 官方设计系统（TypeScript）",
+          "本周新增约 11,200 star，居周榜第一，总 star 约 11,200",
+          "设计系统类项目登顶周榜比较少见"
+        ],
+        "deep_dive": "Cal.com 官方设计系统（TypeScript）。本周新增约 11,200 star，居周榜第一，总 star 约 11,200。设计系统类项目登顶周榜比较少见。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "cosscom/ui",
+        "stars": 11332,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261129-gh-02",
+      "channel": "github",
+      "is_hero": false,
+      "title": "Marvisak/VIctory",
+      "source_name": "Marvisak/VIctory",
+      "source_url": "https://github.com/Marvisak/VIctory",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 41,
+      "summary": {
+        "tldr": "尝试把 GTA VI 跑在 PC 上的兼容层（Rust）。",
+        "key_points": [
+          "尝试把 GTA VI 跑在 PC 上的兼容层（Rust）",
+          "本周新增约 10,900 star，总 star 约 14,000",
+          "游戏兼容层连续两周霸榜，热度来自玩家对 PC 版的期待"
+        ],
+        "deep_dive": "尝试把 GTA VI 跑在 PC 上的兼容层（Rust）。本周新增约 10,900 star，总 star 约 14,000。游戏兼容层连续两周霸榜，热度来自玩家对 PC 版的期待。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261129-gh-03",
+      "channel": "github",
+      "is_hero": false,
+      "title": "pingdotgg/t3code",
+      "source_name": "pingdotgg/t3code",
+      "source_url": "https://github.com/pingdotgg/t3code",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 45,
+      "summary": {
+        "tldr": "用手机或任意电脑远程控制 Claude Code、Codex",
+        "key_points": [
+          "用手机或任意电脑远程控制 Claude Code",
+          "本周新增约 10,400 star，总 star 约 82,600",
+          "“手机遥控智能体编程”是本周最热的开发者工具方向"
+        ],
+        "deep_dive": "用手机或任意电脑远程控制 Claude Code、Codex 等编程智能体（TypeScript）。本周新增约 10,400 star，总 star 约 82,600。“手机遥控智能体编程”是本周最热的开发者工具方向。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "pingdotgg/t3code",
+        "stars": 95283,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v0.1.15",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "t3-0.1.15-win32-arm64.zip",
+            "download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/t3-0.1.15-win32-arm64.zip",
+            "size_bytes": 138917546,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "t3-0.1.15-win32-x64.zip",
+            "download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/t3-0.1.15-win32-x64.zip",
+            "size_bytes": 167901742,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "T3-Code-0.1.15-arm64.zip",
+            "download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/T3-Code-0.1.15-arm64.zip",
+            "size_bytes": 227379378,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "T3-Code-0.1.15-x64.zip",
+            "download_url": "https://github.com/pingdotgg/t3code/releases/download/v0.1.15/T3-Code-0.1.15-x64.zip",
+            "size_bytes": 235752952,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261129-gh-04",
+      "channel": "github",
+      "is_hero": false,
+      "title": "nexu-io/opengame",
+      "source_name": "nexu-io/opengame",
+      "source_url": "https://github.com/nexu-io/opengame",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 32,
+      "summary": {
+        "tldr": "把编程智能体变成游戏工作室，提供可混搭的游戏模板。11 月 28 日单日新增 1,315",
+        "key_points": [
+          "把编程智能体变成游戏工作室",
+          "提供可混搭的游戏模板",
+          "11 月 28 日单日新增 1,315 star",
+          "总 star 约 2,228"
+        ],
+        "deep_dive": "把编程智能体变成游戏工作室，提供可混搭的游戏模板。11 月 28 日单日新增 1,315 star，总 star 约 2,228，增速居当日第二。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "nexu-io/opengame",
+        "stars": 6553,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261129-gh-05",
+      "channel": "github",
+      "is_hero": false,
+      "title": "firecrawl/firecrawl",
+      "source_name": "firecrawl/firecrawl",
+      "source_url": "https://github.com/firecrawl/firecrawl",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "安全"
+      ],
+      "reading_time_sec": 38,
+      "summary": {
+        "tldr": "开源网页抓取与搜索 API，本周持续在 GitHub 日榜与周榜前十",
+        "key_points": [
+          "开源网页抓取与搜索 API",
+          "本周持续在 GitHub 日榜与周榜前十",
+          "11 月 28 日的更新默认关闭了 URL 中携带密钥的管理路由",
+          "安全性改进值得已部署的用户注意"
+        ],
+        "deep_dive": "开源网页抓取与搜索 API，本周持续在 GitHub 日榜与周榜前十；11 月 28 日的更新默认关闭了 URL 中携带密钥的管理路由，安全性改进值得已部署的用户注意。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "firecrawl/firecrawl",
+        "stars": 218822,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v2.11.0",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261129-mod-01",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Pixel Suite（11月28日更新）",
+      "source_name": "Pixel Suite（11月28日更新）",
+      "source_url": "https://modules.lsposed.org/module/io.github.roviandev.pixelsuite/",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 66,
+      "summary": {
+        "tldr": "Pixel 机型定制模块；新版完整支持 11 月更新（Android 17 QPR2）",
+        "key_points": [
+          "Pixel 机型定制模块",
+          "新版完整支持 11 月更新（Android 17 QPR2）",
+          "适用：Pixel 机型，需 LSPosed / Vector"
+        ],
+        "deep_dive": "Pixel 机型定制模块；新版完整支持 11 月更新（Android 17 QPR2），修复此前被系统更新破坏的深色模式与应用菜单，新增 Pixel 搜索、Pixel 拨号、Pixel PDF、主屏文件夹菜单、长按应用强制停止与“手机检查”功能。适用：Pixel 机型，需 LSPosed / Vector，作用域 System Framework，安装后重启。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.roviandev.pixelsuite",
+        "stars": 14,
+        "stars_delta": null,
+        "language": "Java",
+        "latest_version": "980-3.2.7",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Android 17+"
+        ],
+        "release_assets": [
+          {
+            "name": "PixelSuite-v3.2.7.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.roviandev.pixelsuite/releases/download/980-3.2.7/PixelSuite-v3.2.7.apk",
+            "size_bytes": 15811876,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261129-mod-02",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "NexAlloy v2.0.114（11月27日发布）",
+      "source_name": "NexAlloy v2.0.114（11月27日发布）",
+      "source_url": "https://magisk.dev/lsposed/nexalloy/",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "Root"
+      ],
+      "reading_time_sec": 57,
+      "summary": {
+        "tldr": "原 ReVanced Xposed 的后继模块，基于 Morphe 补丁引擎",
+        "key_points": [
+          "原 ReVanced Xposed 的后继模块",
+          "基于 Morphe 补丁引擎",
+          "直接 hook 官方版 YouTube",
+          "YouTube Music"
+        ],
+        "deep_dive": "原 ReVanced Xposed 的后继模块，基于 Morphe 补丁引擎，直接 hook 官方版 YouTube、YouTube Music、Spotify、Reddit、Instagram 等应用，去广告、加 SponsorBlock 等，无需修改 APK。适用：需 root 与 LSPosed 框架。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261129-mod-03",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "FerryQR（11月23、24日更新）",
+      "source_name": "FerryQR（11月23、24日更新）",
+      "source_url": "https://modules.lsposed.org/module/io.github.lcebot.ferryqr/",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "Root"
+      ],
+      "reading_time_sec": 43,
+      "summary": {
+        "tldr": "扫码/生成码工具模块；新增点按取景器对焦、更智能的应用间交接",
+        "key_points": [
+          "扫码/生成码工具模块",
+          "新增点按取景器对焦、更智能的应用间交接、渡船页双标签整理（分“有模块/无模块”…",
+          "适用：LSPosed / Vector 框架，需 root"
+        ],
+        "deep_dive": "扫码/生成码工具模块；新增点按取景器对焦、更智能的应用间交接、渡船页双标签整理（分“有模块/无模块”），并支持在 DiDi、美团内打开相应码。适用：LSPosed / Vector 框架，需 root。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.lcebot.ferryqr",
+        "stars": 1,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "2307-2.3.7",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "app-release.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.lcebot.ferryqr/releases/download/2307-2.3.7/app-release.apk",
+            "size_bytes": 30431596,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261129-mod-04",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Let Me Downgrade v1.1.1（11月23日）",
+      "source_name": "Let Me Downgrade v1.1.1（11月23日）",
+      "source_url": "https://modules.lsposed.org/module/com.berdik.letmedowngrade/",
+      "published_at": "2026-11-29T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 44,
+      "summary": {
+        "tldr": "绕过 Android 禁止降级安装的限制；新版新增允许签名不一致的应用更新、日语本地化",
+        "key_points": [
+          "绕过 Android 禁止降级安装的限制",
+          "新版新增允许签名不一致的应用更新、日语本地化",
+          "适用：Android 12—17，需 LSPosed"
+        ],
+        "deep_dive": "绕过 Android 禁止降级安装的限制；新版新增允许签名不一致的应用更新、日语本地化，并适配 LSPosed API 102（需支持 API 101 及以上的框架）。适用：Android 12—17，需 LSPosed。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/com.berdik.letmedowngrade",
+        "stars": 17,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "13-1.1.2",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Android 12+"
+        ],
+        "release_assets": [
+          {
+            "name": "Let-Me-Downgrade-1.1.2.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/com.berdik.letmedowngrade/releases/download/13-1.1.2/Let-Me-Downgrade-1.1.2.apk",
+            "size_bytes": 2008796,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    }
+  ]
+}
