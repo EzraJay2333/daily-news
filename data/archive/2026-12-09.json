@@ -1,0 +1,650 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T08:00:00+08:00",
+  "bento_summary": {
+    "hero_item_id": "20261209-gh-01",
+    "github_rising_item_id": "20261209-gh-01",
+    "android_mod_new_count": 5,
+    "daily_tagline": "本周视频与图像生成再提速：阿里 HappyWan 一次成片 45 秒"
+  },
+  "items": [
+    {
+      "id": "20261209-ai-01",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "阿里发布 HappyWan：一次生成 45 秒有声视频（12月8日）",
+      "source_name": "阿里新一代视频模型HappyWan发布，虎鲸文娱鲸锐AI平台联合首发",
+      "source_url": "https://finance.sina.com.cn/jjxw/2026-12-08/doc-inkcmecm3057130.shtml",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://i0.wp.com/technode.com/wp-content/uploads/2026/12/happywan-4.jpg?resize=780%2C439&ssl=1",
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "视频生成"
+      ],
+      "reading_time_sec": 83,
+      "summary": {
+        "tldr": "支持最多 70 组全模态参考与时间戳精准编辑，480P API 每秒 0.3 元起",
+        "key_points": [
+          "阿里ATH多模态生成实验室在Wan与HappyHorse基础上推出HappyW…",
+          "单次最多输入70组参考（50图+10视频+10音频）",
+          "国内标准版API为480P 0.3元/秒、720P 0.6元/秒",
+          "据简报对比，约为字节Seedance 2.5（最长30秒）价格的三到五成"
+        ],
+        "deep_dive": "阿里ATH多模态生成实验室在Wan与HappyHorse基础上推出HappyWan，官方称可一次生成最长45秒、带对白/音乐/音效的视频，并按叙事自动切镜头。单次最多输入70组参考（50图+10视频+10音频），支持数十种语言方言和时间戳局部编辑。国内标准版API为480P 0.3元/秒、720P 0.6元/秒、1080P 1.2元/秒，45秒1080P约54元；据简报对比，约为字节Seedance 2.5（最长30秒）价格的三到五成。发布当天即梦、剪映、CapCut等也已接入。注意参考/编辑用的输入视频秒数另行计费，阿里亦承认跨镜头空间一致性仍待改进。",
+        "counter_perspective": "值得做短剧、广告和口播的人重点试：长时长加低价是真卖点，但别按0.3元/秒估总账，返工和输入视频计费才是成本大头。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261209-ai-02",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Google 发布 Nano Banana 3：图像变可编辑图层（12月8日）",
+      "source_name": "AI News Dec 8, 2026: Nano Banana 3, Megaspeed Charges",
+      "source_url": "https://thediaryofai.com/ai-news-20261208/",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/google-nano-banana-3-layers-featured.jpg?resize=1200%2C720&ssl=1",
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 80,
+      "summary": {
+        "tldr": "可拆分图层、透明背景、单对象改色与换字，API 价格与上一代持平",
+        "key_points": [
+          "Google于12月8日发布Nano Banana 3，核心不是更会画图",
+          "原生1K/2K，可放大至4K/8K",
+          "已在Gemini应用、Google搜索等全球推出，API与上一代2.1同价",
+          "官方模型卡14项中11项领先GPT-Image-2.5，颜色与字体控制仍落后"
+        ],
+        "deep_dive": "Google于12月8日发布Nano Banana 3，核心不是更会画图，而是把图片当可编辑文件：点选/涂抹/提示即可隔离单个对象，整图可拆成3—6层背景、对象与文字并补全遮挡处，还能输出透明背景PNG、以及API/Flow中的分层SVG（文字可改）。单对象可按十六进制色值改色、按字体名换字；原生1K/2K，可放大至4K/8K。已在Gemini应用、Google搜索等全球推出，API与上一代2.1同价，约0.034美元/张1K图，但拆层按每层一张计费。官方模型卡14项中11项领先GPT-Image-2.5，颜色与字体控制仍落后。",
+        "counter_perspective": "设计、电商和做贴纸Logo的人最受益，相当于把一部分Photoshop流程塞进模型；但跑分是Google自测且没比更新的GPT-Image-2.6，批量拆层前先算每层计费。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261209-ai-03",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "蚂蚁 Ling-3.2-flash 开放权重（12月8日报道）",
+      "source_name": "Daily News – 8 December 2026: OpenAI’s GPT-6.1 Terra and Claude’s Auto router",
+      "source_url": "https://felipeferreira.net/2026/12/08/daily-news-2026-12-08/",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://mdn.alipayobjects.com/huamei_qa8qxu/afts/img/A*4QxcQrBlTiAAAAAAQXAAAAgAemJ7AQ/original",
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型"
+      ],
+      "reading_time_sec": 81,
+      "summary": {
+        "tldr": "原生多模态 MoE，560B 总参、25B 激活，1M 上下文，MIT 许可",
+        "key_points": [
+          "蚂蚁inclusionAI的Ling-3.2-flash已在Hugging",
+          "它是原生多模态MoE：总参数560B、每token激活25B",
+          "官方称DeepSWE解决率72.1%（前代59.7%）",
+          "代价是体量：FP8权重约575GB，官方推荐8张H200级GPU或4卡Blac…"
+        ],
+        "deep_dive": "蚂蚁inclusionAI的Ling-3.2-flash已在Hugging Face开放权重（实际12月7日上线，12月8日被报道），MIT许可。它是原生多模态MoE：总参数560B、每token激活25B，支持文本/图片/视频输入，上下文1M（由262K经YaRN扩展）。官方称DeepSWE解决率72.1%（前代59.7%）、OmniDocBench 1.5得92.1、Artificial Analysis智能指数由30升至33。代价是体量：FP8权重约575GB，官方推荐8张H200级GPU或4卡Blackwell节点，SGLang/vLLM均有现成配方。",
+        "counter_perspective": "许可是真开放、规格也硬，适合有整机算力的团队做多模态Agent和长文档；普通玩家别想本地跑，33分的AA指数也说明它不是旗舰推理模型。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261209-ai-04",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "生数科技开源 Vidu S3：消费级 GPU 实时 1080P（12月7—8日）",
+      "source_name": "中国AI·机器人·半导体·通信深度简报 2026-12-09",
+      "source_url": "https://kimkj.com/zh/ai-board-zh/?mod=document&uid=24602",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://s.comfyui-wiki.com/news/2026-12-07-vidu-s3/vidu-s3-overview.jpg",
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 84,
+      "summary": {
+        "tldr": "三款权重与代码在 GitHub、Hugging Face、魔搭同步开源",
+        "key_points": [
+          "生数科技与清华的Vidu S3于12月7日放出权重与代码（GitHub",
+          "Avatar Pro为132.8B总参/23.6B激活",
+          "官方称多张消费级GPU即可实时1080P，但仓库Studio配置要8张≥32G…",
+          "许可为自有Community协议，非标准开源许可"
+        ],
+        "deep_dive": "生数科技与清华的Vidu S3于12月7日放出权重与代码（GitHub、Hugging Face、魔搭），但实际开源的是Avatar（语音/文字驱动虚拟人）和Editing（实时换装、换背景、改主体）两款，论文里的S3-Game未随仓库发布。Avatar Pro为132.8B总参/23.6B激活，Editing Pro为125.0B/15.8B，另有19.2B/12.8B的Mini版，均可输出左右眼立体画面。官方称多张消费级GPU即可实时1080P，但仓库Studio配置要8张≥32GB显存的NVIDIA卡、70—150GB磁盘，CLI也要4卡；许可为自有Community协议，非标准开源许可。",
+        "counter_perspective": "方向很吸引人——直播虚拟人和实时特效不用离线渲染；但「消费级」是多卡起步、帧率延迟官方没给数，先当研究/小工作室项目看，别按单卡能跑做预算。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261209-ai-05",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Cohere 开源 Transcribe 2，MiniMax 开源 MFlashKV（12月8日早报）",
+      "source_name": "HappyWan 发布：45 秒一次成片、支持 70 个参考〖AI 早报 2026-12-08〗",
+      "source_url": "https://lininn.cn/page/ai-daily-2026-12-08-daily",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/ed2f75b4818e78c8666de2efb078d3a993831560-3140x1804.png",
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型"
+      ],
+      "reading_time_sec": 86,
+      "summary": {
+        "tldr": "前者 2B 参数 ASR 英文词错误率 4.39%、Apache 2.0",
+        "key_points": [
+          "两项均为12月7日发布、8日早报汇总",
+          "Cohere Transcribe 2为2B参数开放权重ASR",
+          "官方称英文7数据集词错误率4.39%，为开放模型最低，Nano为5.22%",
+          "MiniMax开源MFlashKV（MIT）"
+        ],
+        "deep_dive": "两项均为12月7日发布、8日早报汇总。Cohere Transcribe 2为2B参数开放权重ASR，另有450M的Nano版，均Apache 2.0，支持14种语言（含中文）、词级时间戳、自动语种识别；官方称英文7数据集词错误率4.39%，为开放模型最低，Nano为5.22%，吞吐分别超8700倍和20000倍实时。MiniMax开源MFlashKV（MIT），把M4的KV Cache冷数据放到NVMe SSD、由加速器直读，官方称768并发下每token耗时与全HBM方案持平，国产SSD单位容量成本比HBM低约99.4%，并已适配华为昇腾950DT。",
+        "counter_perspective": "Transcribe 2是这批里最能直接落地的：本地转写、字幕、听写都可换，Nano甚至能上端侧。MFlashKV的99.4%只是存储介质单价差、不是整机省99%，且强绑定稀疏注意力与M4式架构，普通推理栈别急着抄。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261209-ai-06",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "加密弱点后续：Anthropic 禁止用 Claude 攻击主流密码系统（12月8日）",
+      "source_name": "AGI HUNT · AI News Daily 2026-12-09 — Today's AI Highlights",
+      "source_url": "https://agihunt.info/en/daily/2026-12-09",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "安全"
+      ],
+      "reading_time_sec": 86,
+      "summary": {
+        "tldr": "继两家实验室披露椭圆曲线相关弱点后，Anthropic 将禁令写入使用政策",
+        "key_points": [
+          "Anthropic于12月8日更新使用政策，新增「不得开发密码攻击」条款：禁止…",
+          "防护已上线Opus 5.5、Fable 5.2、Mythos 5.2",
+          "背景是12月5日Anthropic与OpenAI称未发布模型在测试中各自发现互…",
+          "NSA等机构则在12月2日已敦促加速后量子迁移"
+        ],
+        "deep_dive": "Anthropic于12月8日更新使用政策，新增「不得开发密码攻击」条款：禁止用Claude开发破解主流（含已淘汰）密码系统的新方法，或攻克其依赖的数学问题；防护已上线Opus 5.5、Fable 5.2、Mythos 5.2，对所有客户生效、连已验证安全研究者也不例外，官方预计影响Opus不到0.006%的会话。背景是12月5日Anthropic与OpenAI称未发布模型在测试中各自发现互联网密码数学弱点，纽约时报称涉及椭圆曲线，但两家未公布算法、称无即时威胁且不影响NIST后量子标准；NSA等机构则在12月2日已敦促加速后量子迁移。给应用加加密、修弱随机种子等仍允许。",
+        "counter_perspective": "普通开发者无感，密码学和数论研究者要小心：政策允许设计新方案，防护却可能误拦。真正该做的是企业盘点P-256等旧算法、排后量子迁移，而不是恐慌换工具。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261209-ai-07",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Artificial Analysis 榜单：中国模型全部跌出前十（截至12月8日）",
+      "source_name": "中国模型全部跌出前10，中美的AI差距又拉大了？",
+      "source_url": "https://news.qq.com/rain/a/20261208A0DEHM00",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://inews.gtimg.com/news_bt/OJuC1wadbgUgXg1yYPbQ3XIfZB0nRgxGV1Ob5Ufr0G4EAAA/641",
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent"
+      ],
+      "reading_time_sec": 96,
+      "summary": {
+        "tldr": "前十被 Anthropic、OpenAI、Google 闭源模型包揽",
+        "key_points": [
+          "截至12月8日，Artificial Analysis智能指数前十被Anthr…",
+          "排名最高的中国模型MiniMax-M4为47分、列第12",
+          "Kimi K3.1 Pro第13，Qwen4 Max、GLM-5.4",
+          "成本上GPT-6.2 Sol（57分）单任务约1.01美元"
+        ],
+        "deep_dive": "截至12月8日，Artificial Analysis智能指数前十被Anthropic、OpenAI、Google的闭源模型包揽，入围门槛51分。排名最高的中国模型MiniMax-M4为47分、列第12，距榜首Claude Fable 5.2（65分）差18分；Kimi K3.1 Pro第13，Qwen4 Max、GLM-5.4、Step 5分列15—17，混元HY4、Ling 3.2 Flash、DeepSeek V4.1 Flash等跌出前20。成本上GPT-6.2 Sol（57分）单任务约1.01美元，而GLM-5.4（42分）约5.08美元。文章归因于10月27日指数v5改版加重非公开题、编程科研与复杂Agent权重（四项Agent任务占55%），以及11月美国三家密集迭代。",
+        "counter_perspective": "榜单是真的难看，尤其「分低还贵」；但它测的是复杂Agent与科研的上限，不等于中文日常、视频和端侧也全输。选模型别只看总分，按自己的任务和单任务成本实测。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261209-gh-01",
+      "channel": "github",
+      "is_hero": true,
+      "title": "stablyai/orca",
+      "source_name": "stablyai/orca",
+      "source_url": "https://github.com/stablyai/orca",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://raw.githubusercontent.com/stablyai/orca/HEAD/docs/assets/readme-hero.jpg",
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent",
+        "开源模型"
+      ],
+      "reading_time_sec": 86,
+      "summary": {
+        "tldr": "用自己的 Claude Code、Codex 等订阅跑多智能体舰队，支持桌面、移动与远程",
+        "key_points": [
+          "Orca 是开源的智能体 IDE（MIT，支持",
+          "它不卖模型，而是接你自己的 Claude Code、Codex、Grok",
+          "还支持 SSH 远程机与 diff 批注",
+          "本周约增 1.5 万 star，多智能体并行正当红"
+        ],
+        "deep_dive": "Orca 是开源的智能体 IDE（MIT，支持 macOS/Windows/Linux，另有 iOS/Android 移动端）。它不卖模型，而是接你自己的 Claude Code、Codex、Grok、Cursor 等 CLI 订阅：一个协调智能体可把大任务拆给多个 worker，在隔离的 Git worktree 里并行干活；也能在 Slack、Linear、GitHub 里给 bot 派活，回来收 PR，手机上能收到「需要你确认」的推送并回复。还支持 SSH 远程机与 diff 批注。本周约增 1.5 万 star，多智能体并行正当红。适合已订 Claude/Codex、想同时跑多个任务的开发者。",
+        "counter_perspective": "值得装，前提是你已有 Claude Code/Codex 订阅且任务能并行拆分；只用单个智能体写小项目的话，它就是个更重的壳。注意多开 worker 会成倍烧订阅额度。"
+      },
+      "github_meta": {
+        "repo_full_name": "stablyai/orca",
+        "stars": 171348,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v1.4.304",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "Orca-1.4.304-arm64-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-arm64-mac.zip",
+            "size_bytes": 270987236,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "Orca-1.4.304-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-mac.zip",
+            "size_bytes": 278598828,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "orca-sourcemaps-v1.4.304.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/orca-sourcemaps-v1.4.304.zip",
+            "size_bytes": 33066960,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261209-gh-02",
+      "channel": "github",
+      "is_hero": false,
+      "title": "elementalsouls/Claude-BugHunter",
+      "source_name": "elementalsouls/Claude-BugHunter",
+      "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://opengraph.githubassets.com/1/elementalsouls/Claude-BugHunter",
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "MCP",
+        "安全"
+      ],
+      "reading_time_sec": 84,
+      "summary": {
+        "tldr": "给 Claude Code 的安全审计/红队技能包",
+        "key_points": [
+          "给 Claude Code 的安全审计技能包（MIT）",
+          "插件两行命令即可装，也能装到 Codex、OpenCode 等",
+          "只做外部攻击面，不含内网 AD、后渗透与 C2",
+          "本周增约 8000 star"
+        ],
+        "deep_dive": "给 Claude Code 的安全审计技能包（MIT），项目方称含 85 个技能、16 个斜杠命令，把 681 份已披露 HackerOne 报告沉淀成 24 类漏洞的检测模式、payload 与利用链，覆盖 Web/API、OAuth、SSRF、云 IAM、企业 VPN、M365/Entra 等外部攻击面，并带 Burp MCP 集成与报告分诊的「7 问门禁」。插件两行命令即可装，也能装到 Codex、OpenCode 等；HackerOne 账号可选。只做外部攻击面，不含内网 AD、后渗透与 C2。本周增约 8000 star。适合做授权渗透、漏洞赏金的人，普通开发者用不上。",
+        "counter_perspective": "做授权渗透/赏金猎人值得装，知识密度确实高；但只能打有授权的目标，且 README 自己提醒 Anthropic 的网络安全防护可能拦截这类请求，装前先看 Cyber Verification Program。非安全从业者别凑热闹。"
+      },
+      "github_meta": {
+        "repo_full_name": "elementalsouls/Claude-BugHunter",
+        "stars": 37197,
+        "stars_delta": null,
+        "language": "Python",
+        "latest_version": "v2.1",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261209-gh-03",
+      "channel": "github",
+      "is_hero": false,
+      "title": "VoltAgent/awesome-design-md",
+      "source_name": "VoltAgent/awesome-design-md",
+      "source_url": "https://github.com/VoltAgent/awesome-design-md",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://opengraph.githubassets.com/1/VoltAgent/awesome-design-md",
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 75,
+      "summary": {
+        "tldr": "给 AI 编程工具看的网站设计说明文件合集；本周约 +5,939 star",
+        "key_points": [
+          "这是给 AI 编程工具看的网站设计说明合集（MIT）：项目方称收录 134 份",
+          "用法极简单：把某个站的 DESIGN.md 拷进项目根目录",
+          "本周增约 5900 star、总量超 13 万",
+          "适合独立开发者和做落地页、工具站的人"
+        ],
+        "deep_dive": "这是给 AI 编程工具看的网站设计说明合集（MIT）：项目方称收录 134 份 DESIGN.md，拆解 Anthropic、Claude、OpenAI、Perplexity、v0 等真实网站的配色、字体、组件与布局规则，每份含 9 个章节和明暗预览页。用法极简单：把某个站的 DESIGN.md 拷进项目根目录，让 Claude Code、Cursor 或 Google Stitch 照着生成 UI，不用 Figma、不用 JSON。本周增约 5900 star、总量超 13 万，踩中「AI 生成页面太丑」的普遍痛点。适合独立开发者和做落地页、工具站的人。",
+        "counter_perspective": "零门槛、立刻能用，是这批里性价比最高的；但本质是「抄大厂视觉」，生成结果仍要自己把关，别整站照搬到商用产品上惹商标麻烦。"
+      },
+      "github_meta": {
+        "repo_full_name": "VoltAgent/awesome-design-md",
+        "stars": 138446,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261209-gh-04",
+      "channel": "github",
+      "is_hero": false,
+      "title": "RinDig/icm-architect",
+      "source_name": "RinDig/icm-architect",
+      "source_url": "https://github.com/RinDig/icm-architect",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://opengraph.githubassets.com/1/RinDig/icm-architect",
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent"
+      ],
+      "reading_time_sec": 75,
+      "summary": {
+        "tldr": "把流程设计成文件夹式智能体工作区的技能；本周约 +4,453 star",
+        "key_points": [
+          "一个 Agent Skill（MIT），把任意流程",
+          "项目方称一个智能体按时读对文件，就能顶多智能体框架",
+          "支持 Claude Code、Codex、Gemini CLI",
+          "本周增约 4500 star"
+        ],
+        "deep_dive": "一个 Agent Skill（MIT），把任意流程、想法或现有文件夹设计成「文件夹即智能体架构」的工作区：编号文件夹管顺序、层级管上下文范围、Markdown 管状态，入口是 AGENTS.md。项目方称一个智能体按时读对文件，就能顶多智能体框架，且人打开文件夹就能看清系统状态；每步末尾设检查点，还要用「无记忆智能体能否靠文件自理」的 walk test 验证。支持 Claude Code、Codex、Gemini CLI、Cursor 等，把文件夹放进对应 skills 目录即可。本周增约 4500 star。适合想把重复流程沉淀成可复用工作流的人。",
+        "counter_perspective": "理念讨喜、安装零成本，适合流程型工作（资讯采集、文档流水线）试一试；但效果全看模型自觉读文件，没有硬编排兜底，别指望它替代真正的自动化脚本。"
+      },
+      "github_meta": {
+        "repo_full_name": "RinDig/icm-architect",
+        "stars": 10759,
+        "stars_delta": null,
+        "language": "Python",
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261209-gh-05",
+      "channel": "github",
+      "is_hero": false,
+      "title": "anthropics/formal-math",
+      "source_name": "anthropics/formal-math",
+      "source_url": "https://github.com/anthropics/formal-math",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://opengraph.githubassets.com/1/anthropics/formal-math",
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 80,
+      "summary": {
+        "tldr": "机器可验证的数学证明仓库，居周榜第一行；本周约 +949 star，总量约 2,132",
+        "key_points": [
+          "Anthropic 官方发布的 Lean 4",
+          "现有 6 个项目，含黎曼 zeta 函数零点、3SUM/APSP 算法界",
+          "CI 用 lake build 加 Palomar comparator",
+          "本周增约 950 star"
+        ],
+        "deep_dive": "Anthropic 官方发布的 Lean 4 机器可验证数学证明仓库（Apache-2.0），每个子目录是自带工具链版本的独立 Lake 项目。现有 6 个项目，含黎曼 zeta 函数零点、3SUM/APSP 算法界，以及项目方标注由 Claude 完成的 ETH（指数时间假设）反驳、VP≠VNP、格密码、不变子空间问题等重磅结论的论文与形式化证明；CI 用 lake build 加 Palomar comparator 独立内核核验，无 sorry 才算过。本周增约 950 star。门槛极高，适合数学与形式化验证研究者，普通读者看结论即可。",
+        "counter_perspective": "不用装、值得关注：这是 AI 产出「可被机器独立核验」的硬核证明的标志性仓库。但 ETH 被推翻、VP≠VNP 这类结论以仓库自述为准，数学界是否认可还要等同行审视，别当定论转发。"
+      },
+      "github_meta": {
+        "repo_full_name": "anthropics/formal-math",
+        "stars": 2409,
+        "stars_delta": null,
+        "language": "Lean",
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261209-mod-01",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "WaRevamp 0.6 alpha（12月8日）",
+      "source_name": "WaRevamp",
+      "source_url": "https://modules.lsposed.org/module/app.djzrevamp.wa/",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://raw.githubusercontent.com/Xposed-Modules-Repo/app.djzrevamp.wa/main/assets/icon.png",
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "Root"
+      ],
+      "reading_time_sec": 106,
+      "summary": {
+        "tldr": "WhatsApp 增强模块：可关 Meta AI、自定义表情、冻结最后在线、来电先确认等",
+        "key_points": [
+          "WaRevamp 是给 WhatsApp 与 WhatsApp",
+          "0.6 alpha 新增关闭 Meta AI（聊天页、搜索、语音按钮",
+          "要求 Android 9+、已 root、支持新版 Xposed API",
+          "模块仓库只放 README 与图标，未见源码和许可证，开源情况未核实"
+        ],
+        "deep_dive": "WaRevamp 是给 WhatsApp 与 WhatsApp Business 用的 LSPosed 增强模块，主打隐私与界面定制：隐藏已送达/已读蓝勾、输入与录音状态，保留被撤回消息和阅后即焚内容，保存状态，拒接来电等。0.6 alpha 新增关闭 Meta AI（聊天页、搜索、语音按钮、提及与 AI 改写等入口一并移除）、冻结最后在线且不显示在线、换用 Apple/Google/Twitter 等表情包、拨号前先确认、解除转发上限、去掉状态间公司广告。要求 Android 9+、已 root、支持新版 Xposed API 102 的 LSPosed，适配 WhatsApp 2.26.35.75–2.26.49.4 与 Business 2.26.39.72–2.26.49.2，超出范围的功能可能失效。模块仓库只放 README 与图标，未见源码和许可证，开源情况未核实。",
+        "counter_perspective": "功能确实强，尤其关 Meta AI 和冻结在线很实用，但 alpha 版加闭源未明、WhatsApp 又对第三方修改敏感，有封号与随版本失效的风险。Ezra 若只是偶尔用 WhatsApp，不值得为它担这个风险；重度用户也建议先小号试。"
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/app.djzrevamp.wa",
+        "stars": 4,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261209-mod-02",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "PrismLock 1.5.1（12月7日）",
+      "source_name": "PrismLock – Customize your Samsung One UI fingerprint icons and touch animations",
+      "source_url": "https://modules.lsposed.org/module/io.github.aureliomo.prismlock/",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://raw.githubusercontent.com/AurelioMo/prismlock/main/docs/screenshots/fingerprints.png",
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 93,
+      "summary": {
+        "tldr": "三星 One UI 指纹图标与触摸动画定制；新增图标颜色设置与 Wave 水波纹效果",
+        "key_points": [
+          "PrismLock 是三星 One UI 专属的指纹图标与触摸动画定制模块",
+          "内置 37 个指纹图标家族和 26 个触摸特效家族，可分别选择、自动保存",
+          "1.5.1 新增图标颜色设置（原色、白、黑、蓝、红，连辉光一起换色",
+          "要求三星屏下指纹机型、Android 8.0+"
+        ],
+        "deep_dive": "PrismLock 是三星 One UI 专属的指纹图标与触摸动画定制模块，通过 Hook 三星指纹资源加载器替换视觉素材，不改系统 APK，也不影响指纹认证本身。内置 37 个指纹图标家族和 26 个触摸特效家族，可分别选择、自动保存，还能导入自己的 PNG 或 Lottie 图案，支持深色/AOD 变体与 120fps 动画。1.5.1 新增图标颜色设置（原色、白、黑、蓝、红，连辉光一起换色，方便浅色壁纸）和 Wave 水波纹特效，并优化了设置变更时的资源准备。要求三星屏下指纹机型、Android 8.0+、支持 libxposed API 102 的 LSPosed 或兼容框架，作用域只勾三星生物识别设置进程。源码在 GitHub 公开，但仓库未见许可证文件。",
+        "counter_perspective": "对 Ezra 直接无用：小米 15 Pro 是 HyperOS，模块只认三星 One UI 的指纹资源，装了也生效不了。看看热闹即可，不用下载。"
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.aureliomo.prismlock",
+        "stars": 2,
+        "stars_delta": null,
+        "language": "Java",
+        "latest_version": "151-1.5.1",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "PrismLock-1.5.1.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.aureliomo.prismlock/releases/download/151-1.5.1/PrismLock-1.5.1.apk",
+            "size_bytes": 53524463,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261209-mod-03",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Let Me Downgrade（12月7日更新，发布页未标版本号）",
+      "source_name": "Let Me Downgrade",
+      "source_url": "https://modules.lsposed.org/module/com.berdik.letmedowngrade/",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://raw.githubusercontent.com/DavidBerdik/Let-Me-Downgrade/master/play-store-images/screenshots/1.png",
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "KernelSU",
+        "Magisk",
+        "Root"
+      ],
+      "reading_time_sec": 99,
+      "summary": {
+        "tldr": "绕过 Android 降级安装限制，支持 Android 12—17、需 LSPosed",
+        "key_points": [
+          "上一版 1.1.1 还增加了允许签名不一致的覆盖安装，同样有独立开关和磁贴",
+          "本次更新为 1.1.2，只修复冷启动时状态卡片可能短暂显示错误开关状态的问题",
+          "支持 Android 12–17，要求已用 Magisk 或 KernelSU",
+          "项目以 AGPL-3.0 开源，作者明确警告不保证所有设备可用"
+        ],
+        "deep_dive": "Let Me Downgrade 绕过 Android 不允许降级安装应用的限制：装了新版后想退回旧版 APK 时，不必先卸载丢数据。应用内有状态开关随时允许或禁止降级，也可添加快捷设置磁贴；上一版 1.1.1 还增加了允许签名不一致的覆盖安装，同样有独立开关和磁贴。本次更新为 1.1.2，只修复冷启动时状态卡片可能短暂显示错误开关状态的问题。支持 Android 12–17，要求已用 Magisk 或 KernelSU root、LSPosed API 101 或 102（API 102 更新模块可免重启热重载，首次激活仍需重启），其他 Xposed 变体不行。项目以 AGPL-3.0 开源，作者明确警告不保证所有设备可用，最坏可能导致开机卡死（bootloop）。",
+        "counter_perspective": "这条对 Ezra 实用：HyperOS 上想退回某个应用旧版、又不想清数据时正好用得上。建议装好后平时保持开关关闭、需要降级时再打开，并提前确认能进恢复模式救砖，毕竟作者把 bootloop 风险写在了明面上。"
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/com.berdik.letmedowngrade",
+        "stars": 17,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "13-1.1.2",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "KernelSU",
+          "Magisk",
+          "Android 12+"
+        ],
+        "release_assets": [
+          {
+            "name": "Let-Me-Downgrade-1.1.2.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/com.berdik.letmedowngrade/releases/download/13-1.1.2/Let-Me-Downgrade-1.1.2.apk",
+            "size_bytes": 2008796,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261209-mod-04",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "SpotXero（12月2日更新，发布页未标版本号）",
+      "source_name": "SpotXero - Spotify enhancement module",
+      "source_url": "https://modules.lsposed.org/module/io.github.s1ddhants1.spotxero/",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": "https://raw.githubusercontent.com/s1ddhants1/spotxero/main/art/spotxero_logo_dark.svg",
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "Root"
+      ],
+      "reading_time_sec": 97,
+      "summary": {
+        "tldr": "Spotify 增强模块维护版：提升应用内设置注入与内容过滤在新版 Spotify",
+        "key_points": [
+          "SpotXero 是 Spotify 增强模块",
+          "12 月 2 日的 2.2.1 是维护版：提升设置注入和首页/浏览页内容过滤在…",
+          "支持 Android 8.0 至 16+，root 方案需 LSPosed",
+          "项目以 MIT 协议开源"
+        ],
+        "deep_dive": "SpotXero 是 Spotify 增强模块，功能包括网络与界面层去广告、解锁点播与随机播放、隐藏 Premium 页签和播客/有声书推荐、解除歌词查看限制并接入多个第三方歌词源、AI 歌词翻译、AMOLED 与 Monet 动态主题、双击封面快进快退等，设置入口直接注入 Spotify 自己的设置页。12 月 2 日的 2.2.1 是维护版：提升设置注入和首页/浏览页内容过滤在新版 Spotify 上的可靠性，简化播放 Hook，AI 翻译改为批量处理。支持 Android 8.0 至 16+，root 方案需 LSPosed v2.0.0+、Vector 或 LibXposed API 101/102，未 root 可用 LSPatch，但那样只能用邮箱验证码登录。项目以 MIT 协议开源。",
+        "counter_perspective": "Ezra 的小米已 root，安装门槛没问题；如果是 Spotify 免费用户，去广告加解锁点播很值。但这类绕过付费限制的模块违反 Spotify 条款，存在账号被警告或封禁的可能，介意账号安全就别碰，已是 Premium 的话收益也有限。"
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.s1ddhants1.spotxero",
+        "stars": 6,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "221-2.2.1",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "SpotXero-2.2.1.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.s1ddhants1.spotxero/releases/download/221-2.2.1/SpotXero-2.2.1.apk",
+            "size_bytes": 3420693,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261209-mod-05",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "FerryQR（12月2日更新，发布页未标版本号）",
+      "source_name": "FerryQR",
+      "source_url": "https://modules.lsposed.org/module/io.github.lcebot.ferryqr/",
+      "published_at": "2026-12-09T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "HyperOS"
+      ],
+      "reading_time_sec": 88,
+      "summary": {
+        "tldr": "扫码聚合模块：收藏可变磁贴、多指滑动与历史撤销，Hook",
+        "key_points": [
+          "FerryQR 是隐私优先的扫码聚合应用：不止读出二维码文本",
+          "它无网络权限，扫描、历史与收藏都只存本地，支持自动变焦、多码同框",
+          "12 月 2 日的 2.3.7 新增收藏磁贴布局（长按拖动排序）",
+          "要求 Android 11+、64 位 ARM，MIT 协议开源"
+        ],
+        "deep_dive": "FerryQR 是隐私优先的扫码聚合应用：不止读出二维码文本，而是把码「摆渡」给能处理它的应用——链接进对应 App，Wi-Fi、联系人、日程、通行密钥、eSIM 等交给系统功能；小程序码、微信红包码等需在微信内打开的码，配合 LSPosed 模块（作用域勾微信、美团、滴滴）可直接跳转打开，支付宝、米家、小米账号则无需模块。它无网络权限，扫描、历史与收藏都只存本地，支持自动变焦、多码同框、相册与截图识码、生码和快捷设置磁贴。12 月 2 日的 2.3.7 新增收藏磁贴布局（长按拖动排序）、多指同时滑动删除历史、删除可一键撤销、收藏命名等。要求 Android 11+、64 位 ARM，MIT 协议开源。",
+        "counter_perspective": "五条里最贴合 Ezra 日常的一条：一个扫码入口搞定微信小程序、美团、滴滴等各种码，还无网络权限、历史只存本地。唯一顾虑是模块要 Hook 微信，介意的话可以只当普通扫码 App 用，不启用模块也能覆盖大部分场景。"
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.lcebot.ferryqr",
+        "stars": 1,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "2307-2.3.7",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Android 11+"
+        ],
+        "release_assets": [
+          {
+            "name": "app-release.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.lcebot.ferryqr/releases/download/2307-2.3.7/app-release.apk",
+            "size_bytes": 30431596,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    }
+  ]
+}
