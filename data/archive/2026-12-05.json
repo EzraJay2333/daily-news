@@ -1,0 +1,646 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T08:00:00+08:00",
+  "bento_summary": {
+    "hero_item_id": "20261205-ai-01",
+    "github_rising_item_id": "20261205-gh-02",
+    "android_mod_new_count": 5,
+    "daily_tagline": "本周开放权重是主线——亚马逊、阿里接连放出大模型权重，DeepSeek 则首次给“最强模型不开放”划了红线"
+  },
+  "items": [
+    {
+      "id": "20261205-ai-01",
+      "channel": "ai",
+      "is_hero": true,
+      "title": "阿里发布 Qwen4-35B-A3B（12月4日）",
+      "source_name": "Alibaba opens Qwen4-35B-A3B with multimodal input and million-token context",
+      "source_url": "https://technode.com/2026/12/04/alibaba-opens-qwen4-35b-a3b-with-multimodal-input-and-million-token-context/",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型"
+      ],
+      "reading_time_sec": 31,
+      "summary": {
+        "tldr": "35B 总参、约 3B 激活的多模态 MoE，Apache 2.0 开放权重",
+        "key_points": [
+          "约 3B 激活的多模态 MoE",
+          "Apache 2.0 开放权重",
+          "量化后可在单卡/本地跑",
+          "是本周最适合本地部署的新模型"
+        ],
+        "deep_dive": "35B 总参、约 3B 激活的多模态 MoE，Apache 2.0 开放权重，1M 上下文，量化后可在单卡/本地跑，是本周最适合本地部署的新模型。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261205-ai-02",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "DeepSeek 公布系统性风险政策（12月3日）",
+      "source_name": "DeepSeek may restrict free downloads of advanced AI models over safety concerns",
+      "source_url": "https://www.moneycontrol.com/technology/deepseek-may-restrict-free-downloads-of-advanced-ai-models-over-safety-concerns-what-we-know-article-14095782.html/amp",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "开源模型",
+        "安全"
+      ],
+      "reading_time_sec": 36,
+      "summary": {
+        "tldr": "按 L1/L2/L3 三档决定是否开放权重，达到前沿水平且无足够安全边际的模型可能不公开…",
+        "key_points": [
+          "按 L1/L2/L3 三档决定是否开放权重",
+          "达到前沿水平且无足够安全边际的模型可能不公开下载",
+          "有害操纵和失控四类风险——开放权重路线开始有条件化"
+        ],
+        "deep_dive": "按 L1/L2/L3 三档决定是否开放权重，达到前沿水平且无足够安全边际的模型可能不公开下载，涉及网络攻击、生化、有害操纵和失控四类风险——开放权重路线开始有条件化。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261205-ai-03",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "亚马逊发布首个开放权重模型 Ergo（12月1日）",
+      "source_name": "Amazon releases Ergo open-weight AI model",
+      "source_url": "https://casrai.org/news/amazon-ergo-open-weight-ai-model-research-2026",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "Agent",
+        "开源模型"
+      ],
+      "reading_time_sec": 30,
+      "summary": {
+        "tldr": "1.1T 总参、55B 激活、1M 上下文，Bedrock 定价 $1/$3 每百万",
+        "key_points": [
+          "Bedrock 定价 $1/$3 每百万 token",
+          "主打编码与智能体任务",
+          "云厂商正式下场开放权重竞争"
+        ],
+        "deep_dive": "1.1T 总参、55B 激活、1M 上下文，Bedrock 定价 $1/$3 每百万 token，主打编码与智能体任务，云厂商正式下场开放权重竞争。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261205-ai-04",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Google 发布 Gemini 4 Live 与 MedGemma 2（12月2—3日）",
+      "source_name": "AI Model Releases — December 2026",
+      "source_url": "https://af.net/realtime/ai-model-releases-december-2026/",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI"
+      ],
+      "reading_time_sec": 21,
+      "summary": {
+        "tldr": "前者是低延迟实时音频/同传模型，后者是面向医疗的开放多模态模型",
+        "key_points": [
+          "前者是低延迟实时音频/同传模型",
+          "后者是面向医疗的开放多模态模型",
+          "显示大厂正把模型做细到场景"
+        ],
+        "deep_dive": "前者是低延迟实时音频/同传模型，后者是面向医疗的开放多模态模型，显示大厂正把模型做细到场景。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261205-ai-05",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "MiniMax 发布 M4（12月3日）",
+      "source_name": "AI Model Releases — December 2026",
+      "source_url": "https://af.net/realtime/ai-model-releases-december-2026/",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "安全"
+      ],
+      "reading_time_sec": 23,
+      "summary": {
+        "tldr": "2.74T 总参、66B 激活、1M 上下文，原生多模态且针对非英伟达硬件优化",
+        "key_points": [
+          "2.74T 总参",
+          "原生多模态且针对非英伟达硬件优化",
+          "权重待安全评估后开放"
+        ],
+        "deep_dive": "2.74T 总参、66B 激活、1M 上下文，原生多模态且针对非英伟达硬件优化，API 先行、权重待安全评估后开放。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261205-ai-06",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "OpenAI 与 SpaceX 达成协议，GPT-6 系列继续留在 Grok Build（原 Cursor）里",
+      "source_name": "10 AI stories from December 1 to 3, 2026",
+      "source_url": "https://www.pondero.ai/news/2026-12-03-daily-brief/",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "AI",
+        "安全"
+      ],
+      "reading_time_sec": 31,
+      "summary": {
+        "tldr": "同日 AWS AI Factories 让 Claude 和 OpenAI",
+        "key_points": [
+          "同日 AWS AI Factories 让 Claude 和 OpenAI",
+          "（12月2日）"
+        ],
+        "deep_dive": "同日 AWS AI Factories 让 Claude 和 OpenAI 模型可跑在客户自有数据中心，八家科技公司还联合支持加速迁移到后量子加密。（12月2日）",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261205-gh-01",
+      "channel": "github",
+      "is_hero": false,
+      "title": "magnitudedev/magnitude",
+      "source_name": "magnitudedev/magnitude",
+      "source_url": "https://github.com/magnitudedev/magnitude",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "开源模型"
+      ],
+      "reading_time_sec": 28,
+      "summary": {
+        "tldr": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上",
+        "key_points": [
+          "把模型分散到 GPU",
+          "内存和 SSD 上",
+          "让大模型能在普通 Mac/PC 上跑",
+          "本周 +9.6k star 居首"
+        ],
+        "deep_dive": "开源推理引擎，把模型分散到 GPU、内存和 SSD 上，让大模型能在普通 Mac/PC 上跑，本周 +9.6k star 居首。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "magnitudedev/magnitude",
+        "stars": 15672,
+        "stars_delta": null,
+        "language": "Rust",
+        "latest_version": "@magnitudedev/cli@0.3.25",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "magnitude-desktop-darwin-arm64.zip",
+            "download_url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.25/magnitude-desktop-darwin-arm64.zip",
+            "size_bytes": 197811766,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "magnitude-desktop-darwin-x64.zip",
+            "download_url": "https://github.com/magnitudedev/magnitude/releases/download/%40magnitudedev/cli%400.3.25/magnitude-desktop-darwin-x64.zip",
+            "size_bytes": 209526918,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261205-gh-02",
+      "channel": "github",
+      "is_hero": false,
+      "title": "stablyai/orca",
+      "source_name": "stablyai/orca",
+      "source_url": "https://github.com/stablyai/orca",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 27,
+      "summary": {
+        "tldr": "用自己的订阅（Claude Code、Grok、Codex 等）跑一支机器人舰队",
+        "key_points": [
+          "用自己的订阅（Claude Code",
+          "Codex 等）跑一支机器人舰队",
+          "本周 +7.0k star"
+        ],
+        "deep_dive": "用自己的订阅（Claude Code、Grok、Codex 等）跑一支机器人舰队，支持桌面、移动和远程，本周 +7.0k star。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "stablyai/orca",
+        "stars": 171348,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": "v1.4.304",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "Orca-1.4.304-arm64-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-arm64-mac.zip",
+            "size_bytes": 270987236,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "Orca-1.4.304-mac.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/Orca-1.4.304-mac.zip",
+            "size_bytes": 278598828,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "orca-sourcemaps-v1.4.304.zip",
+            "download_url": "https://github.com/stablyai/orca/releases/download/v1.4.304/orca-sourcemaps-v1.4.304.zip",
+            "size_bytes": 33066960,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261205-gh-03",
+      "channel": "github",
+      "is_hero": false,
+      "title": "BaaRai/ARTEX",
+      "source_name": "BaaRai/ARTEX",
+      "source_url": "https://github.com/BaaRai/ARTEX",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源"
+      ],
+      "reading_time_sec": 16,
+      "summary": {
+        "tldr": "AI 自主渗透测试系统，自托管、模型无关、结论带证据，本周 +4.3k star。",
+        "key_points": [
+          "AI 自主渗透测试系统",
+          "本周 +4.3k star"
+        ],
+        "deep_dive": "AI 自主渗透测试系统，自托管、模型无关、结论带证据，本周 +4.3k star。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "BaaRai/ARTEX",
+        "stars": 36032,
+        "stars_delta": null,
+        "language": "Go",
+        "latest_version": "v0.7.1",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "artex-0.7.1-darwin-amd64.zip",
+            "download_url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.1/artex-0.7.1-darwin-amd64.zip",
+            "size_bytes": 18342543,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "artex-0.7.1-darwin-arm64.zip",
+            "download_url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.1/artex-0.7.1-darwin-arm64.zip",
+            "size_bytes": 17323558,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "artex-0.7.1-linux-amd64.zip",
+            "download_url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.1/artex-0.7.1-linux-amd64.zip",
+            "size_bytes": 18061721,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "artex-0.7.1-linux-arm64.zip",
+            "download_url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.1/artex-0.7.1-linux-arm64.zip",
+            "size_bytes": 16649616,
+            "asset_type": "module_zip"
+          },
+          {
+            "name": "artex-0.7.1-windows-amd64.zip",
+            "download_url": "https://github.com/BaaRai/ARTEX/releases/download/v0.7.1/artex-0.7.1-windows-amd64.zip",
+            "size_bytes": 18286481,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261205-gh-04",
+      "channel": "github",
+      "is_hero": false,
+      "title": "wrong-nebula/forma",
+      "source_name": "wrong-nebula/forma",
+      "source_url": "https://github.com/wrong-nebula/forma",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "Agent",
+        "MCP"
+      ],
+      "reading_time_sec": 34,
+      "summary": {
+        "tldr": "1.2MB 纯 Rust 重写的无头 Blender",
+        "key_points": [
+          "1.2MB 纯 Rust 重写的无头 Blender",
+          "面向 AI 智能体的 3D 建模引擎",
+          "带 CLI 和 MCP 服务",
+          "本周 +4.3k star"
+        ],
+        "deep_dive": "1.2MB 纯 Rust 重写的无头 Blender，面向 AI 智能体的 3D 建模引擎，带 CLI 和 MCP 服务，本周 +4.3k star。",
+        "counter_perspective": null
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261205-gh-05",
+      "channel": "github",
+      "is_hero": false,
+      "title": "elementalsouls/Claude-BugHunter",
+      "source_name": "elementalsouls/Claude-BugHunter",
+      "source_url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "开源",
+        "安全"
+      ],
+      "reading_time_sec": 27,
+      "summary": {
+        "tldr": "给 Claude Code 的 85 个进攻性安全技能包，含 16 条斜杠命令和红队矩阵",
+        "key_points": [
+          "给 Claude Code 的 85 个进攻性安全技能包",
+          "含 16 条斜杠命令和红队矩阵",
+          "本周 +4.3k star"
+        ],
+        "deep_dive": "给 Claude Code 的 85 个进攻性安全技能包，含 16 条斜杠命令和红队矩阵，本周 +4.3k star。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "elementalsouls/Claude-BugHunter",
+        "stars": 37197,
+        "stars_delta": null,
+        "language": "Python",
+        "latest_version": "v2.1",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261205-mod-01",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "格窗 Panes 4.1.6",
+      "source_name": "格窗 Panes 4.1.6",
+      "source_url": "https://modules.lsposed.org/module/io.github.yishisanren.panes/",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "Root"
+      ],
+      "reading_time_sec": 47,
+      "summary": {
+        "tldr": "（12月4日）：把屏幕变成工作台，大窗加一列真实运行的小窗互换",
+        "key_points": [
+          "（12月4日）：把屏幕变成工作台，大窗加一列真实运行的小窗互换",
+          "修复工作台误弹解锁提示和 ColorOS 17 顶部按钮显示不全",
+          "需 Android 14+、Root+Zygisk+LSPosed，装完重启"
+        ],
+        "deep_dive": "（12月4日）：把屏幕变成工作台，大窗加一列真实运行的小窗互换；修复工作台误弹解锁提示和 ColorOS 17 顶部按钮显示不全。需 Android 14+、Root+Zygisk+LSPosed，装完重启。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.yishisanren.panes",
+        "stars": 28,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "338-4.2.0",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Android 14+"
+        ],
+        "release_assets": [
+          {
+            "name": "Panes-v4.2.0.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.yishisanren.panes/releases/download/338-4.2.0/Panes-v4.2.0.apk",
+            "size_bytes": 5629781,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261205-mod-02",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "WaEnhancer X v2.0.2",
+      "source_name": "WaEnhancer X v2.0.2",
+      "source_url": "https://modules.lsposed.org/module/com.waenhancer/",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 30,
+      "summary": {
+        "tldr": "（12月4日）：WhatsApp 增强模块，隐私控制、防撤回、界面定制",
+        "key_points": [
+          "WhatsApp 增强模块",
+          "新版支持 WA/WB 2.26.48.xx",
+          "新增已读回执状态点和设置备份导出"
+        ],
+        "deep_dive": "（12月4日）：WhatsApp 增强模块，隐私控制、防撤回、界面定制；新版支持 WA/WB 2.26.48.xx，新增已读回执状态点和设置备份导出。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/com.waenhancer",
+        "stars": 83,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "20100502-2.1.0-beta-2",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "WaEnhancerX-v2.1.0-beta-2_release.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/com.waenhancer/releases/download/20100502-2.1.0-beta-2/WaEnhancerX-v2.1.0-beta-2_release.apk",
+            "size_bytes": 10328402,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261205-mod-03",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Re: TeleVIP",
+      "source_name": "Re: TeleVIP",
+      "source_url": "https://modules.lsposed.org/module/io.github.re_televip.televip/",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "Root"
+      ],
+      "reading_time_sec": 44,
+      "summary": {
+        "tldr": "（12月4日，发布页未标版本号）：Telegram 增强模块",
+        "key_points": [
+          "发布页未标版本号）",
+          "Telegram 增强模块",
+          "修复 Telegram 13.4.1—13.4.4 启动闪退",
+          "需 Vector 2.2+"
+        ],
+        "deep_dive": "（12月4日，发布页未标版本号）：Telegram 增强模块，修复 Telegram 13.4.1—13.4.4 启动闪退、翻译失败和已删除消息保留问题；需 Vector 2.2+，或用 LSPatch 免 Root 修补。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.re_televip.televip",
+        "stars": 57,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "399-1.9",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "No-Root"
+        ],
+        "release_assets": [
+          {
+            "name": "TeleVip-1.9-release.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.re_televip.televip/releases/download/399-1.9/TeleVip-1.9-release.apk",
+            "size_bytes": 1080182,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261205-mod-04",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "YouTube Hide Ads 1.4.3",
+      "source_name": "YouTube Hide Ads 1.4.3",
+      "source_url": "https://modules.lsposed.org/module/io.github.mrxsin.youtubehideads/",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 39,
+      "summary": {
+        "tldr": "（12月2日）：隐藏 YouTube 广告并恢复后台播放/下载",
+        "key_points": [
+          "隐藏 YouTube 广告并恢复后台播放/下载",
+          "修复 LSPosed 下下载失效",
+          "外部下载新增 1DM 系列",
+          "已在 Android 17 + Vector 上验证"
+        ],
+        "deep_dive": "（12月2日）：隐藏 YouTube 广告并恢复后台播放/下载；修复 LSPosed 下下载失效，外部下载新增 1DM 系列，已在 Android 17 + Vector 上验证。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.mrxsin.youtubehideads",
+        "stars": 10,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "169-1.4.4",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Android 17+"
+        ],
+        "release_assets": [
+          {
+            "name": "YouTubeHideAds-v1.4.4.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.mrxsin.youtubehideads/releases/download/169-1.4.4/YouTubeHideAds-v1.4.4.apk",
+            "size_bytes": 4690415,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261205-mod-05",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "FerryQR",
+      "source_name": "FerryQR",
+      "source_url": "https://modules.lsposed.org/module/io.github.lcebot.ferryqr/",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed"
+      ],
+      "reading_time_sec": 32,
+      "summary": {
+        "tldr": "（12月2日，发布页未标版本号）：二维码中转工具，扫码结果可分发到微信、美团、滴滴等应用",
+        "key_points": [
+          "发布页未标版本号）",
+          "扫码结果可分发到微信",
+          "新版收藏可平铺成磁贴",
+          "支持多指滑动和历史撤销"
+        ],
+        "deep_dive": "（12月2日，发布页未标版本号）：二维码中转工具，扫码结果可分发到微信、美团、滴滴等应用；新版收藏可平铺成磁贴、支持多指滑动和历史撤销，模块会 hook 微信扫码结果。",
+        "counter_perspective": null
+      },
+      "github_meta": {
+        "repo_full_name": "Xposed-Modules-Repo/io.github.lcebot.ferryqr",
+        "stars": 1,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "2307-2.3.7",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed"
+        ],
+        "release_assets": [
+          {
+            "name": "app-release.apk",
+            "download_url": "https://github.com/Xposed-Modules-Repo/io.github.lcebot.ferryqr/releases/download/2307-2.3.7/app-release.apk",
+            "size_bytes": 30431596,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    }
+  ]
+}
