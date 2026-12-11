@@ -1,0 +1,824 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T08:00:00+08:00",
+  "bento_summary": {
+    "hero_item_id": "20261211-ai-01",
+    "github_rising_item_id": "20261211-gh-01",
+    "android_mod_new_count": 6,
+    "daily_tagline": "扩散解码开源模型、Agent 记忆涨星、HyperCool 免重启与 orjson 五洞无补丁"
+  },
+  "items": [
+    {
+      "id": "20261211-ai-01",
+      "channel": "ai",
+      "is_hero": true,
+      "title": "Zyphra ZAYA1.5-8B-Diffusion：自投机扩散解码开源，单次前向起草加验证",
+      "source_name": "Zyphra",
+      "source_url": "https://www.zyphra.com/our-work/zaya1.5-8b-diffusion",
+      "published_at": "2026-12-10T00:00:00Z",
+      "cover_image_url": "https://cdn.sanity.io/images/6pyafx7r/production/3957e7ba608bd3df4639a80f259bcd5c8a1a8cbc-2400x1256.png?w=1600&q=88&auto=format",
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "开源模型",
+        "MoE",
+        "扩散解码",
+        "vLLM"
+      ],
+      "reading_time_sec": 77,
+      "summary": {
+        "tldr": "8.8B MoE 开源模型用同一权重扩散起草再自回归验证，官方称解码最高快 2.1 倍。",
+        "key_points": [
+          "总参 8.8B、激活 1.3B，Apache 2.0，vLLM day-0 支持",
+          "每 pass 平均提交 3.2 个 token，输出分布不变",
+          "SWE-bench Verified 61.1%，16 项评测平均 49.5%",
+          "单卡 B200 单请求约 1200 tok/s，128 并发超 2.5 万"
+        ],
+        "deep_dive": "Zyphra 把投机解码的草稿模型并回主模型：同一套权重先用掩码扩散并行起草 token 块，再自回归验证，单次前向完成两步，省掉独立草稿模型的显存与调度开销。模型沿用 ZAYA1-8B 架构与预训练底座，新增扩散解码训练、agentic 中训练与长时 SWE/终端强化学习，训练数据为开源加自制合成。对 Ezra 这类关注端侧与自托管的人，价值在于思路可迁移：小激活 MoE 加自投机，理论上能把本地推理的串行瓶颈压下去，且 Apache 2.0 可直接拿权重实验。",
+        "counter_perspective": "性能与吞吐全是 Zyphra 自测，技术报告尚未发布；vLLM 走厂商镜像、上游 PR 合并中，部署需 pin 版本。加速随并发升高衰减到约 1.4 倍，通用聊天收益待独立验证。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261211-ai-02",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Google Gemini Transcribe 1 与 Live 1：93 语言、8 小时音频、降价三成",
+      "source_name": "The Decoder",
+      "source_url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "published_at": "2026-12-10T00:00:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "语音识别",
+        "Gemini",
+        "API"
+      ],
+      "reading_time_sec": 69,
+      "summary": {
+        "tldr": "批处理版支持 93 语言与 8 小时音频，流式版面向实时语音 agent，两者都降价。",
+        "key_points": [
+          "批处理 93 语言、单请求最长 8 小时、词级时间戳",
+          "流式版 88 语言，适配 8kHz 电话音频",
+          "每请求最多 1000 个自定义词表",
+          "AA 测 WER 2.18%，价格约降 36% 与 29%"
+        ],
+        "deep_dive": "Google 把转写拆成批处理与流式两条线：Transcribe 1 主打长音频与说话人分离，15 分钟内录音最多区分 8 人；Live 1 主打低延迟，说话结束到出稿约 0.33 秒。两者都支持自定义词表，对专有名词多的会议与播客场景很实用。已上线 Gemini API、AI Studio、Gemini 应用与 YouTube 自动字幕。按 token 计费、第三方折算约每千分钟 3.2 与 6.4 美元，Ezra 若做语音转文字流水线，这是目前可直接调用的强基线之一。",
+        "counter_perspective": "WER 与排名是 Google 引用的外部榜单，非流式总榜仅第 9，竞品仍有更快者；每分钟价格是按 token 折算的估算，账单随稿长浮动；说话人分离只限 15 分钟内录音。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261211-ai-03",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Nanbeige4.3-3B：3B 循环 Transformer，512K 上下文，Apache 2.0",
+      "source_name": "Nanbeige（Hugging Face）",
+      "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
+      "published_at": "2026-12-09T00:00:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "开源模型",
+        "端侧部署",
+        "GGUF",
+        "长上下文"
+      ],
+      "reading_time_sec": 76,
+      "summary": {
+        "tldr": "3B 循环 Transformer 给出 512K 上下文，并提供 GGUF 量化版。",
+        "key_points": [
+          "总参约 4.17B，Looped Transformer，512K 上下文",
+          "SFT 与 RL 间插入在策略蒸馏，师从 33B 教师",
+          "自报 GPQA 89.40、SWE-bench Pro 67.85",
+          "FP8/INT4/GGUF 齐全，支持 llama.cpp"
+        ],
+        "deep_dive": "Nanbeige 用循环层共享参数，在 3B 量级塞进 512K 上下文，并用 33B 教师的多轮纠错轨迹做在策略蒸馏，补小模型推理链易断的问题。Artificial Analysis 智能指数 15 分，为 20B 以下开源权重最高。官方同步放出 GGUF 与多种量化，llama.cpp、Ollama、vLLM、SGLang 都能跑，还能关 thinking 走低延迟。对 Ezra 的手机与平板端侧实验，这是少有的小体积、长上下文、可商用许可组合，值得下载 INT4 版实测内存占用与速度。",
+        "counter_perspective": "除 AA 指数外基准多为模型卡自报、无第三方同套复现；AA 指出其每任务输出 token 偏高，长思考的实际延迟与成本需实测；纯文本无多模态，循环架构需较新版 llama.cpp。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261211-ai-04",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Tether QVAC TranscribePsy2：端侧开源语音识别，0.6B 与 250M 双规格",
+      "source_name": "Tether AI Research",
+      "source_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "published_at": "2026-12-10T09:18:08Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "端侧部署",
+        "语音识别",
+        "GGUF",
+        "开源权重"
+      ],
+      "reading_time_sec": 69,
+      "summary": {
+        "tldr": "0.6B 版覆盖 25 种欧洲语言，GGUF Q4 约 411MiB 可本地转写。",
+        "key_points": [
+          "0.6B 覆盖 25 语言，250M 版覆盖 8 语言",
+          "官方称英文错误比基座 Parakeet 少 19%",
+          "GGUF Q4 约 411MiB 与 180MiB，Apache 2.0",
+          "GPU 走 NeMo/TensorRT，250M 达 1.7 万倍实时"
+        ],
+        "deep_dive": "Tether 在 NVIDIA Parakeet-TDT 基座上继续训练，把语音识别压到能塞进手机的体积：GGUF 量化后经 qvac-fabric-speech.cpp 在本地跑，音频不出设备，隐私与离线都占优。250M 版 Q4 仅约 180MiB，适合做常驻听写或会议记录的端侧前置。对 Ezra 而言，价值主要是验证 GGUF 语音管线在移动端的延迟与功耗，架构与部署方式可迁移到中文模型；但它本身不支持中文，不能直接当日常听写主力。",
+        "counter_perspective": "榜单位置是基于 12 月 2 日数据的投影、正式提交未完成，数字为厂商自测；仅欧洲语言、不支持中文且为批处理非流式；许可另有研究教育表述，商用前需核对原文。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261211-ai-05",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Grafana O11y-1 Flash 与 Gavel-1：可观测性专用开源模型与 Agent 判官",
+      "source_name": "Grafana Labs",
+      "source_url": "https://grafana.com/blog/introducing-grafana-o11y-1-flash/",
+      "published_at": "2026-12-10T00:00:00Z",
+      "cover_image_url": "https://grafana.com/mw/_next/image/?url=https%3A%2F%2Fa-us.storyblok.com%2Ff%2F1022730%2F1920x1080%2F2c2c8cbd8d%2Fo11y-1-flash-3.png%2Fm%2Ffilters%3Aformat(webp)%3Aquality(90)%2F&w=3840&q=75",
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "Agent",
+        "MCP",
+        "开源模型",
+        "可观测性"
+      ],
+      "reading_time_sec": 71,
+      "summary": {
+        "tldr": "Qwen3.8-27B 微调的运维模型，配合开源 MCP 在自有设施查故障。",
+        "key_points": [
+          "27B 视觉语言模型 LoRA 微调，Apache 2.0",
+          "自家 o11y-bench 52/64，基座最好 41/64",
+          "FP8 检查点约 30.9GB，需工作站级 GPU",
+          "同日发布 Gavel-1 判官模型，开源 5B 与 2B 版"
+        ],
+        "deep_dive": "Grafana 把通用模型收窄成可观测性专用：用 11976 条合成 agent 会话微调，配合开源 Grafana MCP server 建仪表盘、写查询、查故障，遥测数据不出域。Gavel-1 则专判 agent 是否真正完成指令，是 agent 工程里越来越重要的判官层。两个模型都 Apache 2.0，说明垂直微调加 MCP 工具的组合正在成为企业自托管 agent 的标准打法；Ezra 若给自己的服务接监控，这套分工比直接套通用大模型更可控。",
+        "counter_perspective": "o11y-bench 是 Grafana 自家基准，基座与微调版托管方不同、变量未完全隔离；FP8 版未跑完整基准；官方定位自托管研发、Assistant 本身不用它，输出查询仍需人工校验。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261211-ai-06",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "TouchWAM：破晓智能与哈工大深圳全栈开源触觉灵巧操作模型",
+      "source_name": "量子位（新浪转载）",
+      "source_url": "https://k.sina.com.cn/article_5952915705_162d248f906703uskf.html",
+      "published_at": "2026-12-10T00:00:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "具身智能",
+        "开源",
+        "机器人"
+      ],
+      "reading_time_sec": 57,
+      "summary": {
+        "tldr": "基于 8048 小时跨本体数据预训练，权重、Infra 与触觉编码器一并开源。",
+        "key_points": [
+          "四项仿真基准自报第一，最高 93.0%",
+          "双臂 22 自由度平台十项真机任务平均 60.1%",
+          "开源权重、训练推理 Infra 与统一表征规范",
+          "触觉反射模块偏差超阈值即修正并触发重规划"
+        ],
+        "deep_dive": "TouchWAM 的看点不在单项分数，而在把触觉做成闭环：持续比对预测触觉与实测读数，偏差超阈值就直接修正剩余手指动作并触发主模型重规划，相当于给灵巧手加了一层反射弧。团队同时开源权重、训练推理 Infra、统一表征规范与触觉编码器，论文与代码均已公开。对关注具身智能的 Ezra，这是国内团队少有的全栈开放样本，可直接看其数据组织与表征规范如何处理跨本体差异。",
+        "counter_perspective": "全部成绩为发布方自报、无第三方复现；公开数据首批仅 10 个子集约 1106 小时，其余需联系获取，全栈开源的可复现程度打折；实测触觉数据占比有限。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261211-gh-01",
+      "channel": "github",
+      "is_hero": false,
+      "title": "hindsightai/hindsight — 会学习的 Agent 记忆服务器，单日涨星逾千",
+      "source_name": "GitHub Trending",
+      "source_url": "https://github.com/hindsightai/hindsight",
+      "published_at": "2026-12-11T00:00:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "Agent",
+        "记忆",
+        "Python"
+      ],
+      "reading_time_sec": 66,
+      "summary": {
+        "tldr": "MIT 许可的 Agent 记忆服务器，主打从每次交互学习，解决跨会话失忆。",
+        "key_points": [
+          "stars 约 69638，12 月 11 日榜单日增 1461",
+          "12 月 10 日单日曾增 2236，为当日最高",
+          "Python 实现，原 Vectorize 团队出品",
+          "属近期 context engineering 热门簇代表"
+        ],
+        "deep_dive": "Agent 记忆正在从向量库检索升级为会学习的记忆层：hindsight 强调从每次交互中沉淀经验，而不是只把历史对话塞回上下文。它连续两日登上 Trending 前列，说明开发者对跨会话失忆的痛点共识很强。Ezra 若在给自己的 agent 做长期记忆，这类现成记忆服务器比手写摘要加检索更值得先评估，尤其是它如何处理记忆更新与冲突；接入前先看它的数据模型与遗忘策略，再决定是否替换现有方案。",
+        "counter_perspective": "记忆层意味着对话与工具数据要落库，隐私与保留策略需自查；近 7 万 stars 有相当部分是近日爆发增量，成熟度不能只看 star，205 个 open issue 提示仍在快速迭代。"
+      },
+      "github_meta": {
+        "repo_full_name": "hindsightai/hindsight",
+        "stars": 69638,
+        "stars_delta": 1461,
+        "language": "Python",
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261211-gh-02",
+      "channel": "github",
+      "is_hero": false,
+      "title": "morluto/rea — 让 Agent 逆向任意应用，从行为追到原生二进制",
+      "source_name": "GitHub Trending",
+      "source_url": "https://github.com/morluto/rea",
+      "published_at": "2026-12-11T00:00:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "逆向",
+        "Agent",
+        "MCP",
+        "TypeScript"
+      ],
+      "reading_time_sec": 70,
+      "summary": {
+        "tldr": "指向任意 App 即可让 Agent 学习其工作原理，逆向与 Agent 的交叉工具。",
+        "key_points": [
+          "stars 约 495719，月增约 43062",
+          "TypeScript、MIT，topics 含 mcp 与 android",
+          "覆盖应用行为到原生二进制的逆向链路",
+          "forks 约 119288，open issues 1311"
+        ],
+        "deep_dive": "rea 把逆向工程包装成 Agent 可调用的能力：指向一个应用，Agent 自行探索行为、追踪调用并深入原生层，topics 覆盖 MCP、Claude Code、Android 与安全。对 Ezra 这类常做 LSPosed 与抓包分析的人，它代表逆向工具的新形态——人定目标与边界，Agent 跑探索与归纳。体量近 50 万 stars 说明需求真实，但功能宣称必须实测，尤其在 Android 应用上的实际覆盖深度，README 与真实效果往往有差距。",
+        "counter_perspective": "逆向他人应用涉及目标软件条款与法律边界，只能用于自有或授权目标；1311 个 open issue 与巨大体量意味着维护压力与噪音都大，宣称需实测而非看 README。"
+      },
+      "github_meta": {
+        "repo_full_name": "morluto/rea",
+        "stars": 495719,
+        "stars_delta": null,
+        "language": "TypeScript",
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261211-gh-03",
+      "channel": "github",
+      "is_hero": false,
+      "title": "langbot-app/LangBot v4.12.1 — 一个平台接微信、QQ、飞书等全渠道的 Agent 平台",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/langbot-app/LangBot",
+      "published_at": "2026-12-08T12:36:15Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "Agent",
+        "聊天机器人",
+        "Python",
+        "MCP"
+      ],
+      "reading_time_sec": 68,
+      "summary": {
+        "tldr": "开源 AI 聊天机器人平台，本版加工作区助手读附件与侧边栏全局搜索。",
+        "key_points": [
+          "stars 约 21718，日增约 845",
+          "接 Discord、Telegram、企业微信、公众号、QQ 等",
+          "编排 Workflow、知识库与插件，集成 Dify 与 n8n",
+          "MCP 经域名或局域网访问不再报 421"
+        ],
+        "deep_dive": "LangBot 是国内少有的全渠道 Agent 平台：一个后台同时接企业微信、公众号、飞书、钉钉、QQ 与海外平台，模型侧集成 DeepSeek、Dify、n8n、Coze 与 Ollama。v4.12.1 新增工作区助手读取附件文件与图片、侧边栏快捷搜索、监控记录插件的 Webhook 与命令回复。对 Ezra 而言，它与现有微信桥是两种路线：桥是轻量单通道，LangBot 是重型多通道中台；若以后要把 agent 扩到多个 IM，值得先在测试机跑一遍评估运维成本。",
+        "counter_perspective": "本版含数据库迁移 0067，官方要求升级前备份 data 目录，降级只能靠备份恢复；接微信、QQ 需自担平台合规与封号风险，公众号回复涉及 IP 白名单。"
+      },
+      "github_meta": {
+        "repo_full_name": "langbot-app/LangBot",
+        "stars": 21718,
+        "stars_delta": 845,
+        "language": "Python",
+        "latest_version": "v4.12.1",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "langbot-v4.12.1-all.zip",
+            "download_url": "https://github.com/langbot-app/LangBot/releases/download/v4.12.1/langbot-v4.12.1-all.zip",
+            "size_bytes": 92455516,
+            "asset_type": "other"
+          },
+          {
+            "name": "langbot-4.12.1-fnos.fpk",
+            "download_url": "https://github.com/langbot-app/LangBot/releases/download/v4.12.1/langbot-4.12.1-fnos.fpk",
+            "size_bytes": 54732302,
+            "asset_type": "other"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261211-gh-04",
+      "channel": "github",
+      "is_hero": false,
+      "title": "mksglu/context-mode — 把工具输出挡在 coding agent 上下文之外",
+      "source_name": "GitHub Trending",
+      "source_url": "https://github.com/mksglu/context-mode",
+      "published_at": "2026-12-10T00:00:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "Coding Agent",
+        "上下文",
+        "插件"
+      ],
+      "reading_time_sec": 65,
+      "summary": {
+        "tldr": "免费本地插件用沙箱加全文检索过滤工具输出，宣称上下文少 99% 字节。",
+        "key_points": [
+          "stars 约 35842，日增约 438",
+          "兼容 Claude Code、Codex 等 10 个 Agent",
+          "沙箱加 SQLite FTS5 检索，零遥测",
+          "open issues 仅 13，JavaScript 实现"
+        ],
+        "deep_dive": "coding agent 的 token 大头常烧在工具输出上：日志、搜索结果、文件内容一股脑进上下文。context-mode 在本地加一层沙箱与 SQLite 全文检索，只把相关片段喂给模型，宣称字节量降 99%。它兼容十个主流 coding agent 且零遥测，接入成本低。对 Ezra 这种高频用 agent 写代码的人，这是能直接省钱省上下文的插件，值得装上对比一轮真实任务的 token 消耗与答题质量，再决定是否常驻。",
+        "counter_perspective": "99% 是项目自报数字，实际收益取决于工具输出占比；以 hook 介入各 Agent，宿主升级后兼容性是长期风险；输出被摘要替代后偶发漏看关键报错需留意。"
+      },
+      "github_meta": {
+        "repo_full_name": "mksglu/context-mode",
+        "stars": 35842,
+        "stars_delta": 438,
+        "language": "JavaScript",
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261211-gh-05",
+      "channel": "github",
+      "is_hero": false,
+      "title": "zed-industries/gpui — Zed 团队的 GPU 加速 Rust UI 框架登上 Trending",
+      "source_name": "GitHub Trending",
+      "source_url": "https://github.com/zed-industries/gpui",
+      "published_at": "2026-12-10T00:00:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "Rust",
+        "UI 框架",
+        "GPU"
+      ],
+      "reading_time_sec": 66,
+      "summary": {
+        "tldr": "混合两种模式的 Rust UI 框架，单日涨星 918。",
+        "key_points": [
+          "stars 约 4507，日增约 918",
+          "Zed 编辑器团队开源，Rust 实现",
+          "topics 含跨平台、桌面、移动与 Web",
+          "open issues 266"
+        ],
+        "deep_dive": "gpui 是 Zed 编辑器背后的 GPU 加速 UI 框架，混合 immediate 与 retained 两种模式，目标是让 Rust 应用拿到原生级流畅度。它登上 Trending 是 Rust 吃掉系统层与 UI 层这一趋势的信号：编辑器、终端、推理引擎都在用 Rust 重写。对 Ezra 而言短期用不上，但若以后做桌面工具或给 agent 配本地 GUI，gpui 与 egui、iced、Tauri 的取舍值得提前了解，尤其是它的文本渲染与 GPU 管线设计。",
+        "counter_perspective": "生态与文档体量远小于 egui、iced、Tauri；266 个 open issue 对 4.5k stars 不算低；API 稳定性未核实，生产采用前需确认是否仍随 Zed 内部需求变动。"
+      },
+      "github_meta": {
+        "repo_full_name": "zed-industries/gpui",
+        "stars": 4507,
+        "stars_delta": 918,
+        "language": "Rust",
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261211-mod-01",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "HyperCool v2.6.0 — 发热与续航模块新增免重启实时应用",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/yudharn/HyperCool/releases/tag/v2.6.0",
+      "published_at": "2026-12-10T23:28:26Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "KernelSU",
+        "Magisk",
+        "温控",
+        "续航"
+      ],
+      "reading_time_sec": 61,
+      "summary": {
+        "tldr": "高通与联发科温控续航模块，CPU/GPU 上限等开关现在可实时生效免重启。",
+        "key_points": [
+          "新增底栏 Apply now，多数开关实时生效",
+          "关闭上限时先恢复原厂限制",
+          "清除 MIUI/HyperOS 日志与厂商调试开关",
+          "修复自适应刷新率误降 30Hz 致黑屏"
+        ],
+        "deep_dive": "HyperCool 是面向高通与联发科的发热续航模块，WebUI 开关式配置。v2.6.0 最大的改进是免重启：CPU/GPU 上限、刷新率、Heat guard、旁路充电、熄屏保活、应用分桶与 Doze 都能点 Apply now 立刻生效，关上限还会先恢复原厂值，避免残留限制。对 Ezra 的小米手机与平板，逐项开、实时观察温度与充电行为，比刷完重启盲测高效得多；Magisk 用户需配 MMRL 或 KsuWebUI 才能开 WebUI。",
+        "counter_perspective": "以续航而非性能为目标，上限类开关会压峰值性能与游戏帧率；仅开机生效的设置仍需重启，刷前备份原配置，逐项开启观察温控与充电，避免一次全开难排查。"
+      },
+      "github_meta": {
+        "repo_full_name": "yudharn/HyperCool",
+        "stars": 65,
+        "stars_delta": null,
+        "language": "Shell",
+        "latest_version": "v2.6.0",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "KernelSU",
+          "KernelSU Next",
+          "APatch",
+          "Magisk",
+          "Android 11+"
+        ],
+        "release_assets": [
+          {
+            "name": "HyperCool_v2.6.0.zip",
+            "download_url": "https://github.com/yudharn/HyperCool/releases/download/v2.6.0/HyperCool_v2.6.0.zip",
+            "size_bytes": 919483,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261211-mod-02",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "PixelInjector v2.1.0 — 手势条染色与勿扰图标旧路径修复",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/hxreborn/PixelInjector/releases/tag/v2.1.0",
+      "published_at": "2026-12-10T21:54:15Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "Pixel",
+        "SystemUI"
+      ],
+      "reading_time_sec": 77,
+      "summary": {
+        "tldr": "Pixel SystemUI 合集新增 Material You 手势条染色。",
+        "key_points": [
+          "新增 PillTint 手势条染色",
+          "HideDndIcon 增加 legacy 状态栏路径",
+          "修复热重载误报成功的问题",
+          "需 libxposed API 102 与 Android 14+"
+        ],
+        "deep_dive": "PixelInjector 把二十个 SystemUI 小 tweak 收进一个模块，避免模块列表爆炸。v2.1.0 新增 PillTint 给手势小白条做 Material You 染色，HideDndIcon 补了旧状态栏路径，并修复热重载时 class loader 缺失仍误报成功。它明确面向 Pixel 与 Android 14 以上、部分 tweak 要 Android 17，且需要支持 libxposed API 102 的新版框架。Ezra 主力是 HyperOS，用不上本体，但它代表新 API 模块的写法与热重载处理，值得当样本看。",
+        "counter_perspective": "面向 Pixel 的 SystemUI 结构，HyperOS 等 OEM ROM 多数 tweak 不适用；需要 API 102 新版 LSPosed 或 Vector，旧框架可能不识别；双击息屏还需给启动器 root。"
+      },
+      "github_meta": {
+        "repo_full_name": "hxreborn/PixelInjector",
+        "stars": 54,
+        "stars_delta": null,
+        "language": "Kotlin",
+        "latest_version": "v2.1.0",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "libxposed API 102",
+          "Android 14+",
+          "Pixel"
+        ],
+        "release_assets": [
+          {
+            "name": "pixelinjector-v2.1.0-arm64-v8a.apk",
+            "download_url": "https://github.com/hxreborn/PixelInjector/releases/download/v2.1.0/pixelinjector-v2.1.0-arm64-v8a.apk",
+            "size_bytes": 6599888,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261211-mod-03",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "DuckUSB xposed-v2.2.1 — 让应用读到 USB 调试与开发者选项已关闭",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/Bouteillepleine/DuckUSB/releases/tag/xposed-v2.2.1",
+      "published_at": "2026-12-10T19:29:16Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "Zygisk",
+        "调试伪装"
+      ],
+      "reading_time_sec": 63,
+      "summary": {
+        "tldr": "LSPosed 与 Zygisk 双形态模块，对应用伪装调试与开发者选项为关闭状态。",
+        "key_points": [
+          "修复缺失设置项伪装后误返 0",
+          "其他应用的开发者通知不再被隐藏",
+          "关闭伪装后恢复真实值",
+          "另有 Zygisk zip 形态供 KernelSU 与 Magisk"
+        ],
+        "deep_dive": "很多应用一检测到 USB 调试或开发者选项开启就限制功能，DuckUSB 在设置读取层做伪装，让应用读到关闭状态，真实调试不受影响。本版修了几个边界：缺失设置项不再误返 0、别人的开发者通知不再被误藏、关伪装后恢复真值。它同时提供 LSPosed 与 Zygisk 两种形态，作者在一加 15、Android 16 加 KernelSU 上测试。对 Ezra 这类常开调试的玩机用户，这是解决应用无理检测的对症工具，启用需勾 system 作用域并重启。",
+        "counter_perspective": "只伪装设置读取层，不等于全面隐藏调试与 root 痕迹，强检测应用仍可从其他信号识别；个别 ROM 设置项命名不同可能不生效，启用前先备份并逐个应用验证。"
+      },
+      "github_meta": {
+        "repo_full_name": "Bouteillepleine/DuckUSB",
+        "stars": 99,
+        "stars_delta": null,
+        "language": "Kotlin",
+        "latest_version": "xposed-v2.2.1",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "system 作用域",
+          "root"
+        ],
+        "release_assets": [
+          {
+            "name": "DuckUSB-2.2.1.apk",
+            "download_url": "https://github.com/Bouteillepleine/DuckUSB/releases/download/xposed-v2.2.1/DuckUSB-2.2.1.apk",
+            "size_bytes": 4784441,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261211-mod-04",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "HyperRefine 1.17.1 — HyperOS 4 控制中心大磁贴按压高光",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/Ianzb/HyperRefine/releases/tag/1.17.1",
+      "published_at": "2026-12-09T10:25:22Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "HyperOS 4",
+        "Miuix"
+      ],
+      "reading_time_sec": 66,
+      "summary": {
+        "tldr": "基于 Miuix 的 HyperOS 模块含百种 Hook，本版加控制中心大磁贴按压高光。",
+        "key_points": [
+          "柔光玻璃改走 HyperLight SFG API 同步材质",
+          "修复控制中心玻璃二级页面遮罩",
+          "适配设备互联浮窗与投屏帧率",
+          "需 HyperOS 4 与 libxposed API 102"
+        ],
+        "deep_dive": "HyperRefine 是 HyperOS 4 的综合美化与功能模块，基于 Miuix、含上百种 Hook。1.17.1 新增控制中心大磁贴按压高光，柔光玻璃改走 HyperLight SFG API，让详情卡片、播放器、侧边音量的材质保持一致，还修了搜狗输入法小米版键盘背景模糊与超级小爱双击光效。Ezra 的设备若升到 HyperOS 4，这类模块能把系统细节打磨到官方没做的程度；但它强依赖小米组件具体版本，升级系统前务必先看模块适配说明。",
+        "counter_perspective": "默认仅支持 HyperOS 4（Android 17），强依赖超级小爱、设备互联等组件版本，系统或组件升级后易失效；功能面大，建议逐项开启排查冲突，不要一次全开。"
+      },
+      "github_meta": {
+        "repo_full_name": "Ianzb/HyperRefine",
+        "stars": 41,
+        "stars_delta": null,
+        "language": "Kotlin",
+        "latest_version": "1.17.1",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "libxposed API 102",
+          "HyperOS 4",
+          "Android 17+",
+          "root"
+        ],
+        "release_assets": [
+          {
+            "name": "HyperRefine_1.17.1.apk",
+            "download_url": "https://github.com/Ianzb/HyperRefine/releases/download/1.17.1/HyperRefine_1.17.1.apk",
+            "size_bytes": 3676978,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261211-mod-05",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "HyperMusicCover-Enhanced v1.1.8 — HyperOS 4 锁屏音乐补齐平板形态",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/Lewewe/HyperMusicCover-Enhanced/releases/tag/v1.1.8",
+      "published_at": "2026-12-09T00:59:51Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "HyperOS 4",
+        "锁屏",
+        "平板"
+      ],
+      "reading_time_sec": 57,
+      "summary": {
+        "tldr": "锁屏媒体增强本版重点做平板：胶囊等宽、横屏歌词与封面分列两侧。",
+        "key_points": [
+          "平板锁屏胶囊与媒体卡片等宽",
+          "横屏歌词与封面分列，展开可贴灵动岛左侧",
+          "完成包名迁移，1.1.8 起仅用新包名",
+          "作者在小米 17 Pro 等三台设备测试"
+        ],
+        "deep_dive": "HyperMusicCover-Enhanced 是 HyperOS 4 专属的锁屏媒体增强，v1.1.8 把平板形态补齐：胶囊与媒体卡片等宽、横屏时歌词与封面左右分列、展开胶囊能贴在灵动岛左侧。Ezra 有小米平板，这类针对大屏横屏的锁屏适配正是官方容易忽略的细节。同时本版完成包名迁移，新包名自 1.1.8 起唯一生效，老用户升级路径有讲究，先看避坑再动手，避免装出两个模块互相打架。",
+        "counter_perspective": "旧包名用户不能直升 1.1.8，必须先升 1.1.7 并在首页点迁移按钮；作者仅在三台 HyperOS 4 设备测试，其他机型可能有未见问题，升级前备份模块配置。"
+      },
+      "github_meta": {
+        "repo_full_name": "Lewewe/HyperMusicCover-Enhanced",
+        "stars": 53,
+        "stars_delta": null,
+        "language": "Java",
+        "latest_version": "v1.1.8",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "modern Xposed API",
+          "HyperOS 4",
+          "Android 15+",
+          "root"
+        ],
+        "release_assets": [
+          {
+            "name": "HMCEnhanced-v1.1.8.apk",
+            "download_url": "https://github.com/Lewewe/HyperMusicCover-Enhanced/releases/download/v1.1.8/HMCEnhanced-v1.1.8.apk",
+            "size_bytes": 3208739,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261211-mod-06",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Reqable 3.3.19 — 抓包优先 IPv4，修复 HTTP/2 响应卡在 64k",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/reqable/reqable-app/releases/tag/3.3.19",
+      "published_at": "2026-12-08T18:41:58Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "抓包",
+        "逆向",
+        "No-Root"
+      ],
+      "reading_time_sec": 64,
+      "summary": {
+        "tldr": "跨平台抓包工具本版优先连 IPv4，并修复部分 HTTP/2 响应卡在 64k。",
+        "key_points": [
+          "抓包时优先 IPv4 而非 IPv6",
+          "修复 URL 历史无法删除",
+          "修复 HTTP/2 响应卡 64k 与协议错误",
+          "Android 版走 VPN，无需 root"
+        ],
+        "deep_dive": "Reqable 是 HttpCanary 的继任者，跨平台做 API 抓包与调试，Android 版走 VPN 免 root。3.3.19 两个修复都很对症：抓包优先 IPv4 避开部分网络 IPv6 路由坑，HTTP/2 响应卡在 64k 则是长连接与流式接口的常见假死。对 Ezra 做应用逆向与接口分析，这类工具是日常件；桌面端同版还修了重写、断点、脚本触发 HTTP/2 协议错误的问题，升级后建议拿一个流式接口回归验证。",
+        "counter_perspective": "闭源应用、仓库仅作 issue 跟踪；HTTPS 解密需装证书，Android 7 以上多数应用不信任用户证书，需配合 LSPosed 证书模块；纯 IPv6 网络下 IPv4 优先可能适得其反。"
+      },
+      "github_meta": {
+        "repo_full_name": "reqable/reqable-app",
+        "stars": 7046,
+        "stars_delta": null,
+        "language": null,
+        "latest_version": "3.3.19",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "No-Root"
+        ],
+        "release_assets": [
+          {
+            "name": "reqable-app-android-arm64.apk",
+            "download_url": "https://github.com/reqable/reqable-app/releases/download/3.3.19/reqable-app-android-arm64.apk",
+            "size_bytes": 38712280,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261211-geek-01",
+      "channel": "geek",
+      "is_hero": false,
+      "title": "GitHub Sponsors 把 1000 美元捐款记成 1000 美元手续费，HN 当日最高分",
+      "source_name": "hyperknot.com",
+      "source_url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
+      "published_at": "2026-12-10T00:00:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#E11D48",
+      "tags": [
+        "Hacker News",
+        "GitHub",
+        "计费 bug"
+      ],
+      "reading_time_sec": 70,
+      "summary": {
+        "tldr": "OpenFreeMap 两年 5400 美元捐款被记作手续费，HN 热议。",
+        "key_points": [
+          "组织捐 1000 美元，维护者只收到 60 美元手续费",
+          "个人捐款到账为 0，应得逾 4200 美元未到",
+          "GitHub 称受影响者少于 20 人、总额低于 2 万",
+          "项目月活 2.19 亿，月捐约 1100 欧元"
+        ],
+        "deep_dive": "OpenFreeMap 维护者发现 Sponsors 把捐款额与手续费对调：组织捐 1000 美元、被收 1060，维护者只收到那 60 美元手续费，1000 被记为 GitHub 的 fee；个人捐款手续费为零，于是到账为零。账面自洽，纯会计检查查不出来，所以拖了约两年。帖子在 HN 拿到 2637 分、708 评论（12 月 10 日 20 点快照），GitHub 员工两次回应，称已修复并将补付。对靠开源吃饭的人，这提醒了一件事：平台账单要自己对，自动化对账脚本比信任平台更可靠。",
+        "counter_perspective": "评论区不买账小数目说法，要求补付加利息，并翻出 2024 年 12 月就有人提过同类问题被无回复关闭；也有人自查捐款正常，说明 bug 非全平台普遍，可能与账户或地区有关。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261211-geek-02",
+      "channel": "geek",
+      "is_hero": false,
+      "title": "Cloudflare 被迫撤出比利时：1.1.1.1 将于 2027 年 1 月 2 日停答",
+      "source_name": "Cloudflare Blog",
+      "source_url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "published_at": "2026-12-10T10:00:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#E11D48",
+      "tags": [
+        "DNS",
+        "Cloudflare",
+        "Hacker News"
+      ],
+      "reading_time_sec": 71,
+      "summary": {
+        "tldr": "法院令公共 DNS 封锁侵权站，Cloudflare 选择撤出比利时。",
+        "key_points": [
+          "罚款 2027 年 1 月起算，早于上诉审理",
+          "比利时 IP 将收到 DNS 错误，WARP 不受影响",
+          "硬编码 1.1.1.1 的路由器与 IoT 可能无提示断网",
+          "IP 定位误差可能误伤法国北部与荷兰南部"
+        ],
+        "deep_dive": "布鲁塞尔法院应版权方要求，命令 Cloudflare、Google、Cisco 通过公共解析器封锁涉嫌侵权站点。Cloudflare 已上诉，但罚款起算早于审理，于是宣布 2027 年 1 月 2 日起对比利时 IP 返回 DNS 错误。1.1.1.1 的隐私设计让它无法直接通知用户，政府、医院、银行与硬编码 DNS 的 IoT 设备可能无提示断网。HN 931 分讨论（12 月 10 日快照）聚焦一个技术问题：公共解析器到底能不能按国家返回不同答案，这关系到 DNS 作为全球一致数据库的根基。",
+        "counter_perspective": "一派认为按国家过滤不比现有地理封锁难，撤出是避免先例的商业决定；DNS 运维者反驳客户端不告知国家、IP 定位不可靠；也有人指 Cloudflare 长期庇护盗版站赚 CDN 收入。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261211-geek-03",
+      "channel": "geek",
+      "is_hero": false,
+      "title": "orjson 五个未修复严重漏洞：可远程执行、可伪造 admin JWT，无上游补丁",
+      "source_name": "Trail of Bits Blog",
+      "source_url": "https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/",
+      "published_at": "2026-12-10T00:00:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#E11D48",
+      "tags": [
+        "安全",
+        "Python",
+        "CVE"
+      ],
+      "reading_time_sec": 71,
+      "summary": {
+        "tldr": "日下载约 800 万次的 JSON 库被曝五洞，维护者数月无回应，建议迁移。",
+        "key_points": [
+          "序列化不可信数据可任意代码执行",
+          "弱哈希键缓存投毒可把 admin false 读成 true",
+          "影响最新版 3.13.0 并回溯至少 3.10.6",
+          "约 3000 包直接依赖、17000 间接依赖"
+        ],
+        "deep_dive": "Trail of Bits 与 OpenAI 独立发现 orjson 的五个严重漏洞：序列化侧可任意代码执行，解析侧弱哈希键缓存投毒能跨请求改写键，演示中 admin 为 false 的 JSON 可被读成 true，等于不破签名伪造管理员 JWT。影响最新版与多个旧分支，降级不是 workaround。自 8 月起多方联系维护者基本无回应，期间还发了两个未修复版本。官方建议迁标准库 json 或 pydantic_core，或临时用带修复的 fork。Ezra 若有 Python 服务在解析不可信 JSON，今天就该查依赖树。",
+        "counter_perspective": "有人替维护者说话：开源项目不欠回应，倦怠也可能解释沉默，不必上升到阴谋论；反对者认为主动推广使用就不能对安全报告装死。迁移成本也被点名，传递依赖面太大。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261211-geek-04",
+      "channel": "geek",
+      "is_hero": false,
+      "title": "OpenWrt 缩短安全支持：只维护当前一个稳定版，无重叠窗口",
+      "source_name": "OpenWrt 邮件列表",
+      "source_url": "https://lists.openwrt.org/pipermail/openwrt-announce/2026-December/000091.html",
+      "published_at": "2026-12-08T00:00:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#E11D48",
+      "tags": [
+        "OpenWrt",
+        "路由器",
+        "安全支持"
+      ],
+      "reading_time_sec": 64,
+      "summary": {
+        "tldr": "旧政策至少支持一年改为只到下个大版本，当前受支持版本为 25.12。",
+        "key_points": [
+          "同时只维护 main 加一个稳定版",
+          "24.10 已于 2026 年 9 月停止支持",
+          "wiki 安全公告列表停更，修复改记 release notes",
+          "很多内部修复无 CVE，只追 CVE 不够安全"
+        ],
+        "deep_dive": "OpenWrt 把安全支持从每大版本至少一年，缩短为只到下个大版本发布，同时只维护 main 与一个稳定版。当前受支持的 25.12 预计 2027 年 2 月被取代，24.10 已停止支持。官方理由直白：志愿者小团队加 CVE 洪流，与其承诺做不到的支持不如透明，并建议需要长期支持的企业自建类似 Debian LTS 的计划。对 Ezra 这类自己刷路由器的人，含义是升级节奏被迫跟上大版本，拖延升级等于裸奔，升级前备份与回滚方案要常备。",
+        "counter_perspective": "评论总体同情志愿者，但批评零重叠窗口：大版本发布当天不升级就裸奔，升级又被迫当早期采用者；停更 wiki 安全列表也被批不透明，多人要求至少留数周重叠。"
+      },
+      "github_meta": null
+    }
+  ]
+}
