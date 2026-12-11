@@ -47,7 +47,7 @@
       "source_name": "The Decoder",
       "source_url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
       "published_at": "2026-12-10T00:00:00Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_transcribe_AA.jpg",
       "accent_color_hint": "#6366F1",
       "tags": [
         "语音识别",
@@ -76,7 +76,7 @@
       "source_name": "Nanbeige（Hugging Face）",
       "source_url": "https://huggingface.co/Nanbeige/Nanbeige4.3-3B",
       "published_at": "2026-12-09T00:00:00Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Nanbeige/Nanbeige4.3-3B.png",
       "accent_color_hint": "#6366F1",
       "tags": [
         "开源模型",
@@ -166,7 +166,7 @@
       "source_name": "量子位（新浪转载）",
       "source_url": "https://k.sina.com.cn/article_5952915705_162d248f906703uskf.html",
       "published_at": "2026-12-10T00:00:00Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://k.sinaimg.cn/n/spider20261210/194/w660h334/20261210/ee55-33ede5e2c365e3378865b142352e378b.jpg/w700d1q75cms.jpg?by=cms_fixed_width",
       "accent_color_hint": "#6366F1",
       "tags": [
         "具身智能",
@@ -195,7 +195,7 @@
       "source_name": "GitHub Trending",
       "source_url": "https://github.com/hindsightai/hindsight",
       "published_at": "2026-12-11T00:00:00Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://github.com/hindsightai/hindsight/blob/main/hindsight-docs/static/img/hindsight-github-banner.png?raw=true",
       "accent_color_hint": "#0D9488",
       "tags": [
         "Agent",
@@ -219,7 +219,7 @@
         "stars": 69638,
         "stars_delta": 1461,
         "language": "Python",
-        "latest_version": null,
+        "latest_version": "v1.3.2",
         "is_major_release": false,
         "obtainium_compatible": false,
         "mod_requirements": [],
@@ -234,7 +234,7 @@
       "source_name": "GitHub Trending",
       "source_url": "https://github.com/morluto/rea",
       "published_at": "2026-12-11T00:00:00Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://github.com/morluto/rea/blob/main/docs/assets/readme/hero.jpg?raw=true",
       "accent_color_hint": "#0D9488",
       "tags": [
         "逆向",
@@ -259,7 +259,7 @@
         "stars": 495719,
         "stars_delta": null,
         "language": "TypeScript",
-        "latest_version": null,
+        "latest_version": "v7.1.0",
         "is_major_release": false,
         "obtainium_compatible": false,
         "mod_requirements": [],
@@ -274,7 +274,7 @@
       "source_name": "GitHub Releases",
       "source_url": "https://github.com/langbot-app/LangBot",
       "published_at": "2026-12-08T12:36:15Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://github.com/langbot-app/LangBot/blob/master/res/langbot-overview.png?raw=true",
       "accent_color_hint": "#0D9488",
       "tags": [
         "Agent",
@@ -327,7 +327,7 @@
       "source_name": "GitHub Trending",
       "source_url": "https://github.com/mksglu/context-mode",
       "published_at": "2026-12-10T00:00:00Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://opengraph.githubassets.com/1/mksglu/context-mode",
       "accent_color_hint": "#0D9488",
       "tags": [
         "Coding Agent",
@@ -351,7 +351,7 @@
         "stars": 35842,
         "stars_delta": 438,
         "language": "JavaScript",
-        "latest_version": null,
+        "latest_version": "v2.2.12",
         "is_major_release": false,
         "obtainium_compatible": false,
         "mod_requirements": [],
@@ -366,7 +366,7 @@
       "source_name": "GitHub Trending",
       "source_url": "https://github.com/zed-industries/gpui",
       "published_at": "2026-12-10T00:00:00Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://opengraph.githubassets.com/1/zed-industries/gpui",
       "accent_color_hint": "#0D9488",
       "tags": [
         "Rust",
@@ -405,7 +405,7 @@
       "source_name": "GitHub Releases",
       "source_url": "https://github.com/yudharn/HyperCool/releases/tag/v2.6.0",
       "published_at": "2026-12-10T23:28:26Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://github.com/yudharn/HyperCool/blob/master/docs/screenshots/v2.5.0/home.jpg?raw=true",
       "accent_color_hint": "#D97706",
       "tags": [
         "KernelSU",
@@ -458,7 +458,7 @@
       "source_name": "GitHub Releases",
       "source_url": "https://github.com/hxreborn/PixelInjector/releases/tag/v2.1.0",
       "published_at": "2026-12-10T21:54:15Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://raw.githubusercontent.com/hxreborn/PixelInjector/main/assets/screenshots/dashboard.webp",
       "accent_color_hint": "#D97706",
       "tags": [
         "LSPosed",
@@ -509,7 +509,7 @@
       "source_name": "GitHub Releases",
       "source_url": "https://github.com/Bouteillepleine/DuckUSB/releases/tag/xposed-v2.2.1",
       "published_at": "2026-12-10T19:29:16Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://opengraph.githubassets.com/1/Bouteillepleine/DuckUSB",
       "accent_color_hint": "#D97706",
       "tags": [
         "LSPosed",
@@ -559,7 +559,7 @@
       "source_name": "GitHub Releases",
       "source_url": "https://github.com/Ianzb/HyperRefine/releases/tag/1.17.1",
       "published_at": "2026-12-09T10:25:22Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://opengraph.githubassets.com/1/Ianzb/HyperRefine",
       "accent_color_hint": "#D97706",
       "tags": [
         "LSPosed",
@@ -611,7 +611,7 @@
       "source_name": "GitHub Releases",
       "source_url": "https://github.com/Lewewe/HyperMusicCover-Enhanced/releases/tag/v1.1.8",
       "published_at": "2026-12-09T00:59:51Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://opengraph.githubassets.com/1/Lewewe/HyperMusicCover-Enhanced",
       "accent_color_hint": "#D97706",
       "tags": [
         "LSPosed",
@@ -664,7 +664,7 @@
       "source_name": "GitHub Releases",
       "source_url": "https://github.com/reqable/reqable-app/releases/tag/3.3.19",
       "published_at": "2026-12-08T18:41:58Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://github.com/reqable/reqable-app/blob/main/arts/products_en.png?raw=true",
       "accent_color_hint": "#D97706",
       "tags": [
         "抓包",
@@ -712,7 +712,7 @@
       "source_name": "hyperknot.com",
       "source_url": "https://hyperknot.com/blog/github-sponsors-fee-bug/",
       "published_at": "2026-12-10T00:00:00Z",
-      "cover_image_url": null,
+      "cover_image_url": "https://hyperknot.com/_astro/342b88a1c4bc465e.69BDLnpO_1xw23M.webp",
       "accent_color_hint": "#E11D48",
       "tags": [
         "Hacker News",
