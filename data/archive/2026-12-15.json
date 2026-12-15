@@ -1,0 +1,836 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T08:05:00+08:00",
+  "bento_summary": {
+    "hero_item_id": "20261215-ai-01",
+    "github_rising_item_id": "20261215-gh-02",
+    "android_mod_new_count": 6,
+    "daily_tagline": "DeepSeek Flash 原地升级并行调工具、hyperframes 单日涨星登顶、Geoshift 与 B 站模块连夜更新"
+  },
+  "items": [
+    {
+      "id": "20261215-ai-01",
+      "channel": "ai",
+      "is_hero": true,
+      "title": "DeepSeek-V4.1-Flash-1214 发布：并行工具调用与 Computer Use，MIT 开源权重",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "cover_image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/deepseek-ai/DeepSeek-V4.1-Flash-1214.png",
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "DeepSeek",
+        "开源权重",
+        "Agent",
+        "Computer Use"
+      ],
+      "reading_time_sec": 82,
+      "summary": {
+        "tldr": "Flash 线原地升级：并行调工具、能操作电脑，权重 MIT 开源。",
+        "key_points": [
+          "MIT 开源权重，1M 上下文，最大输出至少 256K",
+          "NVIDIA 与昇腾 950DT 联合训练，API 名不变价格不变",
+          "并行工具调用减少往返等待，Computer Use 专项训练",
+          "官方 Terminal-Bench 4.1 从 39.2 升到 61.1"
+        ],
+        "deep_dive": "DeepSeek 12 月 14 日把 Flash 线升级为 V4.1-Flash-1214，Web、App、API 同步切换，API 名仍是 deepseek-flash、价格不变，权重 MIT 开源。核心变化是并行工具调用——总输出长度相近但少等工具往返——外加 Computer Use 专项训练，官方 OSWorld V2.1 给出 83.3。Terminal-Bench 4.1 从 1017 版的 39.2 跳到 61.1，SWE-sweep 从 4.9 到 13.1。对 Ezra 这类重度 Agent 用户，工具往返延迟往往比单 token 速度更影响体感，这次升级正对症。",
+        "counter_perspective": "全部厂商自报，THU-ResearchMath 为私有集不可复现；仍落后闭源旗舰（Opus 5.5 为 66.4）。别名原地升级会改变现有客户端行为，并行执行的顺序与安全假设要回归测试。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261215-ai-02",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Fish Audio Realtime1-Mini 开源权重：全双工语音 Agent 的思考层",
+      "source_name": "Fish Audio",
+      "source_url": "https://fish.audio/blog/fish-audio-realtime1-mini/",
+      "published_at": "2026-12-14T11:40:00Z",
+      "cover_image_url": "https://public-platform.r2.fish.audio/media/blog-images/e66c9cdcc4ec49c78a548dac3e31be69",
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "语音 Agent",
+        "全双工",
+        "开源权重"
+      ],
+      "reading_time_sec": 75,
+      "summary": {
+        "tldr": "35B 激活 3B 的语音思考层开源，轮次检测不用 VAD。",
+        "key_points": [
+          "Thinker 35B 总参激活 3B，262K 上下文，源自 Qwen",
+          "ATD 每 320ms 分类轮次，英文 F1 达 92.5%",
+          "托管版语音榜 84.9 分，TTFT 约 77–85ms",
+          "OpenAI Realtime 兼容 WebSocket API"
+        ],
+        "deep_dive": "Fish Audio 把全双工语音 Agent 的核心 Realtime1-Mini 开源：Thinker 是 35B 总参、3B 激活的混合 MoE（初始化自 Qwen3.5-35B-A3B），ATD 流式轮次检测每 320ms 分类一次、不用传统 VAD，英文 end-of-turn F1 92.5%。单张 H200 可跑 640 路并发 ATD 会话，接口兼容 OpenAI Realtime WebSocket。语音 Agent 的难点从来是打断与轮次判断，这套开源组合把最难的部分给了出来。",
+        "counter_perspective": "84.9 分是托管端点，含未开源的 Live 3 语音层；开源只有 Thinker 加 ATD，自托管还需另配流式 TTS。许可非 OSI，年营收 50 万美元以上及托管服务需另行授权。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261215-ai-03",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Lento 1.0：仅用仿真轨迹训出的具身大脑，Apache 2.0 开源",
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/RLinf/Lento-1.0",
+      "published_at": "2026-12-14T06:40:00Z",
+      "cover_image_url": "https://lento-1.github.io/assets/img/lento.png",
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "具身智能",
+        "Apache 2.0",
+        "机器人"
+      ],
+      "reading_time_sec": 77,
+      "summary": {
+        "tldr": "6584 条仿真轨迹 SFT，Franka 真机零样本成功率 82.5%。",
+        "key_points": [
+          "基于 Qwen3.8-27B，Apache 2.0，HF 日榜票数第一",
+          "五原语接口：ground/move_pose/move_delta 等",
+          "无 RL、无真机数据，仅 6584 条仿真闭环轨迹",
+          "决策时延 0.89s，约为 GPT-6 Astra 的 1/12.5"
+        ],
+        "deep_dive": "Lento 1.0 提出 Agent-Robot Interface 的倒 U 型规律：接口太细或太粗都不好，五原语（ground、move_pose、move_delta、set_gripper、finish）是甜点。只用 6,584 条纯仿真闭环轨迹做 SFT、无 RL 无真机数据，10 个仿真划分平均 52.44（基座 Qwen 仅 7.04），Franka 真机零样本 82.5%，配套 RUAInfer 开源。12 月 14 日 HF Daily Papers 票数第一，接口设计比堆数据更值得看。",
+        "counter_perspective": "数字全为作者自报；0.89s 不含网络且需 8×H100，端侧并不轻量；真机 82.5% 落后 GPT-6 Astra 的 97.5%。复合栈还依赖多个冻结模型，集成成本被标题低估。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261215-ai-04",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Qwen Code v0.30.0：会话分片与 worktree 隔离，编码 Agent 服务化",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.0",
+      "published_at": "2026-12-13T18:52:00Z",
+      "cover_image_url": "https://opengraph.githubassets.com/1/QwenLM/qwen-code",
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "编码 Agent",
+        "Qwen",
+        "MCP",
+        "worktree"
+      ],
+      "reading_time_sec": 70,
+      "summary": {
+        "tldr": "单 workspace 并发会话上限从 32 提到 128，支持隔离子会话。",
+        "key_points": [
+          "qwen serve 按 ACP 子进程分片，默认每进程 8 会话",
+          "单 workspace 并发上限 32→128",
+          "本地子会话支持 Git worktree 隔离",
+          "hooks 可持久禁用加会话级熔断与健康诊断"
+        ],
+        "deep_dive": "Qwen Code v0.30.0 是编码 Agent 从单机工具走向常驻服务的工程迭代：qwen serve 按 ACP 子进程分片会话，单 workspace 并发上限从 32 提到 128，本地子会话可用 Git worktree 隔离互不踩文件，跨会话搜索支持至 256 个 workspace，hooks 加了持久禁用与会话级熔断。无已知 breaking change。对同时开多个 Agent 干活的 Ezra，worktree 隔离加熔断是实打实的防翻车设计。",
+        "counter_perspective": "版本迭代极密（12 月 9–13 日连发多版），0.30.0 无模型能力变化，纯工程治理；worktree 隔离增加磁盘占用与清理管理负担，多会话并发也更容易烧额度，升级后先小范围试。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261215-ai-05",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "LatentCommBench：潜空间通信全线打不过纯文本，载荷却是 12700 倍",
+      "source_name": "Hugging Face Papers",
+      "source_url": "https://huggingface.co/papers/2612.03355",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "多 Agent",
+        "论文",
+        "避坑"
+      ],
+      "reading_time_sec": 69,
+      "summary": {
+        "tldr": "统一成本核算下 7 种潜空间通信无一超过文本基线。",
+        "key_points": [
+          "测 LatentMAS、KVComm、C2C 等 7 种方法",
+          "最强学习型接口比文本通信低 11.81 分",
+          "载荷约为文本的 12700 倍",
+          "屏蔽继承潜状态后准确率 36.5%→72.0%"
+        ],
+        "deep_dive": "这篇 12 月 14 日登上 HF Daily Papers 的基准论文给多 Agent 潜空间通信泼冷水：在统一成本核算下，7 种方法（LatentMAS、KITE、KVComm、CacheBack、C2C、DenseComm、Draft-KV）两种设定无一超过单模型或文本基线，最强学习型接口比同 Agent 文本通信还低 11.81 分，载荷却约为文本的 12,700 倍。更扎心的是屏蔽 LatentMAS 继承的潜状态后准确率从 36.5% 升到 72.0%——所谓通信收益可能只是状态泄漏。",
+        "counter_perspective": "骨干仅 Qwen3-1.7B/4B 非思考模式，小模型结论能否外推到大模型未定，被测方法作者也未公开回应。但作为避坑条目价值明确：现阶段多 Agent 协作老老实实传文本，别为潜空间叙事付工程税。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261215-ai-06",
+      "channel": "ai",
+      "is_hero": false,
+      "title": "Code as Pixels：让编码 Agent 在像素空间改扩散生成",
+      "source_name": "arXiv",
+      "source_url": "https://arxiv.org/abs/2612.17346",
+      "published_at": "2026-12-10T00:00:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#6366F1",
+      "tags": [
+        "扩散模型",
+        "编码 Agent",
+        "论文"
+      ],
+      "reading_time_sec": 63,
+      "summary": {
+        "tldr": "免训练框架：Agent 写 Python 改像素，再只重去噪掩码区。",
+        "key_points": [
+          "扩散中途解码干净潜估计，Agent 改像素后回注",
+          "Qwen-Image 七基准均分 69.9→79.9",
+          "单轮文生图 7 基准中 6 个达开源 SOTA",
+          "十轮编辑 LME-Bench 达 96%–98%"
+        ],
+        "deep_dive": "Code as Pixels 把编码 Agent 塞进扩散过程：中途解码一步干净潜估计，由视觉语言编码 Agent 写 Python 直接改像素，再只对掩码区重去噪，免训练。4 个开源骨干、14 个基准上，Qwen-Image 七基准均分从 69.9 提到 79.9，超过 Nano-Banana-Pro 的 76.4。思路本质是让 Agent 用代码做精确局部编辑，绕开扩散模型数数、排版、对齐的老大难。",
+        "counter_perspective": "GEditBench v2 登顶仅领先 0.5 Elo 且无显著性检验；主实验用闭源 GPT-6.2 Sol，未控制额外算力，增益有多少来自多花的推理没算清。仅静态 2D 图像。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261215-gh-01",
+      "channel": "github",
+      "is_hero": false,
+      "title": "microsoft/FreeHand：微软的极简 Agent Harness，六天涨星 5464",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/microsoft/FreeHand",
+      "published_at": "2026-12-14T16:57:00Z",
+      "cover_image_url": "https://opengraph.githubassets.com/1/microsoft/FreeHand",
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "Agent",
+        "Harness",
+        "Python",
+        "微软"
+      ],
+      "reading_time_sec": 62,
+      "summary": {
+        "tldr": "只保留一个 bash 工具加约 200 词提示词，模型自管上下文。",
+        "key_points": [
+          "反预设工作流：一个 bash 工具、约 200 词提示词",
+          "主张预设流程帮弱模型但拖累前沿模型",
+          "12 月 8–14 日六天约加 5464 星",
+          "MIT 协议，Python 实现，11 月 17 日建仓"
+        ],
+        "deep_dive": "FreeHand 是微软开源的极简 agent harness：只保留一个 bash 工具、约 200 词提示词、由模型自管上下文，主张预设工作流帮弱模型却拖累前沿模型。六天涨 5464 星、总星约 1.18 万。它与 orca 那种舰队编排正好是光谱两端：一个做加法编排多 Agent，一个做减法只给模型一把锤子。Ezra 自己的工作流偏编排派，这条的反方论证值得一读。",
+        "counter_perspective": "无 GitHub Release、无下载包，只能源码安装，obtainium 不兼容；极简更强的结论依赖其自有评测，未经第三方复现。把上下文管理全交给模型，弱模型与长任务上大概率翻车，选型看模型档位。"
+      },
+      "github_meta": {
+        "repo_full_name": "microsoft/FreeHand",
+        "stars": 11795,
+        "stars_delta": 5464,
+        "language": "Python",
+        "latest_version": null,
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": []
+      }
+    },
+    {
+      "id": "20261215-gh-02",
+      "channel": "github",
+      "is_hero": false,
+      "title": "heygen-com/hyperframes：写 HTML 生成视频，单日涨星 2731 登顶",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/heygen-com/hyperframes",
+      "published_at": "2026-12-14T15:25:00Z",
+      "cover_image_url": "https://opengraph.githubassets.com/1/heygen-com/hyperframes",
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "视频生成",
+        "TypeScript",
+        "Agent"
+      ],
+      "reading_time_sec": 72,
+      "summary": {
+        "tldr": "HeyGen 开源 HTML 写视频框架，定位 Remotion 替代。",
+        "key_points": [
+          "HTML/CSS/JS 描述视频，Agent 编辑并渲染 MP4",
+          "可用 Claude Code/Codex 或免费 Studio",
+          "12 月 14 日单日加 2731 星为当日第一",
+          "Apache-2.0，v0.10.44 同日发布"
+        ],
+        "deep_dive": "hyperframes 是 HeyGen 开源的 AI 视频编辑框架：用 HTML/CSS/JS 描述视频，让 Claude Code、Codex 或免费 Studio 编辑素材、生成复刻视频并渲染 MP4，定位 Remotion 替代。12 月 14 日单日涨 2731 星登顶 Trending，总星破 10 万。对 Ezra 这种常让 Agent 做视频的人，HTML 是 Agent 最熟的语言，用它当视频中间表示比学专用 DSL 顺手得多。",
+        "counter_perspective": "仍是 0.x 且高频发版，API 稳定性存疑；渲染链依赖 FFmpeg、Puppeteer 等重型组件，本地资源占用需实测；与 Remotion 的组件模板生态差距是主要质疑，lambda 部署包普通用户勿下。"
+      },
+      "github_meta": {
+        "repo_full_name": "heygen-com/hyperframes",
+        "stars": 104096,
+        "stars_delta": 2731,
+        "language": "TypeScript",
+        "latest_version": "v0.10.44",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "hyperframes-agent-plugin.zip",
+            "download_url": "https://github.com/heygen-com/hyperframes/releases/download/v0.10.44/hyperframes-agent-plugin.zip",
+            "size_bytes": 2351437,
+            "asset_type": "other"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261215-gh-03",
+      "channel": "github",
+      "is_hero": false,
+      "title": "LewisOrton/tailremote v2.1.0：0.5MB 原生远程桌面，今晨刚发",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/LewisOrton/tailremote",
+      "published_at": "2026-12-14T21:54:00Z",
+      "cover_image_url": "https://opengraph.githubassets.com/1/LewisOrton/tailremote",
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "远程桌面",
+        "C",
+        "Tailscale"
+      ],
+      "reading_time_sec": 61,
+      "summary": {
+        "tldr": "约 0.5MB 的远程桌面 host，经 Tailscale 低延迟串流。",
+        "key_points": [
+          "macOS/Windows/Omarchy 原生 host，浏览器控制",
+          "12 月 2 日建仓，7 天约加 2800 星",
+          "v2.1.0 北京时间今晨 05:54 发布",
+          "AGPL-3.0，安装包仅约 0.6MB"
+        ],
+        "deep_dive": "tailremote 把远程桌面 host 做到约 0.5MB：原生 C 实现，经 Tailscale 与局域网低延迟串流，浏览器即可控制 macOS、Windows、Omarchy。12 月 2 日建仓、7 天涨约 2800 星，v2.1.0 今晨刚发布。对已经用 Tailscale 组网的 Ezra，这比装一整套商业远程软件轻得多，包体小也方便审计。",
+        "counter_perspective": "有未修复的多行 PowerShell 粘贴 bug；强依赖 Tailscale 组网，无此环境价值打折；项目仅两周龄，安全审计与长期维护未知，远程桌面类工具授权尤其要谨慎，先在非主力机试。"
+      },
+      "github_meta": {
+        "repo_full_name": "LewisOrton/tailremote",
+        "stars": 4951,
+        "stars_delta": null,
+        "language": "C",
+        "latest_version": "v2.1.0",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "TailRemote-2.1.0-windows-x64.zip",
+            "download_url": "https://github.com/LewisOrton/tailremote/releases/download/v2.1.0/TailRemote-2.1.0-windows-x64.zip",
+            "size_bytes": 631677,
+            "asset_type": "other"
+          },
+          {
+            "name": "TailRemote-2.1.0-arm64.zip",
+            "download_url": "https://github.com/LewisOrton/tailremote/releases/download/v2.1.0/TailRemote-2.1.0-arm64.zip",
+            "size_bytes": 685201,
+            "asset_type": "other"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261215-gh-04",
+      "channel": "github",
+      "is_hero": false,
+      "title": "Aditya1404Sal/wasmdroid：浏览器标签页里跑 Android 15–17",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "published_at": "2026-12-11T07:41:00Z",
+      "cover_image_url": "https://opengraph.githubassets.com/1/Aditya1404Sal/wasmdroid",
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "WebAssembly",
+        "Android",
+        "MIT"
+      ],
+      "reading_time_sec": 65,
+      "summary": {
+        "tldr": "真实 Linux 内核编译为 WASM，标签页内运行 LineageOS。",
+        "key_points": [
+          "Android 15/16/17（LineageOS 22.2/23.2/24）",
+          "可拖入 APK，无需安装、无云手机",
+          "12 月 6 日建仓，7 天约加 1434 星",
+          "MIT 协议，v0.0.1 首个本地运行版"
+        ],
+        "deep_dive": "wasmdroid 把真实 Linux 内核编译为 WebAssembly，在浏览器标签页内运行 Android 15/16/17，可直接拖入 APK 测试，无需安装、不用云手机。12 月 6 日建仓一周涨约 1400 星。对玩机党，浏览器里开个一次性 Android 环境验 APK 行为，想象空间很大；对 Ezra 测模块作用域之外的普通应用也方便。",
+        "counter_perspective": "仅在 Apple Silicon Chrome 上测过，Windows/Linux 未验证；v0.0.1 极早期，性能与兼容性尤其需 Play 服务或 GPU 的应用大概率有限；系统镜像近 1GB，浏览器加载门槛高，别当主力模拟器。"
+      },
+      "github_meta": {
+        "repo_full_name": "Aditya1404Sal/wasmdroid",
+        "stars": 1637,
+        "stars_delta": null,
+        "language": "JavaScript",
+        "latest_version": "v0.0.1",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "wasmdroid-page.zip",
+            "download_url": "https://github.com/Aditya1404Sal/wasmdroid/releases/download/v0.0.1/wasmdroid-page.zip",
+            "size_bytes": 15053275,
+            "asset_type": "other"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261215-gh-05",
+      "channel": "github",
+      "is_hero": false,
+      "title": "gelenmedya/rustyfiles v1.2.2：Rust 文件管理器主打不卡死",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/gelenmedya/rustyfiles",
+      "published_at": "2026-12-13T21:36:00Z",
+      "cover_image_url": "https://opengraph.githubassets.com/1/gelenmedya/rustyfiles",
+      "accent_color_hint": "#0D9488",
+      "tags": [
+        "Rust",
+        "文件管理器",
+        "效率工具"
+      ],
+      "reading_time_sec": 58,
+      "summary": {
+        "tldr": "标签页双栏加压缩包当文件夹浏览，定位资源管理器替代品。",
+        "key_points": [
+          "Windows/macOS，标签页与双栏浏览",
+          "压缩包当文件夹打开，Quick Look 式预览",
+          "12 月 13 日 v1.2.2，总星约 1.05 万",
+          "MIT 协议，便携包免安装"
+        ],
+        "deep_dive": "rustyfiles 是 Rust 写的 Windows/macOS 文件管理器，主打不卡死：标签页、双栏、压缩包当文件夹浏览、Quick Look 式预览，定位资源管理器与 Finder 替代。11 月 7 日建仓已约 1.05 万星，v1.2.2 于 12 月 13 日发布。文件管理器是每天摸几十次的工具，卡顿一次烦一次，Rust 重写派这两年在编辑器、终端之后轮到它了。",
+        "counter_perspective": "便携包 50MB+，对 Rust 轻量叙事是反例；替代品关键在系统集成——右键菜单、默认打开、云盘占位文件——这些未经验证；项目仅一个多月龄，先当副手别急着换默认。"
+      },
+      "github_meta": {
+        "repo_full_name": "gelenmedya/rustyfiles",
+        "stars": 10495,
+        "stars_delta": null,
+        "language": "Rust",
+        "latest_version": "v1.2.2",
+        "is_major_release": false,
+        "obtainium_compatible": false,
+        "mod_requirements": [],
+        "release_assets": [
+          {
+            "name": "rustyfiles-win-Portable.zip",
+            "download_url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.2.2/rustyfiles-win-Portable.zip",
+            "size_bytes": 56835258,
+            "asset_type": "other"
+          },
+          {
+            "name": "rustyfiles-osx-Portable.zip",
+            "download_url": "https://github.com/gelenmedya/rustyfiles/releases/download/v1.2.2/rustyfiles-osx-Portable.zip",
+            "size_bytes": 20079301,
+            "asset_type": "other"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261215-mod-01",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Geoshift 3.10.0：LSPosed 虚拟定位，路线编辑与 SQLite 备份",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/languang666/geoshift/releases/tag/v3.10.0",
+      "published_at": "2026-12-15T00:00:00+08:00",
+      "cover_image_url": "https://opengraph.githubassets.com/1/languang666/geoshift",
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "虚拟定位",
+        "Kotlin"
+      ],
+      "reading_time_sec": 54,
+      "summary": {
+        "tldr": "系统侧伪装定位、卫星与基站信息，本版路线编辑大改。",
+        "key_points": [
+          "伪装定位/卫星/Wi-Fi/基站/蓝牙，无需 Key",
+          "路线编辑一行切换六种模式，可撤销重做",
+          "记录迁入 SQLite 并支持数据备份",
+          "支持 LSPosed 与 Vector"
+        ],
+        "deep_dive": "Geoshift 是系统侧虚拟定位模块：定位、卫星、Wi-Fi、基站、蓝牙一起伪装且无需 Key。3.10.0 把控制台与设置排版重整，路线编辑一行切换六种模式，收藏选终点、长按拖动节点排序、撤销重做，记录迁入 SQLite 并支持备份，修了启动失败重试重复保存路线。12 月 15 日零点发布，是今天玩机频道最新鲜的一条。",
+        "counter_perspective": "升级前必须在旧版导出备份：首次启动自动迁入 SQLite，旧版无法读新库；备份含位置与网络记录且未加密，勿随意分享。虚拟定位类模块有被目标 App 风控识别的风险，重要账号慎用。"
+      },
+      "github_meta": {
+        "repo_full_name": "languang666/geoshift",
+        "stars": 143,
+        "stars_delta": null,
+        "language": "Kotlin",
+        "latest_version": "v3.10.0",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "Vector"
+        ],
+        "release_assets": [
+          {
+            "name": "Geoshift-3.10.0.apk",
+            "download_url": "https://github.com/languang666/geoshift/releases/download/v3.10.0/Geoshift-3.10.0.apk",
+            "size_bytes": 29966806,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261215-mod-02",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Essentials v22.1：Shizuku 玩机工具箱，深链与实时动态",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/sameerasw/essentials/releases/tag/v22.1",
+      "published_at": "2026-12-13T20:57:00+08:00",
+      "cover_image_url": "https://opengraph.githubassets.com/1/sameerasw/essentials",
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "Shizuku",
+        "工具箱",
+        "Kotlin"
+      ],
+      "reading_time_sec": 58,
+      "summary": {
+        "tldr": "深链直达功能页、Live Updates、ML Kit 景深壁纸。",
+        "key_points": [
+          "深链/URL 直达功能页，Live Updates 实时动态",
+          "ML Kit 景深壁纸，壁纸支持 GIF/AVIF",
+          "灵动岛歌词同步与液态效果修复",
+          "部分功能需 Shizuku，总星 4240"
+        ],
+        "deep_dive": "Essentials 是 Shizuku 生态里少有的高星工具箱（4240 星），v22.1 加深链直达功能页、Live Updates 实时动态、ML Kit 景深壁纸，壁纸支持 GIF/AVIF，修灵动岛歌词同步与液态效果。同日另有 v23.0-beta.1，正式版优先报 v22.1。对不想 Root 又想折腾系统细节的场景，Shizuku 路线越来越完整。",
+        "counter_perspective": "面向 Pixel/AOSP 的功能较多，HyperOS 上灵动岛与壁纸类效果需 Ezra 实测；v23 已进 beta，追新可等正式版，别在主力机上吃 beta 的亏。"
+      },
+      "github_meta": {
+        "repo_full_name": "sameerasw/essentials",
+        "stars": 4240,
+        "stars_delta": null,
+        "language": "Kotlin",
+        "latest_version": "v22.1",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "Shizuku"
+        ],
+        "release_assets": [
+          {
+            "name": "app-release.apk",
+            "download_url": "https://github.com/sameerasw/essentials/releases/download/v22.1/app-release.apk",
+            "size_bytes": 22077093,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261215-mod-03",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "WCX v351：微信 Xposed 模块适配 8.0.81",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/Johnny520/wcx/releases/tag/v351",
+      "published_at": "2026-12-14T23:57:00+08:00",
+      "cover_image_url": "https://opengraph.githubassets.com/1/Johnny520/wcx",
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "微信",
+        "Kotlin"
+      ],
+      "reading_time_sec": 50,
+      "summary": {
+        "tldr": "适配微信 8.0.81，群聊备注优先与实况照片自动勾选。",
+        "key_points": [
+          "适配微信 8.0.81，12 月 14 日深夜发布",
+          "群聊备注优先显示，默认开启",
+          "发图自动勾选实况照片，默认关闭",
+          "AI 工作台入口可切换触发方式"
+        ],
+        "deep_dive": "WCX v351 适配微信 8.0.81：群聊备注优先显示（默认开）、发图自动勾选实况照片（默认关）、AI 工作台入口可在双击聊天页与长按消息菜单间切换，外加社区反馈修复。微信模块的价值全在跟版速度，宿主一更新就得连夜适配，这版 12 月 14 日 23:57 发布，节奏够快。arm64 standard 包约 45MB。",
+        "counter_perspective": "微信模块有封号与功能限制风险，重要账号务必三思；standard 与 legacy 两套包需按框架选对，选错轻则不生效重则闪退；体积约 45MB 也不算小。"
+      },
+      "github_meta": {
+        "repo_full_name": "Johnny520/wcx",
+        "stars": 190,
+        "stars_delta": null,
+        "language": "Kotlin",
+        "latest_version": "v351",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "微信 8.0.81"
+        ],
+        "release_assets": [
+          {
+            "name": "app-standard-arm64-v8a-release.apk",
+            "download_url": "https://github.com/Johnny520/wcx/releases/download/v351/app-standard-arm64-v8a-release.apk",
+            "size_bytes": 45492648,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261215-mod-04",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "Bilibili Innocent Lab v1.2.5：商单进度条标记与禁止首页自动刷新",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/jichuo1/Bilibili_Innocent_Lab/releases/tag/v1.2.5",
+      "published_at": "2026-12-15T03:52:00+08:00",
+      "cover_image_url": "https://opengraph.githubassets.com/1/jichuo1/Bilibili_Innocent_Lab",
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "LSPosed",
+        "哔哩哔哩",
+        "Kotlin"
+      ],
+      "reading_time_sec": 53,
+      "summary": {
+        "tldr": "适配 B 站 9.21–9.23，新增商单标记与自动领经验。",
+        "key_points": [
+          "适配 9.21–9.23 界面遮挡与竖屏跳转问题",
+          "商单进度条高亮标记，禁止首页自动刷新",
+          "大会员经验与 B 币券自动领取",
+          "插件管理新增第三方插件规范入口"
+        ],
+        "deep_dive": "Bilibili Innocent Lab v1.2.5 今晨 03:52 发布，适配 B 站 9.21–9.23 的界面遮挡、竖屏视频跳转与评论区问题，新增商单进度条高亮标记、禁止首页自动刷新、大会员经验与 B 币券自动领取。商单标记是难得的反向功能——帮你看清哪段是广告。插件管理还加了第三方插件规范入口，有往平台化走的意思。",
+        "counter_perspective": "作者自述为个人学习与运行时研究项目；大会员自动领取可填自定义 access_key，凭据安全自担，别把 key 交给来路不明的插件；宿主大版本更新后易失效，跟版前先看评论区。"
+      },
+      "github_meta": {
+        "repo_full_name": "jichuo1/Bilibili_Innocent_Lab",
+        "stars": 226,
+        "stars_delta": null,
+        "language": "Kotlin",
+        "latest_version": "v1.2.5",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "LSPosed",
+          "哔哩哔哩 9.21–9.23"
+        ],
+        "release_assets": [
+          {
+            "name": "Bilibili_Innocent_Lab-v1.2.5-f1176eb0.apk",
+            "download_url": "https://github.com/jichuo1/Bilibili_Innocent_Lab/releases/download/v1.2.5/Bilibili_Innocent_Lab-v1.2.5-f1176eb0.apk",
+            "size_bytes": 11228094,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261215-mod-05",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "OpenManager v3.6.1：手机端逆向套件，DEX/Smali 与 SQLite 编辑",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/uamo11/OpenManager/releases/tag/v3.6.1",
+      "published_at": "2026-12-15T07:02:00+08:00",
+      "cover_image_url": "https://opengraph.githubassets.com/1/uamo11/OpenManager",
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "逆向",
+        "文件管理",
+        "Shizuku"
+      ],
+      "reading_time_sec": 62,
+      "summary": {
+        "tldr": "双栏文件管理加 DEX 编辑，今晨发布 v3.6.1。",
+        "key_points": [
+          "DEX/Smali 与 HEX 编辑，Apktool 与 AntiSplit",
+          "ARSC/AXML 编辑，二进制 XML 的 ID2Name",
+          "v3.6.1 加持久化搜索与 PE 查看器",
+          "Shizuku 与 Root 均可选"
+        ],
+        "deep_dive": "OpenManager 是 MT 管理器路线的开源替代：双栏文件管理加 DEX/Smali、HEX 编辑、Apktool、AntiSplit、ARSC/AXML 编辑。同日 v3.6.0 统一 Rust 原生核心、加完整 SQLite 编辑器，今晨 v3.6.1 又加持久化搜索、SFTP 复制速度显示、保险箱缩略图、PE 查看器与卸载降级安装。对 Ezra 这种在手机上改包的人，开源可审计是最大卖点。",
+        "counter_perspective": "新项目 stars 仅 95、一天两版迭代极快，稳定性与签名可信度待观察；release 说明为西班牙语。逆向工具权限大，先在非主力环境验证再交付信任。"
+      },
+      "github_meta": {
+        "repo_full_name": "uamo11/OpenManager",
+        "stars": 95,
+        "stars_delta": null,
+        "language": "Kotlin",
+        "latest_version": "v3.6.1",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "Shizuku",
+          "Root"
+        ],
+        "release_assets": [
+          {
+            "name": "OpenManager-v3.6.1-release.apk",
+            "download_url": "https://github.com/uamo11/OpenManager/releases/download/v3.6.1/OpenManager-v3.6.1-release.apk",
+            "size_bytes": 29181197,
+            "asset_type": "apk"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261215-mod-06",
+      "channel": "android_mod",
+      "is_hero": false,
+      "title": "VD-Backup v1.26：Root 全量备份，大应用流式上传 Telegram",
+      "source_name": "GitHub Releases",
+      "source_url": "https://github.com/VD171/VD-Backup/releases/tag/v1.26",
+      "published_at": "2026-12-14T08:59:00+08:00",
+      "cover_image_url": "https://opengraph.githubassets.com/1/VD171/VD-Backup",
+      "accent_color_hint": "#D97706",
+      "tags": [
+        "KernelSU",
+        "Magisk",
+        "备份"
+      ],
+      "reading_time_sec": 62,
+      "summary": {
+        "tldr": "KernelSU/APatch/Magisk WebUI 全量备份恢复工具。",
+        "key_points": [
+          "应用加数据全量备份恢复，WebUI 操作",
+          "定位 Swift Backup/Neo-Backup 开源继任者",
+          "大应用备份到 Telegram 改流式上传",
+          "免设备上第二份完整副本"
+        ],
+        "deep_dive": "VD-Backup 在 Root 下做应用加数据全量备份恢复，KernelSU、APatch、Magisk 都有 WebUI，定位 Swift Backup 与 Neo-Backup 的开源继任者。v1.26 把大应用备份到 Telegram 改为流式上传，不再需要设备上存第二份完整副本，存储吃紧时很实用。玩机党的备份链断在工具停更上是常事，有活跃继任者值得收进工具箱。",
+        "counter_perspective": "full 包体积大，arm64 约 63MB、universal-full 约 275MB 别下错；备份恢复类工具务必先小范围验证恢复再依赖，备份成功不等于能恢复。其后 v1.26.1 仅刷新内置二进制，不单独报。"
+      },
+      "github_meta": {
+        "repo_full_name": "VD171/VD-Backup",
+        "stars": 134,
+        "stars_delta": null,
+        "language": "Shell",
+        "latest_version": "v1.26",
+        "is_major_release": false,
+        "obtainium_compatible": true,
+        "mod_requirements": [
+          "Root",
+          "KernelSU",
+          "Magisk",
+          "APatch"
+        ],
+        "release_assets": [
+          {
+            "name": "VD-Backup-v1.26-arm64-v8a-full.zip",
+            "download_url": "https://github.com/VD171/VD-Backup/releases/download/v1.26/VD-Backup-v1.26-arm64-v8a-full.zip",
+            "size_bytes": 63448379,
+            "asset_type": "module_zip"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20261215-geek-01",
+      "channel": "geek",
+      "is_hero": false,
+      "title": "Gravity Linux 发布 M4 Mac 支持：Vulkan 1.4 与 AAA 游戏，HN 653 分",
+      "source_name": "Gravity Linux",
+      "source_url": "https://gravitylinux.org/blog/m4-release/",
+      "published_at": "2026-12-13T19:39:00Z",
+      "cover_image_url": "https://gravitylinux.org/images/elden-ring.png",
+      "accent_color_hint": "#E11D48",
+      "tags": [
+        "Hacker News",
+        "Linux",
+        "Apple Silicon"
+      ],
+      "reading_time_sec": 72,
+      "summary": {
+        "tldr": "M4 全系 Alpha 支持，M4 mini 上艾尔登法环 1080p 约 40fps。",
+        "key_points": [
+          "支持全部 M4 设备，KDE/GNOME/Sway 可选",
+          "GPU 驱动新增 Vulkan 1.4 与 D3D12",
+          "重写音频栈，USB-C 外接显示可用",
+          "M5 逆向完成，Alpha 待 macOS 27.3"
+        ],
+        "deep_dive": "Gravity Linux 发布 M4 Mac 支持：Alpha 版覆盖全部 M4 级设备，GPU 驱动新增 Vulkan 1.4 与 D3D12，官方称 M4 Mac mini 经 Wine 加 DXVK/vkd3d-proton 加 FEX 翻译链跑《艾尔登法环》1080p 约 40–45fps；音频栈黑盒逆向重写，M5 逆向与驱动已完成、Alpha 待 macOS 27.3。HN 653 分，Apple Silicon Linux 从能开机走到了能打游戏。",
+        "counter_perspective": "标题把 Alpha 藏在后面：指纹不可用、HDR 不稳、功耗略高，核心团队仅实测 4 台设备。HN 质疑其与 Asahi 路线不同——分支被指 AI 辅助 vibe-coded、缺乏上游贡献，长期维护与可信度存疑。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261215-geek-02",
+      "channel": "geek",
+      "is_hero": false,
+      "title": "HashiCorp HCP Terraform 停机第 5 天：官方确认未授权访问",
+      "source_name": "HashiCorp Status",
+      "source_url": "https://status.hashicorp.com",
+      "published_at": "2026-12-14T12:58:00Z",
+      "cover_image_url": null,
+      "accent_color_hint": "#E11D48",
+      "tags": [
+        "Hacker News",
+        "安全事件",
+        "Terraform"
+      ],
+      "reading_time_sec": 63,
+      "summary": {
+        "tldr": "服务暂停待恢复，恢复后客户需手动重新启用租户操作。",
+        "key_points": [
+          "官方确认环境内存在未授权访问",
+          "事件持续 5 天，同时影响 HCP Waypoint",
+          "计划 12 月 14 日晚间 ET 前恢复",
+          "Vault Dedicated 部分功能降级约 3 天"
+        ],
+        "deep_dive": "HashiCorp 状态页确认 HCP Terraform（原 Terraform Cloud）环境内存在未授权访问，服务已暂停，计划 12 月 14 日 20:00 ET 前恢复，恢复后客户需手动重新启用各自租户的操作；事件已持续 5 天并波及 HCP Waypoint。HN 524 分讨论的焦点不是技术细节，而是托管 state 的信任模型：基础设施的钥匙放在别人家，停机与入侵一起来时连自救通道都没有。",
+        "counter_perspective": "攻击者身份与数据是否外泄官方未公布，HN 评论中勒索等说法均为猜测不可当事实。反方声音也实在：为何不用自有 S3 加 DynamoDB 存 state，沟通频率不足才是问题，应做 break-glass 排查。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261215-geek-03",
+      "channel": "geek",
+      "is_hero": false,
+      "title": "调查报道：曾拯救互联网的 Kryptos Logic 被指为 Predator 供应零日",
+      "source_name": "Lighthouse Reports",
+      "source_url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+      "published_at": "2026-12-14T17:30:00Z",
+      "cover_image_url": "https://www.lighthousereports.com/wp-content/uploads/2026/12/dissolve-blacklight1-scaled.png",
+      "accent_color_hint": "#E11D48",
+      "tags": [
+        "安全",
+        "零日",
+        "调查报道"
+      ],
+      "reading_time_sec": 73,
+      "summary": {
+        "tldr": "据报道与 Intellexa 长期合作供应 iOS/Android 漏洞并分成。",
+        "key_points": [
+          "2017 年因找到 WannaCry kill switch 成名",
+          "据报 2020 年起与 Intellexa 达成长期合作",
+          "Google 修补三零日后 Intellexa 产品曾失效",
+          "零日市场价近年有经纪商出价至 2000 万美元"
+        ],
+        "deep_dive": "Lighthouse Reports 联合 Amnesty Security Lab 等基于法庭文件、内部记录与源码分析报道：2017 年因 WannaCry kill switch 成名的 Kryptos Logic，创始人据报自 2020 年起与 Predator 间谍软件背后的 Intellexa 合作供应 iOS/Android 漏洞并收入分成，起因是 Google 修补三个零日后 Intellexa 产品失效、自身无研究人员。Kryptos 未回应具体问题，仅称材料含不准确断言。",
+        "counter_perspective": "核心指控源自一桩已和解诉讼的诉状，写作须保留据报道归因。HN 讨论聚焦美国零日交易监管近乎空白：买卖漏洞大体合法，法律风险主要在买家用途的共犯责任，间谍软件出口许可存在缝隙。"
+      },
+      "github_meta": null
+    },
+    {
+      "id": "20261215-geek-04",
+      "channel": "geek",
+      "is_hero": false,
+      "title": "keytremor：MacBook 内置运动传感器可读出击键，800Hz 无权限弹窗",
+      "source_name": "GitHub",
+      "source_url": "https://github.com/ds-kimi/keytremor",
+      "published_at": "2026-12-14T20:43:00Z",
+      "cover_image_url": "https://opengraph.githubassets.com/1/ds-kimi/keytremor",
+      "accent_color_hint": "#E11D48",
+      "tags": [
+        "侧信道",
+        "macOS",
+        "Hacker News"
+      ],
+      "reading_time_sec": 64,
+      "summary": {
+        "tldr": "加速度计加陀螺仪喂 CNN 解码，字符恢复率最高 87.9%。",
+        "key_points": [
+          "macOS 26 上普通应用可 800Hz 读取，无指示",
+          "每键 130ms 振动窗口加语言模型解码",
+          "键盘给时刻时字符恢复 87.9%，纯传感器 39.1%",
+          "附防御工具列占用传感器的进程"
+        ],
+        "deep_dive": "keytremor 演示 Apple Silicon MacBook 的加速度计与陀螺仪在 macOS 26 上任何普通应用可 800Hz 读取、无权限弹窗无指示：每键 130ms 振动窗口喂小型残差 CNN，再用语言模型解码。单人单机留一会话验证，键盘提供击键时刻时字符恢复 87.9%，纯传感器端到端 39.1%。基于 BRUTUS 论文的独立开源复现，HN 132 分。麦克风有指示灯，运动传感器没有，这才是问题。",
+        "counter_perspective": "87.9% 依赖键盘给出击键时刻、约 30 分钟同人同机标注训练、仅 42 行散文样本，跨人跨机型跨日未测——是振动能识别击键的证据而非成品键盘记录器。防御工具的触控板马达干扰也未实测对抗重训练。"
+      },
+      "github_meta": null
+    }
+  ]
+}
