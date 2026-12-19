@@ -1,9 +1,10 @@
 {
   "schema_version": "2.0",
-  "latest_date": "2026-12-18",
-  "updated_at": "2026-12-18T08:05:00+08:00",
-  "content_hash": "sha256:224a7e56d7f9b58ee2707f68a87bc25bcb44cd6beca0a0079e891f6bfe888d54",
+  "latest_date": "2026-12-19",
+  "updated_at": "2026-12-19T08:05:00+08:00",
+  "content_hash": "sha256:819c6052b337913d4c5039fd7d2c66ff119846214564bd30b2444605ce714b0c",
   "available_dates": [
+    "2026-12-19",
     "2026-12-18",
     "2026-12-17",
     "2026-12-16",
