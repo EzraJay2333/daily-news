@@ -1,9 +1,10 @@
 {
   "schema_version": "2.0",
-  "latest_date": "2026-12-23",
-  "updated_at": "2026-12-23T07:10:00+08:00",
-  "content_hash": "sha256:cc0826ac7b0f26566b58f813ca16f25bdd9189684c950ea58581f6a46c55daab",
+  "latest_date": "2026-12-24",
+  "updated_at": "2026-12-24T07:11:28+08:00",
+  "content_hash": "sha256:076dca8f92e176a359cdbe0cb2af8a3b1c303a8377078686865c5497aa788c1c",
   "available_dates": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
@@ -31,11 +32,11 @@
     "2026-11-29"
   ],
   "stats": {
-    "total_items": 51,
+    "total_items": 46,
     "by_channel": {
-      "ai": 13,
-      "github": 12,
-      "android_mod": 13,
+      "ai": 12,
+      "github": 10,
+      "android_mod": 11,
       "geek": 13
     }
   }
